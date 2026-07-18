@@ -1,0 +1,754 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "threshold_pixels": 2.0,
+  "source_start_frame": 10,
+  "num_chains": 4,
+  "p_frames_per_chain": 4,
+  "peak_cuda_gib": 1.668398380279541,
+  "records": [
+    {
+      "name": "01_applyeyemakeup",
+      "source": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\01_applyeyemakeup.mp4",
+      "derived_clip": "E:\\experiments\\codecsight\\outputs\\ipppp_clips\\01_applyeyemakeup_f10_ipppp.mp4",
+      "codec_structure": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        1,
+        12,
+        18
+      ],
+      "steps": [
+        {
+          "p_frame": 1,
+          "picture_type": "P",
+          "selected_groups": 5,
+          "total_groups": 54,
+          "keep_ratio": 0.09259259700775146,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9534280896186829,
+            "p05_cosine": 0.7817105650901794,
+            "mean_relative_l2": 0.31430941820144653,
+            "p95_relative_l2": 0.9692147970199585
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9534280896186829,
+            "p05_cosine": 0.7817105650901794,
+            "mean_relative_l2": 0.31430941820144653,
+            "p95_relative_l2": 0.9692147970199585
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9881685376167297,
+            "p05_cosine": 0.9816387891769409,
+            "mean_relative_l2": 0.17690908908843994,
+            "p95_relative_l2": 0.23200899362564087
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.28514617681503296,
+            "p05_cosine": 0.2214355617761612,
+            "mean_relative_l2": 1.3528985977172852,
+            "p95_relative_l2": 1.7399418354034424
+          },
+          "timing": {
+            "full_vit_ms": 47.98259353637695,
+            "codecsight_ms": 40.27360153198242,
+            "codecsight_speedup": 1.1914155106856434,
+            "block31_prototype_ms": 79.70201873779297,
+            "block31_prototype_speedup": 0.6020248206539422
+          }
+        },
+        {
+          "p_frame": 2,
+          "picture_type": "P",
+          "selected_groups": 3,
+          "total_groups": 54,
+          "keep_ratio": 0.0555555559694767,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9782000184059143,
+            "p05_cosine": 0.9177800416946411,
+            "mean_relative_l2": 0.18888700008392334,
+            "p95_relative_l2": 0.4165705144405365
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9440128207206726,
+            "p05_cosine": 0.7862024903297424,
+            "mean_relative_l2": 0.3410763144493103,
+            "p95_relative_l2": 0.9695227742195129
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.8973566293716431,
+            "p05_cosine": 0.7765867710113525,
+            "mean_relative_l2": 0.4082106947898865,
+            "p95_relative_l2": 0.694664478302002
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.2621133327484131,
+            "p05_cosine": 0.2209543138742447,
+            "mean_relative_l2": 1.6092870235443115,
+            "p95_relative_l2": 2.137089729309082
+          },
+          "timing": {
+            "full_vit_ms": 50.32620620727539,
+            "codecsight_ms": 59.9029426574707,
+            "codecsight_speedup": 0.8401291151094902,
+            "block31_prototype_ms": 85.23571014404297,
+            "block31_prototype_speedup": 0.5904357002743015
+          }
+        },
+        {
+          "p_frame": 3,
+          "picture_type": "P",
+          "selected_groups": 12,
+          "total_groups": 54,
+          "keep_ratio": 0.2222222238779068,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.957383394241333,
+            "p05_cosine": 0.8665615320205688,
+            "mean_relative_l2": 0.28898361325263977,
+            "p95_relative_l2": 0.7751609683036804
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9326422810554504,
+            "p05_cosine": 0.7927660346031189,
+            "mean_relative_l2": 0.3501131236553192,
+            "p95_relative_l2": 0.8460105061531067
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9544033408164978,
+            "p05_cosine": 0.8731793165206909,
+            "mean_relative_l2": 0.3021392524242401,
+            "p95_relative_l2": 0.5319898724555969
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.46483391523361206,
+            "p05_cosine": 0.17042261362075806,
+            "mean_relative_l2": 1.079081416130066,
+            "p95_relative_l2": 1.441789984703064
+          },
+          "timing": {
+            "full_vit_ms": 42.30144119262695,
+            "codecsight_ms": 34.8394889831543,
+            "codecsight_speedup": 1.214180874268296,
+            "block31_prototype_ms": 77.1379165649414,
+            "block31_prototype_speedup": 0.548387136655602
+          }
+        },
+        {
+          "p_frame": 4,
+          "picture_type": "P",
+          "selected_groups": 14,
+          "total_groups": 54,
+          "keep_ratio": 0.25925925374031067,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9182469248771667,
+            "p05_cosine": 0.624139130115509,
+            "mean_relative_l2": 0.34560492634773254,
+            "p95_relative_l2": 0.8984009623527527
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8916091322898865,
+            "p05_cosine": 0.47878313064575195,
+            "mean_relative_l2": 0.4173266887664795,
+            "p95_relative_l2": 0.9337812662124634
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.937157392501831,
+            "p05_cosine": 0.8095940351486206,
+            "mean_relative_l2": 0.3548169732093811,
+            "p95_relative_l2": 0.6619090437889099
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.4775123596191406,
+            "p05_cosine": 0.2804645001888275,
+            "mean_relative_l2": 1.3889251947402954,
+            "p95_relative_l2": 2.5620648860931396
+          },
+          "timing": {
+            "full_vit_ms": 41.30508804321289,
+            "codecsight_ms": 36.30284881591797,
+            "codecsight_speedup": 1.1377919196551196,
+            "block31_prototype_ms": 76.80512237548828,
+            "block31_prototype_speedup": 0.5377907978751567
+          }
+        }
+      ],
+      "summary": {
+        "mean_keep_ratio": 0.1574074076488614,
+        "first_cosine": 0.9534280896186829,
+        "fourth_cosine": 0.8916091322898865,
+        "fourth_relative_l2": 0.4173266887664795,
+        "cosine_drop_p1_to_p4": 0.06181895732879639,
+        "mean_recursive_cosine": 0.9304230809211731,
+        "mean_oracle_cosine": 0.9518146067857742
+      }
+    },
+    {
+      "name": "05_balancebeam",
+      "source": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\05_balancebeam.mp4",
+      "derived_clip": "E:\\experiments\\codecsight\\outputs\\ipppp_clips\\05_balancebeam_f10_ipppp.mp4",
+      "codec_structure": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        1,
+        12,
+        18
+      ],
+      "steps": [
+        {
+          "p_frame": 1,
+          "picture_type": "P",
+          "selected_groups": 11,
+          "total_groups": 54,
+          "keep_ratio": 0.20370370149612427,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.930458664894104,
+            "p05_cosine": 0.6985834240913391,
+            "mean_relative_l2": 0.3960741460323334,
+            "p95_relative_l2": 0.9574504494667053
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.930458664894104,
+            "p05_cosine": 0.6985834240913391,
+            "mean_relative_l2": 0.3960741460323334,
+            "p95_relative_l2": 0.9574504494667053
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9193446636199951,
+            "p05_cosine": 0.7470901608467102,
+            "mean_relative_l2": 0.39793461561203003,
+            "p95_relative_l2": 0.7824888825416565
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.24674415588378906,
+            "p05_cosine": 0.16142529249191284,
+            "mean_relative_l2": 1.5057311058044434,
+            "p95_relative_l2": 2.368598461151123
+          },
+          "timing": {
+            "full_vit_ms": 38.83929443359375,
+            "codecsight_ms": 32.37446212768555,
+            "codecsight_speedup": 1.199689257551547,
+            "block31_prototype_ms": 72.9425277709961,
+            "block31_prototype_speedup": 0.5324643335028114
+          }
+        },
+        {
+          "p_frame": 2,
+          "picture_type": "P",
+          "selected_groups": 12,
+          "total_groups": 54,
+          "keep_ratio": 0.2222222238779068,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.919496476650238,
+            "p05_cosine": 0.650702953338623,
+            "mean_relative_l2": 0.33592551946640015,
+            "p95_relative_l2": 0.8612103462219238
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8958147168159485,
+            "p05_cosine": 0.6003591418266296,
+            "mean_relative_l2": 0.41857635974884033,
+            "p95_relative_l2": 1.02190363407135
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9333772659301758,
+            "p05_cosine": 0.7963840365409851,
+            "mean_relative_l2": 0.33222633600234985,
+            "p95_relative_l2": 0.5968203544616699
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.3673403859138489,
+            "p05_cosine": 0.21980243921279907,
+            "mean_relative_l2": 1.081531047821045,
+            "p95_relative_l2": 1.3218562602996826
+          },
+          "timing": {
+            "full_vit_ms": 39.45897674560547,
+            "codecsight_ms": 31.985504150390625,
+            "codecsight_speedup": 1.2336518617957621,
+            "block31_prototype_ms": 71.00825500488281,
+            "block31_prototype_speedup": 0.5556956264154373
+          }
+        },
+        {
+          "p_frame": 3,
+          "picture_type": "P",
+          "selected_groups": 17,
+          "total_groups": 54,
+          "keep_ratio": 0.31481480598449707,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.822259783744812,
+            "p05_cosine": 0.40014082193374634,
+            "mean_relative_l2": 0.7477901577949524,
+            "p95_relative_l2": 1.8551017045974731
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.7895849943161011,
+            "p05_cosine": 0.4168926775455475,
+            "mean_relative_l2": 0.8276119828224182,
+            "p95_relative_l2": 1.8760333061218262
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.840653657913208,
+            "p05_cosine": 0.6057190299034119,
+            "mean_relative_l2": 0.686156690120697,
+            "p95_relative_l2": 1.4993481636047363
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.2871682941913605,
+            "p05_cosine": 0.1504659354686737,
+            "mean_relative_l2": 1.5743669271469116,
+            "p95_relative_l2": 2.2929227352142334
+          },
+          "timing": {
+            "full_vit_ms": 39.3256950378418,
+            "codecsight_ms": 34.5978889465332,
+            "codecsight_speedup": 1.1366501319954763,
+            "block31_prototype_ms": 80.3768310546875,
+            "block31_prototype_speedup": 0.489266552585098
+          }
+        },
+        {
+          "p_frame": 4,
+          "picture_type": "P",
+          "selected_groups": 7,
+          "total_groups": 54,
+          "keep_ratio": 0.12962962687015533,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.8519871830940247,
+            "p05_cosine": 0.46716198325157166,
+            "mean_relative_l2": 0.5277727842330933,
+            "p95_relative_l2": 1.0374886989593506
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8318834900856018,
+            "p05_cosine": 0.5442458987236023,
+            "mean_relative_l2": 0.7025306224822998,
+            "p95_relative_l2": 1.470434546470642
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9412268400192261,
+            "p05_cosine": 0.8788197636604309,
+            "mean_relative_l2": 0.4273296296596527,
+            "p95_relative_l2": 0.8894621133804321
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.41515377163887024,
+            "p05_cosine": 0.19024617969989777,
+            "mean_relative_l2": 1.0677851438522339,
+            "p95_relative_l2": 1.379513144493103
+          },
+          "timing": {
+            "full_vit_ms": 41.353214263916016,
+            "codecsight_ms": 34.83331298828125,
+            "codecsight_speedup": 1.1871743086231337,
+            "block31_prototype_ms": 67.71405029296875,
+            "block31_prototype_speedup": 0.6107035996960594
+          }
+        }
+      ],
+      "summary": {
+        "mean_keep_ratio": 0.21759258955717087,
+        "first_cosine": 0.930458664894104,
+        "fourth_cosine": 0.8318834900856018,
+        "fourth_relative_l2": 0.7025306224822998,
+        "cosine_drop_p1_to_p4": 0.0985751748085022,
+        "mean_recursive_cosine": 0.8619354665279388,
+        "mean_oracle_cosine": 0.8810505270957947
+      }
+    },
+    {
+      "name": "07_baseballpitch",
+      "source": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\07_baseballpitch.mp4",
+      "derived_clip": "E:\\experiments\\codecsight\\outputs\\ipppp_clips\\07_baseballpitch_f10_ipppp.mp4",
+      "codec_structure": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        1,
+        12,
+        18
+      ],
+      "steps": [
+        {
+          "p_frame": 1,
+          "picture_type": "P",
+          "selected_groups": 23,
+          "total_groups": 54,
+          "keep_ratio": 0.42592594027519226,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.8931738138198853,
+            "p05_cosine": 0.7152591943740845,
+            "mean_relative_l2": 0.510301411151886,
+            "p95_relative_l2": 1.0476187467575073
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8931738138198853,
+            "p05_cosine": 0.7152591943740845,
+            "mean_relative_l2": 0.510301411151886,
+            "p95_relative_l2": 1.0476187467575073
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9275393486022949,
+            "p05_cosine": 0.7417234182357788,
+            "mean_relative_l2": 0.435377299785614,
+            "p95_relative_l2": 0.7254749536514282
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.5713571906089783,
+            "p05_cosine": 0.37676501274108887,
+            "mean_relative_l2": 1.2217798233032227,
+            "p95_relative_l2": 2.0081582069396973
+          },
+          "timing": {
+            "full_vit_ms": 41.16172790527344,
+            "codecsight_ms": 38.097984313964844,
+            "codecsight_speedup": 1.0804174721176936,
+            "block31_prototype_ms": 81.73567962646484,
+            "block31_prototype_speedup": 0.503595591220188
+          }
+        },
+        {
+          "p_frame": 2,
+          "picture_type": "P",
+          "selected_groups": 46,
+          "total_groups": 54,
+          "keep_ratio": 0.8518518805503845,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9305113554000854,
+            "p05_cosine": 0.7034397125244141,
+            "mean_relative_l2": 0.42574751377105713,
+            "p95_relative_l2": 0.8124029636383057
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9102168083190918,
+            "p05_cosine": 0.6666889190673828,
+            "mean_relative_l2": 0.46417710185050964,
+            "p95_relative_l2": 1.0000797510147095
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9296807050704956,
+            "p05_cosine": 0.7448538541793823,
+            "mean_relative_l2": 0.35555899143218994,
+            "p95_relative_l2": 0.944580078125
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.862585186958313,
+            "p05_cosine": 0.6524146795272827,
+            "mean_relative_l2": 0.5669886469841003,
+            "p95_relative_l2": 0.9746149182319641
+          },
+          "timing": {
+            "full_vit_ms": 40.169471740722656,
+            "codecsight_ms": 39.95951843261719,
+            "codecsight_speedup": 1.005254150108428,
+            "block31_prototype_ms": 85.23468780517578,
+            "block31_prototype_speedup": 0.47128079864080186
+          }
+        },
+        {
+          "p_frame": 3,
+          "picture_type": "P",
+          "selected_groups": 49,
+          "total_groups": 54,
+          "keep_ratio": 0.9074074029922485,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9660136103630066,
+            "p05_cosine": 0.8510317206382751,
+            "mean_relative_l2": 0.24548399448394775,
+            "p95_relative_l2": 0.7097882628440857
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9624180793762207,
+            "p05_cosine": 0.831891655921936,
+            "mean_relative_l2": 0.2739119827747345,
+            "p95_relative_l2": 0.7006664276123047
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9783681035041809,
+            "p05_cosine": 0.9221972227096558,
+            "mean_relative_l2": 0.2360301911830902,
+            "p95_relative_l2": 0.5258013010025024
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.9321885704994202,
+            "p05_cosine": 0.8131948709487915,
+            "mean_relative_l2": 0.3630765378475189,
+            "p95_relative_l2": 0.9599159955978394
+          },
+          "timing": {
+            "full_vit_ms": 38.45017623901367,
+            "codecsight_ms": 41.797630310058594,
+            "codecsight_speedup": 0.9199128264876931,
+            "block31_prototype_ms": 87.52022552490234,
+            "block31_prototype_speedup": 0.43932903518482536
+          }
+        },
+        {
+          "p_frame": 4,
+          "picture_type": "P",
+          "selected_groups": 30,
+          "total_groups": 54,
+          "keep_ratio": 0.5555555820465088,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.8645666837692261,
+            "p05_cosine": 0.5909695029258728,
+            "mean_relative_l2": 0.5675038695335388,
+            "p95_relative_l2": 1.155717134475708
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8581387400627136,
+            "p05_cosine": 0.6083434224128723,
+            "mean_relative_l2": 0.5651652216911316,
+            "p95_relative_l2": 1.2363706827163696
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.8672940731048584,
+            "p05_cosine": 0.6204454302787781,
+            "mean_relative_l2": 0.5357340574264526,
+            "p95_relative_l2": 1.300431728363037
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.6664707660675049,
+            "p05_cosine": 0.34655240178108215,
+            "mean_relative_l2": 0.9895639419555664,
+            "p95_relative_l2": 2.1143457889556885
+          },
+          "timing": {
+            "full_vit_ms": 39.246849060058594,
+            "codecsight_ms": 38.54512023925781,
+            "codecsight_speedup": 1.018205386737543,
+            "block31_prototype_ms": 85.39103698730469,
+            "block31_prototype_speedup": 0.4596132152124295
+          }
+        }
+      ],
+      "summary": {
+        "mean_keep_ratio": 0.6851852014660835,
+        "first_cosine": 0.8931738138198853,
+        "fourth_cosine": 0.8581387400627136,
+        "fourth_relative_l2": 0.5651652216911316,
+        "cosine_drop_p1_to_p4": 0.03503507375717163,
+        "mean_recursive_cosine": 0.9059868603944778,
+        "mean_oracle_cosine": 0.9135663658380508
+      }
+    },
+    {
+      "name": "10_benchpress",
+      "source": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\10_benchpress.mp4",
+      "derived_clip": "E:\\experiments\\codecsight\\outputs\\ipppp_clips\\10_benchpress_f10_ipppp.mp4",
+      "codec_structure": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        1,
+        12,
+        18
+      ],
+      "steps": [
+        {
+          "p_frame": 1,
+          "picture_type": "P",
+          "selected_groups": 54,
+          "total_groups": 54,
+          "keep_ratio": 1.0,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999999403953552,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999999403953552,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999999403953552,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999999403953552,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "timing": {
+            "full_vit_ms": 41.22623825073242,
+            "codecsight_ms": 40.90777587890625,
+            "codecsight_speedup": 1.0077848860023306,
+            "block31_prototype_ms": 87.80083465576172,
+            "block31_prototype_speedup": 0.46954266906877345
+          }
+        },
+        {
+          "p_frame": 2,
+          "picture_type": "P",
+          "selected_groups": 49,
+          "total_groups": 54,
+          "keep_ratio": 0.9074074029922485,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9618377685546875,
+            "p05_cosine": 0.8446105122566223,
+            "mean_relative_l2": 0.2466808408498764,
+            "p95_relative_l2": 0.5773963332176208
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9618377685546875,
+            "p05_cosine": 0.8446105122566223,
+            "mean_relative_l2": 0.2466808408498764,
+            "p95_relative_l2": 0.5773963332176208
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.974117636680603,
+            "p05_cosine": 0.8893025517463684,
+            "mean_relative_l2": 0.21536919474601746,
+            "p95_relative_l2": 0.5208141207695007
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.920962929725647,
+            "p05_cosine": 0.6604904532432556,
+            "mean_relative_l2": 0.38994449377059937,
+            "p95_relative_l2": 1.101994276046753
+          },
+          "timing": {
+            "full_vit_ms": 38.82048034667969,
+            "codecsight_ms": 39.5786247253418,
+            "codecsight_speedup": 0.9808446002375449,
+            "block31_prototype_ms": 81.8687973022461,
+            "block31_prototype_speedup": 0.47417919434385825
+          }
+        },
+        {
+          "p_frame": 3,
+          "picture_type": "P",
+          "selected_groups": 38,
+          "total_groups": 54,
+          "keep_ratio": 0.7037037014961243,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.9118391275405884,
+            "p05_cosine": 0.7523984909057617,
+            "mean_relative_l2": 0.4630800485610962,
+            "p95_relative_l2": 0.8660120368003845
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.9033670425415039,
+            "p05_cosine": 0.7212793827056885,
+            "mean_relative_l2": 0.47301530838012695,
+            "p95_relative_l2": 0.9797025322914124
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.9255796074867249,
+            "p05_cosine": 0.75248783826828,
+            "mean_relative_l2": 0.4315108358860016,
+            "p95_relative_l2": 1.0090620517730713
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.652029812335968,
+            "p05_cosine": 0.4379637539386749,
+            "mean_relative_l2": 0.9353426694869995,
+            "p95_relative_l2": 1.3945099115371704
+          },
+          "timing": {
+            "full_vit_ms": 39.011329650878906,
+            "codecsight_ms": 37.542911529541016,
+            "codecsight_speedup": 1.039113059203798,
+            "block31_prototype_ms": 89.88662719726562,
+            "block31_prototype_speedup": 0.4340059346677282
+          }
+        },
+        {
+          "p_frame": 4,
+          "picture_type": "P",
+          "selected_groups": 36,
+          "total_groups": 54,
+          "keep_ratio": 0.6666666865348816,
+          "oracle_one_step_all_tokens": {
+            "mean_cosine": 0.8681185841560364,
+            "p05_cosine": 0.47971829771995544,
+            "mean_relative_l2": 0.6473705768585205,
+            "p95_relative_l2": 1.4809603691101074
+          },
+          "recursive_all_tokens": {
+            "mean_cosine": 0.8573094010353088,
+            "p05_cosine": 0.45683279633522034,
+            "mean_relative_l2": 0.6401765942573547,
+            "p95_relative_l2": 1.5631897449493408
+          },
+          "recursive_dynamic_tokens": {
+            "mean_cosine": 0.8850877285003662,
+            "p05_cosine": 0.48160144686698914,
+            "mean_relative_l2": 0.5764113664627075,
+            "p95_relative_l2": 1.5568652153015137
+          },
+          "codecsight_dynamic_tokens": {
+            "mean_cosine": 0.7251359224319458,
+            "p05_cosine": 0.36404743790626526,
+            "mean_relative_l2": 0.8253766298294067,
+            "p95_relative_l2": 1.3983674049377441
+          },
+          "timing": {
+            "full_vit_ms": 41.144256591796875,
+            "codecsight_ms": 38.1212158203125,
+            "codecsight_speedup": 1.0793007438622557,
+            "block31_prototype_ms": 89.97068786621094,
+            "block31_prototype_speedup": 0.4573073471771117
+          }
+        }
+      ],
+      "summary": {
+        "mean_keep_ratio": 0.8194444477558136,
+        "first_cosine": 1.0,
+        "fourth_cosine": 0.8573094010353088,
+        "fourth_relative_l2": 0.6401765942573547,
+        "cosine_drop_p1_to_p4": 0.14269059896469116,
+        "mean_recursive_cosine": 0.9306285530328751,
+        "mean_oracle_cosine": 0.9354488700628281
+      }
+    }
+  ],
+  "aggregate": {
+    "mean_keep_ratio": 0.46990741160698235,
+    "mean_recursive_cosine_by_p": {
+      "P1": 0.944265142083168,
+      "P2": 0.9279705286026001,
+      "P3": 0.897003099322319,
+      "P4": 0.8597351908683777
+    },
+    "mean_oracle_cosine_by_p": {
+      "P1": 0.944265142083168,
+      "P2": 0.9475114047527313,
+      "P3": 0.914373978972435,
+      "P4": 0.8757298439741135
+    },
+    "vision_only_timing": {
+      "full_vit_ms": 41.25768995285034,
+      "codecsight_ms": 38.7288019657135,
+      "codecsight_speedup": 1.0794697565276097,
+      "block31_prototype_ms": 81.2706880569458,
+      "block31_prototype_speedup": 0.5109763970733828
+    }
+  },
+  "timing_scope": "Vision trunk only: all paths start after patch embedding and include 32 blocks plus merger. CodecSight uses the existing dense compact path. Block31 includes the current Python partial-query implementation and produces hidden/KV caches for the next P frame."
+}

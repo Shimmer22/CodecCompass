@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+.env
+
+# Model and dataset artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+data/*
+!data/README.md
+
+# Derived video clips and temporary benchmark outputs
+outputs/ipppp_clips/
+outputs/*smoke*.json
+outputs/*indexed*.json
+*.mp4
+*.avi
+
+# Local profiler and editor artifacts
+*.nsys-rep
+*.qdrep
+*.sqlite
+.vscode/
+.idea/

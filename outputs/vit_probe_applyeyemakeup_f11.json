@@ -1,0 +1,161 @@
+{
+  "paper_identity": {
+    "arxiv": "2604.06036",
+    "early_title": "CodecSight: Leveraging Video Codec Signals for Efficient Streaming VLM Inference",
+    "current_title": "CoStream: Codec-Guided Resource-Efficient System for Video Streaming Analytics"
+  },
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\01_applyeyemakeup.mp4",
+  "frame_index": 11,
+  "picture_type": "2",
+  "grid_thw": [
+    1,
+    12,
+    18
+  ],
+  "full_attention_blocks": [
+    7,
+    15,
+    23,
+    31
+  ],
+  "motion_vectors": 478,
+  "full_timing": {
+    "median_ms": 41.834495544433594,
+    "mean_ms": 41.00120264689128,
+    "min_ms": 36.341758728027344
+  },
+  "threshold_results": [
+    {
+      "mv_threshold_pixels": 0.25,
+      "selected_groups": 43,
+      "total_groups": 54,
+      "keep_ratio": 0.7962962985038757,
+      "variants": {
+        "compact": {
+          "mean_cosine": 0.8178484439849854,
+          "p05_cosine": 0.5091656446456909,
+          "mean_relative_l2": 0.5980616807937622,
+          "p95_relative_l2": 1.0124106407165527
+        },
+        "zero": {
+          "mean_cosine": 0.7980098128318787,
+          "p05_cosine": 0.594292938709259,
+          "mean_relative_l2": 0.6181562542915344,
+          "p95_relative_l2": 0.9018334746360779
+        },
+        "copy": {
+          "mean_cosine": 0.997502326965332,
+          "p05_cosine": 0.9918777942657471,
+          "mean_relative_l2": 0.07314831018447876,
+          "p95_relative_l2": 0.19916455447673798
+        }
+      },
+      "compact_timing": {
+        "median_ms": 36.75523376464844,
+        "mean_ms": 38.15278981526693,
+        "min_ms": 34.59564971923828,
+        "speedup_vs_full": 1.1381915242957983
+      }
+    },
+    {
+      "mv_threshold_pixels": 1.0,
+      "selected_groups": 25,
+      "total_groups": 54,
+      "keep_ratio": 0.46296295523643494,
+      "variants": {
+        "compact": {
+          "mean_cosine": 0.5605561137199402,
+          "p05_cosine": 0.19562898576259613,
+          "mean_relative_l2": 0.9925777316093445,
+          "p95_relative_l2": 1.6470224857330322
+        },
+        "zero": {
+          "mean_cosine": 0.5420675277709961,
+          "p05_cosine": 0.2988109886646271,
+          "mean_relative_l2": 1.0809211730957031,
+          "p95_relative_l2": 1.846985936164856
+        },
+        "copy": {
+          "mean_cosine": 0.9910570979118347,
+          "p05_cosine": 0.9760560393333435,
+          "mean_relative_l2": 0.1320721060037613,
+          "p95_relative_l2": 0.27891722321510315
+        }
+      },
+      "compact_timing": {
+        "median_ms": 35.796993255615234,
+        "mean_ms": 36.7646593729655,
+        "min_ms": 31.23404884338379,
+        "speedup_vs_full": 1.1686594805800148
+      }
+    },
+    {
+      "mv_threshold_pixels": 2.0,
+      "selected_groups": 7,
+      "total_groups": 54,
+      "keep_ratio": 0.12962962687015533,
+      "variants": {
+        "compact": {
+          "mean_cosine": 0.4315951466560364,
+          "p05_cosine": 0.21960711479187012,
+          "mean_relative_l2": 1.263322353363037,
+          "p95_relative_l2": 2.2861521244049072
+        },
+        "zero": {
+          "mean_cosine": 0.5176181793212891,
+          "p05_cosine": 0.23274938762187958,
+          "mean_relative_l2": 1.401793360710144,
+          "p95_relative_l2": 2.5062851905822754
+        },
+        "copy": {
+          "mean_cosine": 0.9903812408447266,
+          "p05_cosine": 0.9838542342185974,
+          "mean_relative_l2": 0.14916320145130157,
+          "p95_relative_l2": 0.18478506803512573
+        }
+      },
+      "compact_timing": {
+        "median_ms": 31.119359970092773,
+        "mean_ms": 31.751272455851236,
+        "min_ms": 30.262271881103516,
+        "speedup_vs_full": 1.3443237773732684
+      }
+    },
+    {
+      "mv_threshold_pixels": 4.0,
+      "selected_groups": 1,
+      "total_groups": 54,
+      "keep_ratio": 0.018518518656492233,
+      "variants": {
+        "compact": {
+          "mean_cosine": 0.16992565989494324,
+          "p05_cosine": 0.16992565989494324,
+          "mean_relative_l2": 1.822658658027649,
+          "p95_relative_l2": 1.822658658027649
+        },
+        "zero": {
+          "mean_cosine": 0.20624522864818573,
+          "p05_cosine": 0.20624522864818573,
+          "mean_relative_l2": 1.2039735317230225,
+          "p95_relative_l2": 1.2039735317230225
+        },
+        "copy": {
+          "mean_cosine": 0.9764952063560486,
+          "p05_cosine": 0.9764952063560486,
+          "mean_relative_l2": 0.29263779520988464,
+          "p95_relative_l2": 0.29263779520988464
+        }
+      },
+      "compact_timing": {
+        "median_ms": 33.82067108154297,
+        "mean_ms": 33.7239315032959,
+        "min_ms": 30.920703887939453,
+        "speedup_vs_full": 1.2369504863924485
+      }
+    }
+  ],
+  "timing_scope": "ViT transformer blocks plus native patch merger; excludes decode, preprocessing, patch embedding, and LLM"
+}

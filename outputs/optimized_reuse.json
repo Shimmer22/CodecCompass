@@ -1,0 +1,393 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "threshold_pixels": 2.0,
+  "records": [
+    {
+      "name": "01_applyeyemakeup",
+      "steps": [
+        {
+          "p_frame": 1,
+          "keep_ratio": 0.09259259700775146,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999956488609314,
+            "p05_cosine": 0.9999982118606567,
+            "mean_relative_l2": 0.0013964371755719185,
+            "p95_relative_l2": 0.002223271643742919
+          },
+          "max_abs_vs_loop": 0.140625,
+          "full_ms": 39.67982482910156,
+          "codecsight_ms": 34.90707206726074,
+          "optimized_reuse_ms": 30.60582447052002,
+          "codecsight_speedup": 1.1367273872940256,
+          "optimized_reuse_speedup": 1.2964795268731204,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.01301499904,
+            "compute_fraction": 0.12157968765305123,
+            "compute_upper_bound_speedup": 8.22505814337732
+          }
+        },
+        {
+          "p_frame": 2,
+          "keep_ratio": 0.0555555559694767,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999984502792358,
+            "p05_cosine": 0.999999463558197,
+            "mean_relative_l2": 0.0008504355791956186,
+            "p95_relative_l2": 0.0013367460342124104
+          },
+          "max_abs_vs_loop": 0.0234375,
+          "full_ms": 39.1572151184082,
+          "codecsight_ms": 34.66342353820801,
+          "optimized_reuse_ms": 31.072192192077637,
+          "codecsight_speedup": 1.1296407313965073,
+          "optimized_reuse_speedup": 1.2602012396277587,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.00918679552,
+            "compute_fraction": 0.08581850266921344,
+            "compute_upper_bound_speedup": 11.652498807331678
+          }
+        },
+        {
+          "p_frame": 3,
+          "keep_ratio": 0.2222222238779068,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999983310699463,
+            "p05_cosine": 0.9999964833259583,
+            "mean_relative_l2": 0.0014196336269378662,
+            "p95_relative_l2": 0.0037031490355730057
+          },
+          "max_abs_vs_loop": 0.109375,
+          "full_ms": 40.01740837097168,
+          "codecsight_ms": 33.972177505493164,
+          "optimized_reuse_ms": 31.635903358459473,
+          "codecsight_speedup": 1.1779465229893205,
+          "optimized_reuse_speedup": 1.2649364842705206,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.02645041152,
+            "compute_fraction": 0.24708666985013222,
+            "compute_upper_bound_speedup": 4.047162886636253
+          }
+        },
+        {
+          "p_frame": 4,
+          "keep_ratio": 0.25925925374031067,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999974370002747,
+            "p05_cosine": 0.9999959468841553,
+            "mean_relative_l2": 0.001683712238445878,
+            "p95_relative_l2": 0.003255295567214489
+          },
+          "max_abs_vs_loop": 0.1875,
+          "full_ms": 39.0302734375,
+          "codecsight_ms": 37.328895568847656,
+          "optimized_reuse_ms": 32.986961364746094,
+          "codecsight_speedup": 1.0455780392836536,
+          "optimized_reuse_speedup": 1.1832030542592664,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.03028779008,
+            "compute_fraction": 0.2829335635223822,
+            "compute_upper_bound_speedup": 3.5343986324934273
+          }
+        }
+      ]
+    },
+    {
+      "name": "05_balancebeam",
+      "steps": [
+        {
+          "p_frame": 1,
+          "keep_ratio": 0.20370370149612427,
+          "optimized_vs_loop": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999999403953552,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "max_abs_vs_loop": 0.0,
+          "full_ms": 41.90105628967285,
+          "codecsight_ms": 36.43929481506348,
+          "optimized_reuse_ms": 36.10464096069336,
+          "codecsight_speedup": 1.149886585410856,
+          "optimized_reuse_speedup": 1.160544882174288,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.02453860352,
+            "compute_fraction": 0.2292275045303164,
+            "compute_upper_bound_speedup": 4.362478237718395
+          }
+        },
+        {
+          "p_frame": 2,
+          "keep_ratio": 0.2222222238779068,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999912977218628,
+            "p05_cosine": 0.9999930262565613,
+            "mean_relative_l2": 0.001797485863789916,
+            "p95_relative_l2": 0.004494882188737392
+          },
+          "max_abs_vs_loop": 0.140625,
+          "full_ms": 40.65060806274414,
+          "codecsight_ms": 36.55219078063965,
+          "optimized_reuse_ms": 35.017215728759766,
+          "codecsight_speedup": 1.1121250790876063,
+          "optimized_reuse_speedup": 1.160874935849273,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.02647793664,
+            "compute_fraction": 0.24734379591536879,
+            "compute_upper_bound_speedup": 4.042955661366822
+          }
+        },
+        {
+          "p_frame": 3,
+          "keep_ratio": 0.31481480598449707,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999983906745911,
+            "p05_cosine": 0.9999958276748657,
+            "mean_relative_l2": 0.0013705608434975147,
+            "p95_relative_l2": 0.0029455365147441626
+          },
+          "max_abs_vs_loop": 0.28125,
+          "full_ms": 42.415103912353516,
+          "codecsight_ms": 37.430641174316406,
+          "optimized_reuse_ms": 31.63271999359131,
+          "codecsight_speedup": 1.1331653047251906,
+          "optimized_reuse_speedup": 1.340861738128959,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.0360278016,
+            "compute_fraction": 0.33655391382603583,
+            "compute_upper_bound_speedup": 2.9712921434540154
+          }
+        },
+        {
+          "p_frame": 4,
+          "keep_ratio": 0.12962962687015533,
+          "optimized_vs_loop": {
+            "mean_cosine": 1.0,
+            "p05_cosine": 0.9999998807907104,
+            "mean_relative_l2": 0.0,
+            "p95_relative_l2": 0.0
+          },
+          "max_abs_vs_loop": 0.0,
+          "full_ms": 42.27479934692383,
+          "codecsight_ms": 36.21721649169922,
+          "optimized_reuse_ms": 36.51238250732422,
+          "codecsight_speedup": 1.1672569965892594,
+          "optimized_reuse_speedup": 1.157820893732248,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.0168753152,
+            "compute_fraction": 0.15764085304633166,
+            "compute_upper_bound_speedup": 6.343533295306982
+          }
+        }
+      ]
+    },
+    {
+      "name": "07_baseballpitch",
+      "steps": [
+        {
+          "p_frame": 1,
+          "keep_ratio": 0.42592594027519226,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999951124191284,
+            "p05_cosine": 0.9999740719795227,
+            "mean_relative_l2": 0.002338750520721078,
+            "p95_relative_l2": 0.010089006274938583
+          },
+          "max_abs_vs_loop": 0.1640625,
+          "full_ms": 43.00705528259277,
+          "codecsight_ms": 39.122432708740234,
+          "optimized_reuse_ms": 34.62081718444824,
+          "codecsight_speedup": 1.0992939933662327,
+          "optimized_reuse_speedup": 1.242231084652492,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.04752846848,
+            "compute_fraction": 0.44398745898227054,
+            "compute_upper_bound_speedup": 2.2523158701199537
+          }
+        },
+        {
+          "p_frame": 2,
+          "keep_ratio": 0.8518518805503845,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9998512268066406,
+            "p05_cosine": 0.9993916153907776,
+            "mean_relative_l2": 0.012159044854342937,
+            "p95_relative_l2": 0.04928199574351311
+          },
+          "max_abs_vs_loop": 0.8125,
+          "full_ms": 40.74086380004883,
+          "codecsight_ms": 41.46732711791992,
+          "optimized_reuse_ms": 35.40275192260742,
+          "codecsight_speedup": 0.9824810671832004,
+          "optimized_reuse_speedup": 1.1507823993205626,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.09168584704,
+            "compute_fraction": 0.8564838622783818,
+            "compute_upper_bound_speedup": 1.1675643220408645
+          }
+        },
+        {
+          "p_frame": 3,
+          "keep_ratio": 0.9074074029922485,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999947547912598,
+            "p05_cosine": 0.9999908208847046,
+            "mean_relative_l2": 0.003104020142927766,
+            "p95_relative_l2": 0.0066172112710773945
+          },
+          "max_abs_vs_loop": 0.09375,
+          "full_ms": 40.51353454589844,
+          "codecsight_ms": 38.79347038269043,
+          "optimized_reuse_ms": 32.36502456665039,
+          "codecsight_speedup": 1.0443390123708938,
+          "optimized_reuse_speedup": 1.2517690033717583,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.09743273984,
+            "compute_fraction": 0.9101684940983445,
+            "compute_upper_bound_speedup": 1.0986976658543282
+          }
+        },
+        {
+          "p_frame": 4,
+          "keep_ratio": 0.5555555820465088,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999949932098389,
+            "p05_cosine": 0.9999892115592957,
+            "mean_relative_l2": 0.002335763769224286,
+            "p95_relative_l2": 0.006562837865203619
+          },
+          "max_abs_vs_loop": 0.09375,
+          "full_ms": 41.931264877319336,
+          "codecsight_ms": 37.91512107849121,
+          "optimized_reuse_ms": 34.24241638183594,
+          "codecsight_speedup": 1.105924593792381,
+          "optimized_reuse_speedup": 1.2245416447760382,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.06097076224,
+            "compute_fraction": 0.5695587226956607,
+            "compute_upper_bound_speedup": 1.75574521142808
+          }
+        }
+      ]
+    },
+    {
+      "name": "10_benchpress",
+      "steps": [
+        {
+          "p_frame": 1,
+          "keep_ratio": 1.0,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9990901350975037,
+            "p05_cosine": 0.9987002611160278,
+            "mean_relative_l2": 0.015641972422599792,
+            "p95_relative_l2": 0.0537041537463665
+          },
+          "max_abs_vs_loop": 2.2890625,
+          "full_ms": 39.04972839355469,
+          "codecsight_ms": 41.71152114868164,
+          "optimized_reuse_ms": 37.80027198791504,
+          "codecsight_speedup": 0.9361856704856452,
+          "optimized_reuse_speedup": 1.0330541644260949,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.10704912384,
+            "compute_fraction": 1.0,
+            "compute_upper_bound_speedup": 1.0
+          }
+        },
+        {
+          "p_frame": 2,
+          "keep_ratio": 0.9074074029922485,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999885559082031,
+            "p05_cosine": 0.999954879283905,
+            "mean_relative_l2": 0.004403887782245874,
+            "p95_relative_l2": 0.010392486117780209
+          },
+          "max_abs_vs_loop": 0.171875,
+          "full_ms": 38.95390510559082,
+          "codecsight_ms": 43.26603317260742,
+          "optimized_reuse_ms": 34.19392013549805,
+          "codecsight_speedup": 0.900334563841025,
+          "optimized_reuse_speedup": 1.139205594188402,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.09744879616,
+            "compute_fraction": 0.910318484303066,
+            "compute_upper_bound_speedup": 1.0985166370268684
+          }
+        },
+        {
+          "p_frame": 3,
+          "keep_ratio": 0.7037037014961243,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999974370002747,
+            "p05_cosine": 0.9999919533729553,
+            "mean_relative_l2": 0.0023306403309106827,
+            "p95_relative_l2": 0.00528682442381978
+          },
+          "max_abs_vs_loop": 0.15625,
+          "full_ms": 41.54060745239258,
+          "codecsight_ms": 39.849870681762695,
+          "optimized_reuse_ms": 33.33220863342285,
+          "codecsight_speedup": 1.0424276601580955,
+          "optimized_reuse_speedup": 1.2462602736363233,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.07636615168,
+            "compute_fraction": 0.7133748408267215,
+            "compute_upper_bound_speedup": 1.4017875915572129
+          }
+        },
+        {
+          "p_frame": 4,
+          "keep_ratio": 0.6666666865348816,
+          "optimized_vs_loop": {
+            "mean_cosine": 0.9999973177909851,
+            "p05_cosine": 0.9999945759773254,
+            "mean_relative_l2": 0.002297148806974292,
+            "p95_relative_l2": 0.004381387960165739
+          },
+          "max_abs_vs_loop": 0.328125,
+          "full_ms": 40.00704002380371,
+          "codecsight_ms": 36.70975875854492,
+          "optimized_reuse_ms": 32.25907230377197,
+          "codecsight_speedup": 1.0898202923899978,
+          "optimized_reuse_speedup": 1.2401794957732182,
+          "bound": {
+            "full_transformer_tmac": 0.10704912384,
+            "reuse_transformer_tmac": 0.07248289792,
+            "compute_fraction": 0.6770994037124106,
+            "compute_upper_bound_speedup": 1.4768880234086534
+          }
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "keep_ratio": 0.46990741160698235,
+    "full_ms": 40.67939305305481,
+    "codecsight_ms": 37.896652936935425,
+    "optimized_reuse_ms": 33.73652023077011,
+    "codecsight_speedup": 1.0783208437727432,
+    "optimized_reuse_speedup": 1.2095591509412702,
+    "aggregate_compute_upper_bound_speedup": 2.054132619071081,
+    "aggregate_measured_speedup": 1.2057969457072903,
+    "max_abs_vs_loop": 2.2890625,
+    "mean_cosine_vs_loop": 0.9999305680394173
+  },
+  "peak_cuda_gib": 1.519808292388916,
+  "notes": "The upper bound counts transformer MACs and assumes perfect scaling. It excludes cache memory traffic, masking overhead, launch latency, and merger cost. Timings start after patch embedding."
+}

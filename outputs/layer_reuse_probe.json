@@ -1,0 +1,760 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\01_applyeyemakeup.mp4",
+  "frame_index": 11,
+  "picture_type": "2",
+  "grid_thw": [
+    1,
+    12,
+    18
+  ],
+  "full_attention_blocks": [
+    7,
+    15,
+    23,
+    31
+  ],
+  "records": [
+    {
+      "mv_threshold_pixels": 0.25,
+      "selected_groups": 43,
+      "total_groups": 54,
+      "keep_ratio": 0.7962962985038757,
+      "policies": [
+        {
+          "policy": "copy_full",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.997502326965332,
+            "p05_cosine": 0.9918777942657471,
+            "mean_relative_l2": 0.07314831018447876,
+            "p95_relative_l2": 0.19916455447673798
+          },
+          "estimated_compute_fraction": 1.0,
+          "idealized_speedup": 1.0,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9999825358390808,
+              "static_cosine": 0.9993603825569153
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9998400211334229,
+              "static_cosine": 0.9987335205078125
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9988927841186523,
+              "static_cosine": 0.9982962608337402
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9997249841690063,
+              "static_cosine": 0.999491810798645
+            }
+          ]
+        },
+        {
+          "policy": "partial_fullatt_only",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9960543513298035,
+            "p05_cosine": 0.9855380058288574,
+            "mean_relative_l2": 0.08967275172472,
+            "p95_relative_l2": 0.17915664613246918
+          },
+          "estimated_compute_fraction": 0.9745370373129845,
+          "idealized_speedup": 1.0261282657426982,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9999825358390808,
+              "static_cosine": 0.9987972974777222
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.999779999256134,
+              "static_cosine": 0.9970730543136597
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9986025094985962,
+              "static_cosine": 0.994426429271698
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9996013045310974,
+              "static_cosine": 0.9988486766815186
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 7,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9968850016593933,
+            "p05_cosine": 0.9899870157241821,
+            "mean_relative_l2": 0.08206610381603241,
+            "p95_relative_l2": 0.20557250082492828
+          },
+          "estimated_compute_fraction": 0.9554398152977228,
+          "idealized_speedup": 1.046638400440107,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.999972403049469,
+              "static_cosine": 0.9990490674972534
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9997793436050415,
+              "static_cosine": 0.9981769323348999
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9987911581993103,
+              "static_cosine": 0.997098445892334
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9996675848960876,
+              "static_cosine": 0.9993011355400085
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 15,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9907457232475281,
+            "p05_cosine": 0.9785944819450378,
+            "mean_relative_l2": 0.11092908680438995,
+            "p95_relative_l2": 0.24292907118797302
+          },
+          "estimated_compute_fraction": 0.9045138899236917,
+          "idealized_speedup": 1.1055662175451655,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.999972403049469,
+              "static_cosine": 0.9987972974777222
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9997226595878601,
+              "static_cosine": 0.9973599910736084
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9977723956108093,
+              "static_cosine": 0.9966002702713013
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9990672469139099,
+              "static_cosine": 0.9993106126785278
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 23,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9955446124076843,
+            "p05_cosine": 0.9841006994247437,
+            "mean_relative_l2": 0.09459123015403748,
+            "p95_relative_l2": 0.18580912053585052
+          },
+          "estimated_compute_fraction": 0.8535879645496607,
+          "idealized_speedup": 1.1715254215511157,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.999972403049469,
+              "static_cosine": 0.9987972974777222
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9997226595878601,
+              "static_cosine": 0.9970730543136597
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9983238577842712,
+              "static_cosine": 0.9950343370437622
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.999536395072937,
+              "static_cosine": 0.9992806315422058
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 31,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9956091046333313,
+            "p05_cosine": 0.9849264025688171,
+            "mean_relative_l2": 0.0936032086610794,
+            "p95_relative_l2": 0.17925003170967102
+          },
+          "estimated_compute_fraction": 0.8026620391756296,
+          "idealized_speedup": 1.2458543586128048,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.999972403049469,
+              "static_cosine": 0.9987972974777222
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9997226595878601,
+              "static_cosine": 0.9970730543136597
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9983238577842712,
+              "static_cosine": 0.994426429271698
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9995595216751099,
+              "static_cosine": 0.9989697337150574
+            }
+          ]
+        },
+        {
+          "policy": "partial_all",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9956091046333313,
+            "p05_cosine": 0.9849264025688171,
+            "mean_relative_l2": 0.0936032086610794,
+            "p95_relative_l2": 0.17925003170967102
+          },
+          "estimated_compute_fraction": 0.7962962985038757,
+          "idealized_speedup": 1.2558139500068677,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.999972403049469,
+              "static_cosine": 0.9987972974777222
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9997226595878601,
+              "static_cosine": 0.9970730543136597
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9983238577842712,
+              "static_cosine": 0.994426429271698
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9995595216751099,
+              "static_cosine": 0.9988486766815186
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mv_threshold_pixels": 1.0,
+      "selected_groups": 25,
+      "total_groups": 54,
+      "keep_ratio": 0.46296295523643494,
+      "policies": [
+        {
+          "policy": "copy_full",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9910570979118347,
+            "p05_cosine": 0.9760560393333435,
+            "mean_relative_l2": 0.1320721060037613,
+            "p95_relative_l2": 0.27891722321510315
+          },
+          "estimated_compute_fraction": 1.0,
+          "idealized_speedup": 1.0,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998450875282288,
+              "static_cosine": 0.9986776113510132
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.999363362789154,
+              "static_cosine": 0.9975904226303101
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9951635599136353,
+              "static_cosine": 0.9788147211074829
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9993335008621216,
+              "static_cosine": 0.999190628528595
+            }
+          ]
+        },
+        {
+          "policy": "partial_fullatt_only",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9844974279403687,
+            "p05_cosine": 0.9717821478843689,
+            "mean_relative_l2": 0.1639411449432373,
+            "p95_relative_l2": 0.3245874345302582
+          },
+          "estimated_compute_fraction": 0.9328703694045544,
+          "idealized_speedup": 1.0719602988765675,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998450875282288,
+              "static_cosine": 0.9981595873832703
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9991546273231506,
+              "static_cosine": 0.9950506091117859
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.994758129119873,
+              "static_cosine": 0.9729447364807129
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9989103674888611,
+              "static_cosine": 0.9986593127250671
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 7,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9791296124458313,
+            "p05_cosine": 0.9578659534454346,
+            "mean_relative_l2": 0.15293335914611816,
+            "p95_relative_l2": 0.3104148507118225
+          },
+          "estimated_compute_fraction": 0.8825231464579701,
+          "idealized_speedup": 1.1331147562684631,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998041391372681,
+              "static_cosine": 0.9984009265899658
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.999149739742279,
+              "static_cosine": 0.997268557548523
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9938949346542358,
+              "static_cosine": 0.9802525639533997
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9988179802894592,
+              "static_cosine": 0.9991273283958435
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 15,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9805644154548645,
+            "p05_cosine": 0.9806838631629944,
+            "mean_relative_l2": 0.15054091811180115,
+            "p95_relative_l2": 0.2922241687774658
+          },
+          "estimated_compute_fraction": 0.7482638852670789,
+          "idealized_speedup": 1.3364269206218187,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998041391372681,
+              "static_cosine": 0.9981595873832703
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9989351630210876,
+              "static_cosine": 0.9955519437789917
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9947584271430969,
+              "static_cosine": 0.9847410917282104
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9989263415336609,
+              "static_cosine": 0.9989541172981262
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 23,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9826420545578003,
+            "p05_cosine": 0.9478190541267395,
+            "mean_relative_l2": 0.1702948957681656,
+            "p95_relative_l2": 0.40583908557891846
+          },
+          "estimated_compute_fraction": 0.6140046240761876,
+          "idealized_speedup": 1.6286522296221615,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998041391372681,
+              "static_cosine": 0.9981595873832703
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9989351630210876,
+              "static_cosine": 0.9950506091117859
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9926837682723999,
+              "static_cosine": 0.9735623598098755
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.998602032661438,
+              "static_cosine": 0.9987679719924927
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 31,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9812183976173401,
+            "p05_cosine": 0.9540491700172424,
+            "mean_relative_l2": 0.1753254234790802,
+            "p95_relative_l2": 0.38277357816696167
+          },
+          "estimated_compute_fraction": 0.47974536288529634,
+          "idealized_speedup": 2.0844391157546065,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998041391372681,
+              "static_cosine": 0.9981595873832703
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9989351630210876,
+              "static_cosine": 0.9950506091117859
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9926837682723999,
+              "static_cosine": 0.9729447364807129
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9985263347625732,
+              "static_cosine": 0.9987100958824158
+            }
+          ]
+        },
+        {
+          "policy": "partial_all",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9812183976173401,
+            "p05_cosine": 0.9540491700172424,
+            "mean_relative_l2": 0.1753254234790802,
+            "p95_relative_l2": 0.38277357816696167
+          },
+          "estimated_compute_fraction": 0.46296295523643494,
+          "idealized_speedup": 2.16000003604889,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9998041391372681,
+              "static_cosine": 0.9981595873832703
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9989351630210876,
+              "static_cosine": 0.9950506091117859
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9926837682723999,
+              "static_cosine": 0.9729447364807129
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9985263347625732,
+              "static_cosine": 0.9986593127250671
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mv_threshold_pixels": 2.0,
+      "selected_groups": 7,
+      "total_groups": 54,
+      "keep_ratio": 0.12962962687015533,
+      "policies": [
+        {
+          "policy": "copy_full",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9903812408447266,
+            "p05_cosine": 0.9838542342185974,
+            "mean_relative_l2": 0.14916320145130157,
+            "p95_relative_l2": 0.18478506803512573
+          },
+          "estimated_compute_fraction": 1.0,
+          "idealized_speedup": 1.0,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9995105266571045,
+              "static_cosine": 0.9973540306091309
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9985325932502747,
+              "static_cosine": 0.9933070540428162
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9963858723640442,
+              "static_cosine": 0.9718202352523804
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9991005063056946,
+              "static_cosine": 0.9972988963127136
+            }
+          ]
+        },
+        {
+          "policy": "partial_fullatt_only",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9898804426193237,
+            "p05_cosine": 0.9850831031799316,
+            "mean_relative_l2": 0.15424945950508118,
+            "p95_relative_l2": 0.19360870122909546
+          },
+          "estimated_compute_fraction": 0.8912037033587694,
+          "idealized_speedup": 1.1220779225122146,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9995105266571045,
+              "static_cosine": 0.9970740079879761
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9982727766036987,
+              "static_cosine": 0.9926830530166626
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9954886436462402,
+              "static_cosine": 0.9717684388160706
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9990794062614441,
+              "static_cosine": 0.9970036745071411
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 7,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9881243705749512,
+            "p05_cosine": 0.9773640036582947,
+            "mean_relative_l2": 0.16047310829162598,
+            "p95_relative_l2": 0.21469108760356903
+          },
+          "estimated_compute_fraction": 0.8096064808778465,
+          "idealized_speedup": 1.2351679780474487,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9994467496871948,
+              "static_cosine": 0.9971836805343628
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9982545375823975,
+              "static_cosine": 0.993608295917511
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9961788058280945,
+              "static_cosine": 0.9725421667098999
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9990001916885376,
+              "static_cosine": 0.9977748394012451
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 15,
+          "selected_group_metrics": {
+            "mean_cosine": 0.98830246925354,
+            "p05_cosine": 0.9836375713348389,
+            "mean_relative_l2": 0.168563574552536,
+            "p95_relative_l2": 0.22275026142597198
+          },
+          "estimated_compute_fraction": 0.5920138875953853,
+          "idealized_speedup": 1.6891495638079603,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9994467496871948,
+              "static_cosine": 0.9970740079879761
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9978997707366943,
+              "static_cosine": 0.992888867855072
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9947785139083862,
+              "static_cosine": 0.9726423621177673
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9988875985145569,
+              "static_cosine": 0.9975274205207825
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 23,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9884287118911743,
+            "p05_cosine": 0.9837857484817505,
+            "mean_relative_l2": 0.17140832543373108,
+            "p95_relative_l2": 0.229572132229805
+          },
+          "estimated_compute_fraction": 0.37442129431292415,
+          "idealized_speedup": 2.6707882676252006,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9994467496871948,
+              "static_cosine": 0.9970740079879761
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9978997707366943,
+              "static_cosine": 0.9926830530166626
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9942866563796997,
+              "static_cosine": 0.972072958946228
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9989745616912842,
+              "static_cosine": 0.9970352053642273
+            }
+          ]
+        },
+        {
+          "policy": "partial_prefix",
+          "refresh_layer": 31,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9888585209846497,
+            "p05_cosine": 0.9849370121955872,
+            "mean_relative_l2": 0.1601826250553131,
+            "p95_relative_l2": 0.20767726004123688
+          },
+          "estimated_compute_fraction": 0.15682870103046298,
+          "idealized_speedup": 6.376383872526983,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9994467496871948,
+              "static_cosine": 0.9970740079879761
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9978997707366943,
+              "static_cosine": 0.9926830530166626
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9942866563796997,
+              "static_cosine": 0.9717684388160706
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9990454316139221,
+              "static_cosine": 0.9969848394393921
+            }
+          ]
+        },
+        {
+          "policy": "partial_all",
+          "refresh_layer": null,
+          "selected_group_metrics": {
+            "mean_cosine": 0.9888585209846497,
+            "p05_cosine": 0.9849370121955872,
+            "mean_relative_l2": 0.1601826250553131,
+            "p95_relative_l2": 0.20767726004123688
+          },
+          "estimated_compute_fraction": 0.12962962687015533,
+          "idealized_speedup": 7.714285878502596,
+          "full_attention_checkpoints": [
+            {
+              "after_block": 7,
+              "dynamic_cosine": 0.9994467496871948,
+              "static_cosine": 0.9970740079879761
+            },
+            {
+              "after_block": 15,
+              "dynamic_cosine": 0.9978997707366943,
+              "static_cosine": 0.9926830530166626
+            },
+            {
+              "after_block": 23,
+              "dynamic_cosine": 0.9942866563796997,
+              "static_cosine": 0.9717684388160706
+            },
+            {
+              "after_block": 31,
+              "dynamic_cosine": 0.9990454316139221,
+              "static_cosine": 0.9970036745071411
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "method_note": "Quality simulation uses native dense blocks, then restores static outputs from the previous-frame per-layer cache. For dynamic queries this is mathematically equivalent to cached static K/V plus recomputed dynamic Q/K/V, but timing requires custom partial-query kernels and is therefore reported only as an idealized first-order estimate."
+}

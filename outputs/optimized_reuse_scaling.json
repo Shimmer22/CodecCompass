@@ -1,0 +1,68 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\01_applyeyemakeup.mp4",
+  "frame_index": 11,
+  "picture_type": "2",
+  "threshold_pixels": 2.0,
+  "records": [
+    {
+      "temporal_steps": 1,
+      "patches": 216,
+      "keep_ratio": 0.12962962687015533,
+      "full_ms": 40.48486328125,
+      "optimized_ms": 31.20537567138672,
+      "measured_speedup": 1.2973682389721064,
+      "bound": {
+        "full_transformer_tmac": 0.10704912384,
+        "reuse_transformer_tmac": 0.01687990272,
+        "compute_fraction": 0.15768370739053775,
+        "compute_upper_bound_speedup": 6.341809287393808
+      }
+    },
+    {
+      "temporal_steps": 2,
+      "patches": 432,
+      "keep_ratio": 0.12962962687015533,
+      "full_ms": 62.283775329589844,
+      "optimized_ms": 32.47206497192383,
+      "measured_speedup": 1.9180725150507667,
+      "bound": {
+        "full_transformer_tmac": 0.21505376256,
+        "reuse_transformer_tmac": 0.03409158144,
+        "compute_fraction": 0.1585258543453219,
+        "compute_upper_bound_speedup": 6.308119291517384
+      }
+    },
+    {
+      "temporal_steps": 4,
+      "patches": 864,
+      "keep_ratio": 0.12962962687015533,
+      "full_ms": 111.2757797241211,
+      "optimized_ms": 34.21798324584961,
+      "measured_speedup": 3.2519678008088926,
+      "bound": {
+        "full_transformer_tmac": 0.43392958464,
+        "reuse_transformer_tmac": 0.06951026688,
+        "compute_fraction": 0.16018789531870165,
+        "compute_upper_bound_speedup": 6.242668948302562
+      }
+    },
+    {
+      "temporal_steps": 8,
+      "patches": 1728,
+      "keep_ratio": 0.12962962687015533,
+      "full_ms": 202.2696990966797,
+      "optimized_ms": 47.685630798339844,
+      "measured_speedup": 4.241732692015089,
+      "bound": {
+        "full_transformer_tmac": 0.88314740736,
+        "reuse_transformer_tmac": 0.14432894976,
+        "compute_fraction": 0.16342566207768616,
+        "compute_upper_bound_speedup": 6.118990048971863
+      }
+    }
+  ],
+  "peak_cuda_gib": 2.383772373199463,
+  "warning": "Temporal repetition is an operator-scaling probe, not a causal P-frame chain. The current boolean block mask is dense physically; a packed varlen kernel should scale better."
+}

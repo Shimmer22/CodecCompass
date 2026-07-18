@@ -1,0 +1,8 @@
+torch>=2.6.0
+transformers==4.57.6
+huggingface-hub>=0.36.0
+safetensors>=0.5.0
+av>=14.0.0
+numpy>=2.0.0
+Pillow>=11.0.0
+matplotlib>=3.9.0

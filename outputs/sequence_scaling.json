@@ -1,0 +1,238 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "grid_per_step": [
+    1,
+    12,
+    18
+  ],
+  "full_attention_blocks": [
+    7,
+    15,
+    23,
+    31
+  ],
+  "records": [
+    {
+      "temporal_steps": 1,
+      "full_patches": 216,
+      "full_timing": {
+        "median_ms": 44.03263854980469,
+        "mean_ms": 44.65896715436663,
+        "min_ms": 39.70832061767578
+      },
+      "compact": [
+        {
+          "requested_keep_ratio": 0.75,
+          "actual_keep_ratio": 0.7407407760620117,
+          "kept_patches": 160,
+          "timing": {
+            "median_ms": 44.144287109375,
+            "mean_ms": 44.11100333077567,
+            "min_ms": 39.9370231628418,
+            "speedup_vs_full": 0.9974708265354091
+          }
+        },
+        {
+          "requested_keep_ratio": 0.5,
+          "actual_keep_ratio": 0.5,
+          "kept_patches": 108,
+          "timing": {
+            "median_ms": 36.3397102355957,
+            "mean_ms": 36.093772888183594,
+            "min_ms": 33.6814079284668,
+            "speedup_vs_full": 1.2116948171665265
+          }
+        },
+        {
+          "requested_keep_ratio": 0.25,
+          "actual_keep_ratio": 0.25925925374031067,
+          "kept_patches": 56,
+          "timing": {
+            "median_ms": 34.14323043823242,
+            "mean_ms": 34.97241973876953,
+            "min_ms": 32.699039459228516,
+            "speedup_vs_full": 1.289644769538223
+          }
+        },
+        {
+          "requested_keep_ratio": 0.125,
+          "actual_keep_ratio": 0.12962962687015533,
+          "kept_patches": 28,
+          "timing": {
+            "median_ms": 33.309696197509766,
+            "mean_ms": 33.70079530988421,
+            "min_ms": 32.28569412231445,
+            "speedup_vs_full": 1.3219165461225844
+          }
+        }
+      ]
+    },
+    {
+      "temporal_steps": 2,
+      "full_patches": 432,
+      "full_timing": {
+        "median_ms": 61.818878173828125,
+        "mean_ms": 60.91868373325893,
+        "min_ms": 58.393280029296875
+      },
+      "compact": [
+        {
+          "requested_keep_ratio": 0.75,
+          "actual_keep_ratio": 0.7407407760620117,
+          "kept_patches": 320,
+          "timing": {
+            "median_ms": 52.81792068481445,
+            "mean_ms": 53.03764125279018,
+            "min_ms": 49.9944953918457,
+            "speedup_vs_full": 1.1704148397421013
+          }
+        },
+        {
+          "requested_keep_ratio": 0.5,
+          "actual_keep_ratio": 0.5,
+          "kept_patches": 216,
+          "timing": {
+            "median_ms": 42.30758285522461,
+            "mean_ms": 42.70735059465681,
+            "min_ms": 39.657470703125,
+            "speedup_vs_full": 1.461177264259474
+          }
+        },
+        {
+          "requested_keep_ratio": 0.25,
+          "actual_keep_ratio": 0.25925925374031067,
+          "kept_patches": 112,
+          "timing": {
+            "median_ms": 43.065025329589844,
+            "mean_ms": 41.9947019304548,
+            "min_ms": 35.566593170166016,
+            "speedup_vs_full": 1.4354775760773224
+          }
+        },
+        {
+          "requested_keep_ratio": 0.125,
+          "actual_keep_ratio": 0.12962962687015533,
+          "kept_patches": 56,
+          "timing": {
+            "median_ms": 34.74611282348633,
+            "mean_ms": 35.097818919590544,
+            "min_ms": 31.688703536987305,
+            "speedup_vs_full": 1.7791595418996682
+          }
+        }
+      ]
+    },
+    {
+      "temporal_steps": 4,
+      "full_patches": 864,
+      "full_timing": {
+        "median_ms": 107.91219329833984,
+        "mean_ms": 108.0552226475307,
+        "min_ms": 105.42467498779297
+      },
+      "compact": [
+        {
+          "requested_keep_ratio": 0.75,
+          "actual_keep_ratio": 0.7407407760620117,
+          "kept_patches": 640,
+          "timing": {
+            "median_ms": 86.66214752197266,
+            "mean_ms": 87.03305489676339,
+            "min_ms": 84.20146942138672,
+            "speedup_vs_full": 1.2452056218775258
+          }
+        },
+        {
+          "requested_keep_ratio": 0.5,
+          "actual_keep_ratio": 0.5,
+          "kept_patches": 432,
+          "timing": {
+            "median_ms": 68.27212524414062,
+            "mean_ms": 69.21648951939174,
+            "min_ms": 66.51187133789062,
+            "speedup_vs_full": 1.5806186333360301
+          }
+        },
+        {
+          "requested_keep_ratio": 0.25,
+          "actual_keep_ratio": 0.25925925374031067,
+          "kept_patches": 224,
+          "timing": {
+            "median_ms": 50.462528228759766,
+            "mean_ms": 50.8734495980399,
+            "min_ms": 48.17510223388672,
+            "speedup_vs_full": 2.138461886196938
+          }
+        },
+        {
+          "requested_keep_ratio": 0.125,
+          "actual_keep_ratio": 0.12962962687015533,
+          "kept_patches": 112,
+          "timing": {
+            "median_ms": 40.53071975708008,
+            "mean_ms": 40.50504684448242,
+            "min_ms": 37.84294509887695,
+            "speedup_vs_full": 2.6624790762441193
+          }
+        }
+      ]
+    },
+    {
+      "temporal_steps": 8,
+      "full_patches": 1728,
+      "full_timing": {
+        "median_ms": 200.4654083251953,
+        "mean_ms": 201.67769731794084,
+        "min_ms": 199.69024658203125
+      },
+      "compact": [
+        {
+          "requested_keep_ratio": 0.75,
+          "actual_keep_ratio": 0.7407407760620117,
+          "kept_patches": 1280,
+          "timing": {
+            "median_ms": 159.8535614013672,
+            "mean_ms": 160.79234967912947,
+            "min_ms": 156.04115295410156,
+            "speedup_vs_full": 1.2540565663210852
+          }
+        },
+        {
+          "requested_keep_ratio": 0.5,
+          "actual_keep_ratio": 0.5,
+          "kept_patches": 864,
+          "timing": {
+            "median_ms": 126.03084564208984,
+            "mean_ms": 128.78641836983817,
+            "min_ms": 122.24614715576172,
+            "speedup_vs_full": 1.5906059132102417
+          }
+        },
+        {
+          "requested_keep_ratio": 0.25,
+          "actual_keep_ratio": 0.25925925374031067,
+          "kept_patches": 448,
+          "timing": {
+            "median_ms": 89.94713592529297,
+            "mean_ms": 90.25311170305524,
+            "min_ms": 87.37792205810547,
+            "speedup_vs_full": 2.2287025180178617
+          }
+        },
+        {
+          "requested_keep_ratio": 0.125,
+          "actual_keep_ratio": 0.12962962687015533,
+          "kept_patches": 224,
+          "timing": {
+            "median_ms": 55.100257873535156,
+            "mean_ms": 54.38938576834543,
+            "min_ms": 50.06233596801758,
+            "speedup_vs_full": 3.6381936502964995
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Synthetic repeated content isolates sequence-length effects; masks are packed into dense tensors before attention."
+}

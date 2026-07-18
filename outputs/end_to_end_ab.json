@@ -1,0 +1,283 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "threshold": 2.0,
+  "num_images": 4,
+  "llm_device": "cpu",
+  "vision_peak_cuda_gib": 1.4575071334838867,
+  "llm_peak_cuda_gib": 0.0,
+  "forced_choice": [
+    "Yes",
+    "No"
+  ],
+  "records": [
+    {
+      "name": "apply_lipstick_negative",
+      "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\02_applylipstick.mp4",
+      "frame_index": 11,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "keep_ratio": 0.24074074625968933,
+      "scores": {
+        "full": {
+          "choice": "No",
+          "p_yes_normalized": 0.0013110009022057056,
+          "p_no_normalized": 0.9986889958381653,
+          "yes_logprob": -6.637301445007324,
+          "no_logprob": -0.0016487350221723318,
+          "input_tokens": 91,
+          "visual_tokens": 54
+        },
+        "codecsight": {
+          "choice": "No",
+          "p_yes_normalized": 0.06992580741643906,
+          "p_no_normalized": 0.9300742149353027,
+          "yes_logprob": -2.6614463329315186,
+          "no_logprob": -0.07361675053834915,
+          "input_tokens": 50,
+          "visual_tokens": 13,
+          "kl_full_to_variant": 0.0663246363401413,
+          "baseline_choice_logprob_delta": -0.07196801900863647,
+          "matches_baseline_choice": true
+        },
+        "block31_selected": {
+          "choice": "No",
+          "p_yes_normalized": 0.005126821342855692,
+          "p_no_normalized": 0.9948731064796448,
+          "yes_logprob": -5.273596286773682,
+          "no_logprob": -0.005466749891638756,
+          "input_tokens": 50,
+          "visual_tokens": 13,
+          "kl_full_to_variant": 0.002068924019113183,
+          "baseline_choice_logprob_delta": -0.003818014869466424,
+          "matches_baseline_choice": true
+        },
+        "block31_refresh": {
+          "choice": "No",
+          "p_yes_normalized": 0.0012822204735130072,
+          "p_no_normalized": 0.9987177848815918,
+          "yes_logprob": -6.659632205963135,
+          "no_logprob": -0.0017534609651193023,
+          "input_tokens": 91,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 2.5822737370617688e-05,
+          "baseline_choice_logprob_delta": -0.00010472594294697046,
+          "matches_baseline_choice": true
+        },
+        "copy_full": {
+          "choice": "No",
+          "p_yes_normalized": 0.001208862871862948,
+          "p_no_normalized": 0.9987911581993103,
+          "yes_logprob": -6.718603610992432,
+          "no_logprob": -0.0017379907658323646,
+          "input_tokens": 91,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 5.4123345762491226e-05,
+          "baseline_choice_logprob_delta": -8.925574366003275e-05,
+          "matches_baseline_choice": true
+        }
+      }
+    },
+    {
+      "name": "balance_beam_positive",
+      "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\05_balancebeam.mp4",
+      "frame_index": 11,
+      "picture_type": "3",
+      "question": "Is a person performing on a balance beam?",
+      "keep_ratio": 0.07407407462596893,
+      "scores": {
+        "full": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.9159026741981506,
+          "p_no_normalized": 0.08409729599952698,
+          "yes_logprob": -0.09170401841402054,
+          "no_logprob": -2.479639768600464,
+          "input_tokens": 94,
+          "visual_tokens": 54
+        },
+        "codecsight": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.5906593203544617,
+          "p_no_normalized": 0.40934067964553833,
+          "yes_logprob": -0.5285955667495728,
+          "no_logprob": -0.8952871561050415,
+          "input_tokens": 44,
+          "visual_tokens": 4,
+          "kl_full_to_variant": 0.2715402841567993,
+          "baseline_choice_logprob_delta": -0.4368915557861328,
+          "matches_baseline_choice": true
+        },
+        "block31_selected": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.5662935376167297,
+          "p_no_normalized": 0.43370646238327026,
+          "yes_logprob": -0.5708211660385132,
+          "no_logprob": -0.8375657796859741,
+          "input_tokens": 44,
+          "visual_tokens": 4,
+          "kl_full_to_variant": 0.30531615018844604,
+          "baseline_choice_logprob_delta": -0.47911715507507324,
+          "matches_baseline_choice": true
+        },
+        "block31_refresh": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.9070094227790833,
+          "p_no_normalized": 0.09299058467149734,
+          "yes_logprob": -0.10205470025539398,
+          "no_logprob": -2.379709243774414,
+          "input_tokens": 94,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 0.0005245230277068913,
+          "baseline_choice_logprob_delta": -0.010350681841373444,
+          "matches_baseline_choice": true
+        },
+        "copy_full": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.9176187515258789,
+          "p_no_normalized": 0.08238132297992706,
+          "yes_logprob": -0.09036489576101303,
+          "no_logprob": -2.5007882118225098,
+          "input_tokens": 94,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 5.9569756558630615e-05,
+          "baseline_choice_logprob_delta": 0.0013391226530075073,
+          "matches_baseline_choice": true
+        }
+      }
+    },
+    {
+      "name": "baseball_pitch_positive",
+      "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\07_baseballpitch.mp4",
+      "frame_index": 11,
+      "picture_type": "3",
+      "question": "Is a person pitching or throwing a baseball?",
+      "keep_ratio": 0.4444444477558136,
+      "scores": {
+        "full": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.8903090953826904,
+          "p_no_normalized": 0.10969086736440659,
+          "yes_logprob": -0.12121492624282837,
+          "no_logprob": -2.2151174545288086,
+          "input_tokens": 94,
+          "visual_tokens": 54
+        },
+        "codecsight": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.6187534332275391,
+          "p_no_normalized": 0.38124656677246094,
+          "yes_logprob": -0.4833938479423523,
+          "no_logprob": -0.9676544070243835,
+          "input_tokens": 64,
+          "visual_tokens": 24,
+          "kl_full_to_variant": 0.18915127217769623,
+          "baseline_choice_logprob_delta": -0.3621789216995239,
+          "matches_baseline_choice": true
+        },
+        "block31_selected": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.794322669506073,
+          "p_no_normalized": 0.2056773453950882,
+          "yes_logprob": -0.23366813361644745,
+          "no_logprob": -1.5848491191864014,
+          "input_tokens": 64,
+          "visual_tokens": 24,
+          "kl_full_to_variant": 0.033790405839681625,
+          "baseline_choice_logprob_delta": -0.11245320737361908,
+          "matches_baseline_choice": true
+        },
+        "block31_refresh": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.8989897966384888,
+          "p_no_normalized": 0.10101017355918884,
+          "yes_logprob": -0.10968521982431412,
+          "no_logprob": -2.2957355976104736,
+          "input_tokens": 94,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 0.0011244831839576364,
+          "baseline_choice_logprob_delta": 0.011529706418514252,
+          "matches_baseline_choice": true
+        },
+        "copy_full": {
+          "choice": "Yes",
+          "p_yes_normalized": 0.9002442955970764,
+          "p_no_normalized": 0.09975573420524597,
+          "yes_logprob": -0.1089978814125061,
+          "no_logprob": -2.3089394569396973,
+          "input_tokens": 94,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 0.0007802504696883261,
+          "baseline_choice_logprob_delta": 0.012217044830322266,
+          "matches_baseline_choice": true
+        }
+      }
+    },
+    {
+      "name": "bench_press_negative",
+      "video": "E:\\experiments\\Codec\\data\\generalization_videos\\ucf101_test10\\10_benchpress.mp4",
+      "frame_index": 11,
+      "picture_type": "2",
+      "question": "Is the person applying makeup?",
+      "keep_ratio": 0.9629629850387573,
+      "scores": {
+        "full": {
+          "choice": "No",
+          "p_yes_normalized": 0.03930157423019409,
+          "p_no_normalized": 0.9606983661651611,
+          "yes_logprob": -3.237447500228882,
+          "no_logprob": -0.04105161130428314,
+          "input_tokens": 91,
+          "visual_tokens": 54
+        },
+        "codecsight": {
+          "choice": "No",
+          "p_yes_normalized": 0.022064918652176857,
+          "p_no_normalized": 0.9779350757598877,
+          "yes_logprob": -3.8145878314971924,
+          "no_logprob": -0.02313362993299961,
+          "input_tokens": 89,
+          "visual_tokens": 52,
+          "kl_full_to_variant": 0.005621393211185932,
+          "baseline_choice_logprob_delta": 0.01791798137128353,
+          "matches_baseline_choice": true
+        },
+        "block31_selected": {
+          "choice": "No",
+          "p_yes_normalized": 0.03453931212425232,
+          "p_no_normalized": 0.9654607176780701,
+          "yes_logprob": -3.3666293621063232,
+          "no_logprob": -0.03612205386161804,
+          "input_tokens": 89,
+          "visual_tokens": 52,
+          "kl_full_to_variant": 0.0003266911953687668,
+          "baseline_choice_logprob_delta": 0.0049295574426651,
+          "matches_baseline_choice": true
+        },
+        "block31_refresh": {
+          "choice": "No",
+          "p_yes_normalized": 0.0354374535381794,
+          "p_no_normalized": 0.9645625948905945,
+          "yes_logprob": -3.3409533500671387,
+          "no_logprob": -0.037047792226076126,
+          "input_tokens": 91,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 0.0002135989925591275,
+          "baseline_choice_logprob_delta": 0.004003819078207016,
+          "matches_baseline_choice": true
+        },
+        "copy_full": {
+          "choice": "No",
+          "p_yes_normalized": 0.03360994532704353,
+          "p_no_normalized": 0.966390073299408,
+          "yes_logprob": -3.393892765045166,
+          "no_logprob": -0.03514723852276802,
+          "input_tokens": 91,
+          "visual_tokens": 54,
+          "kl_full_to_variant": 0.0004744158941321075,
+          "baseline_choice_logprob_delta": 0.0059043727815151215,
+          "matches_baseline_choice": true
+        }
+      }
+    }
+  ],
+  "caveat": "This is end-to-end one-token forced-choice inference. CodecSight removes static visual tokens while preserving their original M-RoPE coordinates. It is more stable and memory-efficient than comparing sampled long-form generations."
+}

@@ -1,0 +1,75 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "records": [
+    {
+      "threshold": 0.25,
+      "keep_ratio": 0.7962962985038757,
+      "policies": [
+        {
+          "policy": "partial_fullatt_only",
+          "metrics": {
+            "mean_cosine": 0.9961126446723938,
+            "p05_cosine": 0.9846664071083069,
+            "mean_relative_l2": 0.09034150093793869,
+            "p95_relative_l2": 0.18066421151161194
+          },
+          "prototype_timing": {
+            "median_ms": 45.063232421875,
+            "mean_ms": 45.66385955810547,
+            "min_ms": 44.71091079711914
+          }
+        },
+        {
+          "policy": "partial_all",
+          "metrics": {
+            "mean_cosine": 0.9955909252166748,
+            "p05_cosine": 0.9845404028892517,
+            "mean_relative_l2": 0.09384148567914963,
+            "p95_relative_l2": 0.1810583770275116
+          },
+          "prototype_timing": {
+            "median_ms": 84.9776611328125,
+            "mean_ms": 84.5694580078125,
+            "min_ms": 78.85497283935547
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 2.0,
+      "keep_ratio": 0.12962962687015533,
+      "policies": [
+        {
+          "policy": "partial_fullatt_only",
+          "metrics": {
+            "mean_cosine": 0.9893367290496826,
+            "p05_cosine": 0.9834222793579102,
+            "mean_relative_l2": 0.16023945808410645,
+            "p95_relative_l2": 0.236525759100914
+          },
+          "prototype_timing": {
+            "median_ms": 43.98080062866211,
+            "mean_ms": 43.326054382324216,
+            "min_ms": 37.119998931884766
+          }
+        },
+        {
+          "policy": "partial_all",
+          "metrics": {
+            "mean_cosine": 0.9888678193092346,
+            "p05_cosine": 0.9847676753997803,
+            "mean_relative_l2": 0.16033676266670227,
+            "p95_relative_l2": 0.21219539642333984
+          },
+          "prototype_timing": {
+            "median_ms": 72.63129425048828,
+            "mean_ms": 70.80687942504883,
+            "min_ms": 62.505985260009766
+          }
+        }
+      ]
+    }
+  ],
+  "warning": "Prototype latency uses Python loops and one SDPA launch per occupied window. It validates the operator path but is not an optimized kernel result. Previous-frame cache construction is excluded from current-frame latency."
+}
