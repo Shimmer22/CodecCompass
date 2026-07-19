@@ -1,0 +1,48 @@
+{
+  "clip": "01_applyeyemakeup_f10_ipppp",
+  "comparison": [
+    {
+      "patches": 216,
+      "llm_visual_tokens": 54,
+      "p_frames": 4,
+      "dynamic_ratio": 0.1574074076488614,
+      "full_vit_ms": 37.54900026321411,
+      "reuse_vit_ms": 30.994368076324463,
+      "vit_speedup": 1.211478168251364,
+      "baseline_pipeline_ms": 4853.22997527034,
+      "combined_pipeline_ms": 4834.500018099323,
+      "pipeline_speedup": 1.003874228379542,
+      "combined_mean_kl": 0.0011032833717763424,
+      "memory_incremental_mean_kl": 0.0007224136497825384,
+      "dense_visual_kv_mib": 9.4921875,
+      "combined_visual_kv_mib": 3.341583251953125,
+      "kv_compression_ratio": 2.8406257705690567,
+      "vit_runtime_cache_mib": 51.15234375
+    },
+    {
+      "patches": 1728,
+      "llm_visual_tokens": 432,
+      "p_frames": 4,
+      "dynamic_ratio": 0.09375000139698386,
+      "full_vit_ms": 186.0880184173584,
+      "reuse_vit_ms": 44.16805982589722,
+      "vit_speedup": 4.213180727224263,
+      "baseline_pipeline_ms": 23186.230843398953,
+      "combined_pipeline_ms": 23085.581884802086,
+      "pipeline_speedup": 1.0043598190030083,
+      "combined_mean_kl": 0.0012556659057736397,
+      "memory_incremental_mean_kl": 0.00029697462741751224,
+      "dense_visual_kv_mib": 75.9375,
+      "combined_visual_kv_mib": 26.584182739257812,
+      "kv_compression_ratio": 2.8564917998348087,
+      "vit_runtime_cache_mib": 409.21875,
+      "mean_vit_mac_upper_bound": 10.241901090129184
+    }
+  ],
+  "controlled_1728_patch_probe": {
+    "measured_speedup": 4.241732692015089,
+    "mac_upper_bound": 6.118990048971863,
+    "dynamic_ratio": 0.12962962687015533
+  },
+  "note": "216 and 1728 end-to-end points use the same I+4P clip; the older controlled point repeats temporal inputs and is shown only as an operator cross-check."
+}

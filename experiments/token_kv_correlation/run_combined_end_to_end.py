@@ -22,7 +22,7 @@ SCRIPTS = CODECSIGHT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 sys.path.insert(0, str(HERE))
 
-from benchmark_optimized_reuse import make_block_mask, run_optimized_step  # noqa: E402
+from benchmark_optimized_reuse import make_block_mask, run_optimized_step, transformer_mac_bound  # noqa: E402
 from benchmark_partial_reuse import build_previous_kv  # noqa: E402
 from memory_reduce_core import FrameKV  # noqa: E402
 from probe_layer_reuse import native_cache, patch_dynamic_mask, position_embeddings  # noqa: E402
@@ -64,6 +64,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--warmup", type=int, default=2)
     parser.add_argument("--repeats", type=int, default=6)
     parser.add_argument("--llm-device", choices=("cpu", "cuda"), default="cpu")
+    parser.add_argument("--min-pixels", type=int, default=224 * 224)
+    parser.add_argument("--max-pixels", type=int, default=224 * 224)
     parser.add_argument("--output", type=Path, default=HERE / "outputs/combined_end_to_end.json")
     return parser.parse_args()
 
@@ -79,8 +81,25 @@ def cache_bytes(hidden_cache, kv_cache) -> int:
 
 
 @torch.inference_mode()
-def extract_question_kv(text_model, processor, config, image, visual, question, device):
-    input_ids, attention_mask, position_ids = make_prompt_inputs(processor, image, question, config)
+def extract_question_kv(
+    text_model,
+    processor,
+    config,
+    image,
+    visual,
+    question,
+    device,
+    min_pixels,
+    max_pixels,
+):
+    input_ids, attention_mask, position_ids = make_prompt_inputs(
+        processor,
+        image,
+        question,
+        config,
+        min_pixels=min_pixels,
+        max_pixels=max_pixels,
+    )
     image_id = get_image_token_id(processor)
     input_ids = input_ids.to(device)
     image_positions = torch.nonzero(input_ids[0] == image_id, as_tuple=False).flatten()
@@ -139,6 +158,7 @@ def summarize(records: list[dict], gops: list[dict]) -> dict:
         "mean_full_vit_ms": float(np.mean([item["timing_ms"]["full_vit"] for item in records])),
         "mean_reuse_vit_ms": float(np.mean([item["timing_ms"]["reuse_vit"] for item in records])),
         "vit_speedup": float(sum(item["timing_ms"]["full_vit"] for item in records) / sum(item["timing_ms"]["reuse_vit"] for item in records)),
+        "mean_vit_mac_upper_bound": float(np.mean([item["vit_mac_upper_bound"] for item in records])),
         "mean_baseline_prefill_ms": float(np.mean([item["timing_ms"]["baseline_prefill"] for item in records])),
         "mean_combined_prefill_ms": float(np.mean([item["timing_ms"]["combined_prefill"] for item in records])),
         "mean_kv_encode_ms": float(np.mean([item["timing_ms"]["kv_encode"] for item in records])),
@@ -169,6 +189,8 @@ def main() -> None:
     if not torch.cuda.is_available():
         raise RuntimeError("The optimized ViT path requires CUDA")
     clip_paths = sorted(args.clips.glob("*.mp4"))[: args.max_clips]
+    if not clip_paths:
+        raise FileNotFoundError(f"No MP4 clips found under {args.clips.resolve()}")
     processor = AutoProcessor.from_pretrained(args.model, local_files_only=True, use_fast=False)
     config = AutoConfig.from_pretrained(args.model, local_files_only=True)
     vision = load_vision_tower(args.model, torch.device("cuda"))
@@ -179,7 +201,12 @@ def main() -> None:
         question = QUESTIONS.get(clip_path.stem, "Is the depicted activity taking place?")
         prepared = []
         for image in images:
-            batch = processor.image_processor(images=[image], min_pixels=224 * 224, max_pixels=224 * 224, return_tensors="pt")
+            batch = processor.image_processor(
+                images=[image],
+                min_pixels=args.min_pixels,
+                max_pixels=args.max_pixels,
+                return_tensors="pt",
+            )
             prepared.append((batch["pixel_values"], batch["image_grid_thw"]))
         with torch.inference_mode(), torch.autocast("cuda", dtype=torch.float16):
             raw0, grid_cpu = prepared[0]
@@ -204,12 +231,35 @@ def main() -> None:
                 full_visual = vision.merger(full_cache[-1])[torch.argsort(window_index)].cpu()
                 reuse_cache, reuse_kv = run_optimized_step(vision, groups, dynamic, previous_cache, previous_kv, pos, window_mask)
                 reuse_visual = vision.merger(reuse_cache[-1])[torch.argsort(window_index)].cpu()
-                vision_steps.append({"frame_index": frame_index, "dynamic_ratio": float(selected.float().mean()), "full_ms": full_timing["median_ms"], "reuse_ms": reuse_timing["median_ms"]})
+                vision_steps.append(
+                    {
+                        "frame_index": frame_index,
+                        "dynamic_ratio": float(selected.float().mean()),
+                        "full_ms": full_timing["median_ms"],
+                        "reuse_ms": reuse_timing["median_ms"],
+                        "mac_upper_bound": transformer_mac_bound(vision, dynamic, cu_window)[
+                            "compute_upper_bound_speedup"
+                        ],
+                    }
+                )
                 full_visuals.append(full_visual)
                 reuse_visuals.append(reuse_visual)
                 previous_cache, previous_kv = reuse_cache, reuse_kv
             runtime_cache = cache_bytes(previous_cache, previous_kv)
-        visual_batches.append((clip_path, images, picture_types, question, full_visuals, reuse_visuals, vision_steps, runtime_cache))
+        grid_thw = [int(value) for value in grid_cpu[0].tolist()]
+        visual_batches.append(
+            (
+                clip_path,
+                images,
+                picture_types,
+                question,
+                full_visuals,
+                reuse_visuals,
+                vision_steps,
+                runtime_cache,
+                grid_thw,
+            )
+        )
     vision_peak_gib = torch.cuda.max_memory_allocated() / 2**30
     del vision
     gc.collect()
@@ -221,9 +271,45 @@ def main() -> None:
     yes_id = processor.tokenizer.encode("Yes", add_special_tokens=False)[0]
     no_id = processor.tokenizer.encode("No", add_special_tokens=False)[0]
     records, gops = [], []
-    for clip_path, images, picture_types, question, full_visuals, reuse_visuals, vision_steps, runtime_cache in visual_batches:
-        full_items = [extract_question_kv(text_model, processor, config, image, visual, question, llm_device) for image, visual in zip(images, full_visuals)]
-        reuse_items = [extract_question_kv(text_model, processor, config, image, visual, question, llm_device) for image, visual in zip(images, reuse_visuals)]
+    for (
+        clip_path,
+        images,
+        picture_types,
+        question,
+        full_visuals,
+        reuse_visuals,
+        vision_steps,
+        runtime_cache,
+        grid_thw,
+    ) in visual_batches:
+        full_items = [
+            extract_question_kv(
+                text_model,
+                processor,
+                config,
+                image,
+                visual,
+                question,
+                llm_device,
+                args.min_pixels,
+                args.max_pixels,
+            )
+            for image, visual in zip(images, full_visuals)
+        ]
+        reuse_items = [
+            extract_question_kv(
+                text_model,
+                processor,
+                config,
+                image,
+                visual,
+                question,
+                llm_device,
+                args.min_pixels,
+                args.max_pixels,
+            )
+            for image, visual in zip(images, reuse_visuals)
+        ]
         decoded_memory = [FrameKV(reuse_items[0][0].keys.float(), reuse_items[0][0].values.float())]
         combined_bytes = reuse_items[0][0].dense_bytes
         for frame_index in range(1, len(images)):
@@ -258,6 +344,7 @@ def main() -> None:
                     "question": question,
                     "expected_label": EXPECTED_LABELS.get(clip_path.stem),
                     "dynamic_ratio": vision_step["dynamic_ratio"],
+                    "vit_mac_upper_bound": vision_step["mac_upper_bound"],
                     "memory_groups": groups,
                     "first_token": {
                         "full": full_choice,
@@ -285,13 +372,26 @@ def main() -> None:
                 }
             )
         dense_bytes = sum(item[0].dense_bytes for item in full_items)
-        gops.append({"clip": clip_path.stem, "dense_visual_kv_bytes": dense_bytes, "combined_visual_kv_bytes": combined_bytes, "compression_ratio": dense_bytes / combined_bytes, "vit_reuse_runtime_cache_bytes": runtime_cache})
+        vit_patches = int(np.prod(grid_thw))
+        gops.append(
+            {
+                "clip": clip_path.stem,
+                "grid_thw": grid_thw,
+                "vit_patches": vit_patches,
+                "llm_visual_tokens_per_frame": len(full_visuals[0]),
+                "dense_visual_kv_bytes": dense_bytes,
+                "combined_visual_kv_bytes": combined_bytes,
+                "compression_ratio": dense_bytes / combined_bytes,
+                "vit_reuse_runtime_cache_bytes": runtime_cache,
+            }
+        )
         del full_items, reuse_items, decoded_memory
         gc.collect()
     result = {
         "model": args.model,
         "baseline": "full ViT + full BF16 visual KV",
         "combined": "optimized recursive Block31 full output + ViT-ranked top-75% INT4 residual / bottom-25% reuse",
+        "image_pixel_budget": {"min_pixels": args.min_pixels, "max_pixels": args.max_pixels},
         "timing_scope": "model pipeline only: ViT trunk after patch embedding + CPU LLM prefill + KV encoding + one cache-read decode; video decode and preprocessing excluded",
         "vision_peak_cuda_gib": vision_peak_gib,
         "records": records,

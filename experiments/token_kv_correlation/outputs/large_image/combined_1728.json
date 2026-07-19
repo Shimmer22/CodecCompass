@@ -1,0 +1,299 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "baseline": "full ViT + full BF16 visual KV",
+  "combined": "optimized recursive Block31 full output + ViT-ranked top-75% INT4 residual / bottom-25% reuse",
+  "image_pixel_budget": {
+    "min_pixels": 320000,
+    "max_pixels": 320000
+  },
+  "timing_scope": "model pipeline only: ViT trunk after patch embedding + CPU LLM prefill + KV encoding + one cache-read decode; video decode and preprocessing excluded",
+  "vision_peak_cuda_gib": 2.5133557319641113,
+  "records": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.030092593282461166,
+      "vit_mac_upper_bound": 14.825145446120578,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0009328777086921036,
+          "p_no": 0.9990671277046204
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.0012417430989444256,
+          "p_no": 0.9987583160400391
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 4.73208783660084e-05,
+          "label_logprob_delta": -0.0003536040894687176,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.00010033859871327877,
+          "label_logprob_delta": -0.004359036684036255,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.00035099033266305923,
+          "label_logprob_delta": -0.008287511765956879,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 7.751933299005032e-05,
+          "label_logprob_delta": -0.003928475081920624,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 186.5727767944336,
+        "reuse_vit": 34.78731155395508,
+        "baseline_prefill": 22833.286000066437,
+        "combined_prefill": 22685.02219999209,
+        "kv_encode": 137.06989993806928,
+        "baseline_decode": 340.4015999985859,
+        "vit_only_decode": 432.04089999198914,
+        "combined_decode": 422.89729998447,
+        "baseline_total": 23360.260376859456,
+        "combined_total": 23279.776711468585
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.02777777798473835,
+      "vit_mac_upper_bound": 15.32151096959842,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0010612355545163155,
+          "p_no": 0.9989387392997742
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.0012152103008702397,
+          "p_no": 0.9987848401069641
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 1.075750060408609e-05,
+          "label_logprob_delta": -0.0001702428562566638,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.002133866772055626,
+          "label_logprob_delta": -0.020192548632621765,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0004529627040028572,
+          "label_logprob_delta": -0.008922815322875977,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0006624720990657806,
+          "label_logprob_delta": 0.011269733309745789,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 184.83609771728516,
+        "reuse_vit": 34.53478240966797,
+        "baseline_prefill": 22481.21420003008,
+        "combined_prefill": 22573.49239999894,
+        "kv_encode": 18.384200055152178,
+        "baseline_decode": 437.88779992610216,
+        "vit_only_decode": 444.48259996715933,
+        "combined_decode": 459.74479999858886,
+        "baseline_total": 23103.93809767347,
+        "combined_total": 23086.15618246235
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.12268518656492233,
+      "vit_mac_upper_bound": 6.3871647214390475,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0010070186108350754,
+          "p_no": 0.9989929795265198
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.001114618149586022,
+          "p_no": 0.9988853335380554
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 6.635730642301496e-06,
+          "label_logprob_delta": -0.00012822996359318495,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0016569346189498901,
+          "label_logprob_delta": -0.01787342131137848,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.001527169719338417,
+          "label_logprob_delta": -0.017113327980041504,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 2.972374204546213e-06,
+          "label_logprob_delta": 0.0007600933313369751,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 186.17588806152344,
+        "reuse_vit": 46.29788780212402,
+        "baseline_prefill": 22529.342000023462,
+        "combined_prefill": 22533.322499948554,
+        "kv_encode": 18.292500055395067,
+        "baseline_decode": 416.73669998999685,
+        "vit_only_decode": 402.01219997834414,
+        "combined_decode": 388.33479990717024,
+        "baseline_total": 23132.254588074982,
+        "combined_total": 22986.247687713243
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.1944444477558136,
+      "vit_mac_upper_bound": 4.433783223358695,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0009000933496281505,
+          "p_no": 0.9990999698638916
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.0012174672447144985,
+          "p_no": 0.9987825751304626
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 5.2084742492297664e-05,
+          "label_logprob_delta": -0.00036778347566723824,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0009757969528436661,
+          "label_logprob_delta": -0.013593681156635284,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0026915408670902252,
+          "label_logprob_delta": -0.02335580438375473,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0004449347034096718,
+          "label_logprob_delta": -0.009762123227119446,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 186.7673110961914,
+        "reuse_vit": 61.0522575378418,
+        "baseline_prefill": 22569.686500006355,
+        "combined_prefill": 22521.811199956574,
+        "kv_encode": 17.790300073102117,
+        "baseline_decode": 392.0164998853579,
+        "vit_only_decode": 384.16110002435744,
+        "combined_decode": 389.4931999966502,
+        "baseline_total": 23148.470310987905,
+        "combined_total": 22990.146957564168
+      }
+    }
+  ],
+  "gops": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "grid_thw": [
+        1,
+        36,
+        48
+      ],
+      "vit_patches": 1728,
+      "llm_visual_tokens_per_frame": 432,
+      "dense_visual_kv_bytes": 79626240,
+      "combined_visual_kv_bytes": 27875536,
+      "compression_ratio": 2.8564917998348087,
+      "vit_reuse_runtime_cache_bytes": 429096960
+    }
+  ],
+  "summary": {
+    "p_frames": 4,
+    "mean_dynamic_ratio": 0.09375000139698386,
+    "mean_full_vit_ms": 186.0880184173584,
+    "mean_reuse_vit_ms": 44.16805982589722,
+    "vit_speedup": 4.213180727224263,
+    "mean_vit_mac_upper_bound": 10.241901090129184,
+    "mean_baseline_prefill_ms": 22603.382175031584,
+    "mean_combined_prefill_ms": 22578.41207497404,
+    "mean_kv_encode_ms": 47.88422503042966,
+    "model_pipeline_speedup": 1.0043598190030083,
+    "baseline_model_pipeline_ms": 23186.230843398953,
+    "combined_model_pipeline_ms": 23085.581884802086,
+    "first_token_vit_only_mean_kl": 2.9199713026173413e-05,
+    "first_token_vit_only_max_kl": 5.2084742492297664e-05,
+    "second_token_combined_mean_kl": 0.0012556659057736397,
+    "second_token_combined_max_kl": 0.0026915408670902252,
+    "second_token_vit_only_mean_kl": 0.0012167342356406152,
+    "memory_incremental_mean_kl": 0.00029697462741751224,
+    "memory_incremental_max_kl": 0.0006624720990657806,
+    "baseline_choice_match_rate": 1.0,
+    "expected_answer_accuracy_full": 1.0,
+    "expected_answer_accuracy_combined": 1.0,
+    "dense_visual_kv_bytes": 79626240,
+    "combined_visual_kv_bytes": 27875536,
+    "visual_kv_compression_ratio": 2.8564917998348087,
+    "mean_vit_reuse_runtime_cache_bytes": 429096960.0,
+    "persistent_saving_bytes_per_stored_frame": 10350140.8,
+    "runtime_cache_break_even_stored_frames": 41.45807948815536
+  }
+}

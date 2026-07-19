@@ -117,7 +117,14 @@ def choose_llm_device(model, requested: str):
     return torch.device("cuda" if safe else "cpu")
 
 
-def make_prompt_inputs(processor, image, question, model_config):
+def make_prompt_inputs(
+    processor,
+    image,
+    question,
+    model_config,
+    min_pixels: int = 224 * 224,
+    max_pixels: int = 224 * 224,
+):
     prompt = question + " Answer with exactly one word: Yes or No."
     messages = [
         {
@@ -132,8 +139,8 @@ def make_prompt_inputs(processor, image, question, model_config):
     encoded = processor(
         text=[text],
         images=[image],
-        min_pixels=224 * 224,
-        max_pixels=224 * 224,
+        min_pixels=min_pixels,
+        max_pixels=max_pixels,
         padding=True,
         return_tensors="pt",
     )
