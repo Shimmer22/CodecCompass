@@ -24,6 +24,10 @@ outputs/*indexed*.json
 *.mp4
 *.avi
 
+# Large/reproducible exploratory measurements
+experiments/token_kv_correlation/outputs/token_kv_correlation.json
+experiments/token_kv_correlation/outputs/*smoke*.json
+
 # Local profiler and editor artifacts
 *.nsys-rep
 *.qdrep

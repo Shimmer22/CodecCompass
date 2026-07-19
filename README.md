@@ -1,9 +1,13 @@
 # CodecCompass
 
-CodecCompass explores codec-guided reuse for accelerating the vision transformer
-(ViT) in video multimodal models. The current prototype targets the vision tower
-of `Qwen/Qwen2.5-VL-3B-Instruct` and uses H.264 motion vectors to decide which
-image patches need current-frame computation.
+CodecCompass explores two codec-guided components for efficient video multimodal
+inference with `Qwen/Qwen2.5-VL-3B-Instruct`:
+
+1. **ViT acceleration** uses H.264 motion information to skip redundant
+   current-frame vision computation while keeping a complete token grid.
+2. **Memory Reduce** predictively encodes the language tower's visual KV cache.
+   Codec structure supplies GOP/reference/refresh boundaries, while cross-frame
+   ViT token change ranks which KV residuals receive storage precision.
 
 The central design keeps static regions as cached hidden/K/V context instead of
 deleting them. Dynamic queries can still read a complete scene, while static
@@ -31,16 +35,27 @@ Experiments use an RTX 3060 Laptop GPU and a `12×18 = 216` patch grid.
 - Retaining all post-refresh visual tokens gives substantially better end-to-end
   VLM fidelity than CodecSight-style token deletion, but it accelerates only the
   ViT and does not reduce LLM prefill tokens.
+- ViT token change predicts per-token language-KV change with mean per-transition
+  Spearman correlation of `0.778–0.905`, substantially above codec motion's
+  `0.227–0.294`.
+- The current Memory Reduce capacity policy stores the highest-change 75% of KV
+  residuals as packed INT4 and reuses the previous frame for the lowest-change
+  25%. It compresses persistent visual KV by `2.84×` (`64.8%` fewer bytes).
+- With the upstream visual output held fixed, Memory Reduce adds `0.000634` mean
+  second-token KL and preserves Top-1 on all 16 measured P frames.
 
 See [the optimized reuse report](docs/optimized_reuse_findings.md) and
-[the consolidated stage report](docs/codec_guided_vit_reuse_report.md) for the
-experimental details and limitations.
+[the consolidated ViT report](docs/codec_guided_vit_reuse_report.md) for the
+first component. See [the Memory Reduce report](docs/codec_guided_memory_reduce_report.md)
+for the second component and its experimental limitations.
 
 ## Repository layout
 
 ```text
 CodecCompass/
 ├── scripts/    # quality probes, chain experiments, benchmarks, plotting
+├── tests/      # model-independent Memory Reduce correctness tests
+├── experiments/# isolated exploratory experiments and their reports
 ├── docs/       # design notes and measured findings
 ├── figures/    # generated paper-style figures
 ├── outputs/    # small committed JSON measurements
@@ -111,6 +126,24 @@ End-to-end forced-choice VLM comparison, capped at four images:
 ```powershell
 python scripts/run_end_to_end_ab.py --max-samples 4
 ```
+
+Model-independent Memory Reduce correctness tests:
+
+```powershell
+python tests/test_memory_reduce_core.py
+```
+
+Real-Qwen visual-KV compression baseline:
+
+```powershell
+python scripts/probe_llm_kv_compression.py --max-clips 1
+```
+
+The exploratory `experiments/token_kv_correlation/` folder contains the
+ViT-to-KV ranking probe, mixed-precision policy comparison, combined end-to-end
+probe, reports, and plotting scripts. The token-level correlation JSON is a
+large generated artifact and is intentionally not committed; run `run_probe.py`
+to regenerate it.
 
 Generate the committed figures from the JSON outputs:
 

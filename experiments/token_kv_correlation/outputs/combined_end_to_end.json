@@ -1,0 +1,1012 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "baseline": "full ViT + full BF16 visual KV",
+  "combined": "optimized recursive Block31 full output + ViT-ranked top-75% INT4 residual / bottom-25% reuse",
+  "timing_scope": "model pipeline only: ViT trunk after patch embedding + CPU LLM prefill + KV encoding + one cache-read decode; video decode and preprocessing excluded",
+  "vision_peak_cuda_gib": 1.4895825386047363,
+  "records": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.09259259700775146,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0019111725268885493,
+          "p_no": 0.9980887770652771
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.0021619123872369528,
+          "p_no": 0.9978380799293518
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 1.552461071696598e-05,
+          "label_logprob_delta": -0.0002590310759842396,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0009683221578598022,
+          "label_logprob_delta": -0.026296526193618774,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0003952421247959137,
+          "label_logprob_delta": -0.016616106033325195,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.00012855418026447296,
+          "label_logprob_delta": 0.009680420160293579,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.79630470275879,
+        "reuse_vit": 32.479055404663086,
+        "baseline_prefill": 4442.922299960628,
+        "combined_prefill": 4469.805300002918,
+        "kv_encode": 7.68349994905293,
+        "baseline_decode": 230.20120000001043,
+        "vit_only_decode": 383.65250010974705,
+        "combined_decode": 306.4265000866726,
+        "baseline_total": 4709.919804663397,
+        "combined_total": 4816.394355443306
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.0555555559694767,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0020904773846268654,
+          "p_no": 0.9979094862937927
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.002053055679425597,
+          "p_no": 0.9979469180107117
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 2.9476473173417617e-06,
+          "label_logprob_delta": 5.2327290177345276e-05,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0032950006425380707,
+          "label_logprob_delta": -0.04880383610725403,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0003383643925189972,
+          "label_logprob_delta": -0.015044361352920532,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0015710797160863876,
+          "label_logprob_delta": 0.033759474754333496,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 38.32876777648926,
+        "reuse_vit": 31.53920078277588,
+        "baseline_prefill": 4754.336999962106,
+        "combined_prefill": 4492.183699971065,
+        "kv_encode": 4.746300051920116,
+        "baseline_decode": 301.16240005008876,
+        "vit_only_decode": 309.3652999959886,
+        "combined_decode": 317.62529991101474,
+        "baseline_total": 5093.828167788684,
+        "combined_total": 4846.094500716776
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.2222222238779068,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0019296272657811642,
+          "p_no": 0.9980704188346863
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.0020213788375258446,
+          "p_no": 0.9979786276817322
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 3.820128313236637e-06,
+          "label_logprob_delta": -8.063972927629948e-05,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0002447906881570816,
+          "label_logprob_delta": -0.013400286436080933,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0024270787835121155,
+          "label_logprob_delta": -0.04351884126663208,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0011387225240468979,
+          "label_logprob_delta": -0.030118554830551147,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 35.71246337890625,
+        "reuse_vit": 29.49214458465576,
+        "baseline_prefill": 4494.425600045361,
+        "combined_prefill": 4508.362099993974,
+        "kv_encode": 4.7654000809416175,
+        "baseline_decode": 223.2405999675393,
+        "vit_only_decode": 369.62449993006885,
+        "combined_decode": 314.726100070402,
+        "baseline_total": 4753.378663391806,
+        "combined_total": 4857.345744729973
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.25925925374031067,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.002289684023708105,
+          "p_no": 0.9977103471755981
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.001974803861230612,
+          "p_no": 0.9980251789093018
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 2.507199315004982e-05,
+          "label_logprob_delta": 0.00032060733065009117,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.001815861091017723,
+          "label_logprob_delta": 0.03729140758514404,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0012524481862783432,
+          "label_logprob_delta": 0.03116324543952942,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 5.129817873239517e-05,
+          "label_logprob_delta": -0.006128162145614624,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 39.35846519470215,
+        "reuse_vit": 30.467071533203125,
+        "baseline_prefill": 4507.583099999465,
+        "combined_prefill": 4464.116299990565,
+        "kv_encode": 5.334799992851913,
+        "baseline_decode": 308.85170004330575,
+        "vit_only_decode": 287.0742999948561,
+        "combined_decode": 318.24729999061674,
+        "baseline_total": 4855.793265237473,
+        "combined_total": 4818.165471507236
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.20370370149612427,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9131737947463989,
+          "p_no": 0.08682619780302048
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8963486552238464,
+          "p_no": 0.10365129262208939
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.001621104427613318,
+          "label_logprob_delta": -0.01898442953824997,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0009648464620113373,
+          "label_logprob_delta": -0.039267897605895996,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.003530144691467285,
+          "label_logprob_delta": -0.07763010263442993,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0008172858506441116,
+          "label_logprob_delta": -0.038362205028533936,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.193281173706055,
+        "reuse_vit": 31.913984298706055,
+        "baseline_prefill": 4620.3450000612065,
+        "combined_prefill": 4609.511099988595,
+        "kv_encode": 4.96930000372231,
+        "baseline_decode": 224.50160002335906,
+        "vit_only_decode": 410.14039993751794,
+        "combined_decode": 298.2200999977067,
+        "baseline_total": 4881.039881258272,
+        "combined_total": 4944.61448428873
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.2222222238779068,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9155716896057129,
+          "p_no": 0.08442829549312592
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8952355980873108,
+          "p_no": 0.10476445406675339
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.0024156461004167795,
+          "label_logprob_delta": -0.021663203835487366,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.01423066109418869,
+          "label_logprob_delta": -0.14078307151794434,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.006491117179393768,
+          "label_logprob_delta": -0.0920361876487732,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0015354864299297333,
+          "label_logprob_delta": 0.04874688386917114,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.214080810546875,
+        "reuse_vit": 32.36147212982178,
+        "baseline_prefill": 4610.196299967356,
+        "combined_prefill": 4611.474300036207,
+        "kv_encode": 5.019900039769709,
+        "baseline_decode": 300.3350000362843,
+        "vit_only_decode": 314.1814999980852,
+        "combined_decode": 304.6163000399247,
+        "baseline_total": 4946.745380814187,
+        "combined_total": 4953.471972245723
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.31481480598449707,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9097506403923035,
+          "p_no": 0.09024931490421295
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8861300945281982,
+          "p_no": 0.11386988312005997
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.003643812844529748,
+          "label_logprob_delta": -0.028340831398963928,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.10431745648384094,
+          "label_logprob_delta": -0.43752604722976685,
+          "top1_match": false
+        },
+        "combined_vs_full": {
+          "kl": 0.0792149007320404,
+          "label_logprob_delta": -0.36997705698013306,
+          "top1_match": false
+        },
+        "memory_incremental": {
+          "kl": 0.0017015822231769562,
+          "label_logprob_delta": -0.05056166648864746,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 35.70025634765625,
+        "reuse_vit": 30.1975679397583,
+        "baseline_prefill": 4617.565999971703,
+        "combined_prefill": 4631.957700010389,
+        "kv_encode": 5.497099948115647,
+        "baseline_decode": 227.4910999694839,
+        "vit_only_decode": 371.4820999884978,
+        "combined_decode": 305.3024000255391,
+        "baseline_total": 4880.757356288843,
+        "combined_total": 4972.954767923802
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.12962962687015533,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9139448404312134,
+          "p_no": 0.08605518192052841
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.9054580330848694,
+          "p_no": 0.09454192966222763
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.0008243946940638125,
+          "label_logprob_delta": -0.0108865424990654,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.05746297538280487,
+          "label_logprob_delta": -0.3390926122665405,
+          "top1_match": false
+        },
+        "combined_vs_full": {
+          "kl": 0.04341641068458557,
+          "label_logprob_delta": -0.28827691078186035,
+          "top1_match": false
+        },
+        "memory_incremental": {
+          "kl": 0.0009680464863777161,
+          "label_logprob_delta": -0.038196444511413574,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 35.89835166931152,
+        "reuse_vit": 28.281856536865234,
+        "baseline_prefill": 4645.084499963559,
+        "combined_prefill": 4624.469300033525,
+        "kv_encode": 6.578600034117699,
+        "baseline_decode": 309.54140005633235,
+        "vit_only_decode": 323.5452000517398,
+        "combined_decode": 324.21839993912727,
+        "baseline_total": 4990.524251689203,
+        "combined_total": 4983.548156543635
+      }
+    },
+    {
+      "clip": "07_baseballpitch_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is a person pitching or throwing a baseball?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.42592594027519226,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9015505909919739,
+          "p_no": 0.0984494537115097
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8574979901313782,
+          "p_no": 0.1425020396709442
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.00899125263094902,
+          "label_logprob_delta": -0.05130775272846222,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.009538624435663223,
+          "label_logprob_delta": -0.09505605697631836,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.01237533986568451,
+          "label_logprob_delta": -0.10955703258514404,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.00019059516489505768,
+          "label_logprob_delta": -0.014500975608825684,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.092416763305664,
+        "reuse_vit": 28.58188819885254,
+        "baseline_prefill": 4605.8910000137985,
+        "combined_prefill": 4661.511200014502,
+        "kv_encode": 5.19620010163635,
+        "baseline_decode": 227.00049995910376,
+        "vit_only_decode": 383.63689999096096,
+        "combined_decode": 318.8528000609949,
+        "baseline_total": 4868.983916736208,
+        "combined_total": 5014.142088375986
+      }
+    },
+    {
+      "clip": "07_baseballpitch_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is a person pitching or throwing a baseball?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.8518518805503845,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.8775458335876465,
+          "p_no": 0.12245412170886993
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8812884092330933,
+          "p_no": 0.11871156096458435
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 7.16814975021407e-05,
+          "label_logprob_delta": 0.004110291600227356,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.007501773536205292,
+          "label_logprob_delta": 0.08419641852378845,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.004961639642715454,
+          "label_logprob_delta": 0.06936225295066833,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.000253947451710701,
+          "label_logprob_delta": -0.014834165573120117,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.502464294433594,
+        "reuse_vit": 33.31369590759277,
+        "baseline_prefill": 4609.251399990171,
+        "combined_prefill": 4626.591100008227,
+        "kv_encode": 4.710300010628998,
+        "baseline_decode": 313.00750002264977,
+        "vit_only_decode": 313.67419997695833,
+        "combined_decode": 308.8751999894157,
+        "baseline_total": 4958.761364307255,
+        "combined_total": 4973.490295915864
+      }
+    },
+    {
+      "clip": "07_baseballpitch_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is a person pitching or throwing a baseball?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.9074074029922485,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.8706552386283875,
+          "p_no": 0.12934473156929016
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8725536465644836,
+          "p_no": 0.12744630873203278
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 1.9754041204578243e-05,
+          "label_logprob_delta": 0.0023067891597747803,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.00039933715015649796,
+          "label_logprob_delta": 0.021242529153823853,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0008898042142391205,
+          "label_logprob_delta": 0.03144732117652893,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 9.734369814395905e-05,
+          "label_logprob_delta": 0.010204792022705078,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 37.16752052307129,
+        "reuse_vit": 32.4401912689209,
+        "baseline_prefill": 4629.806900047697,
+        "combined_prefill": 4629.892400000244,
+        "kv_encode": 5.163899972103536,
+        "baseline_decode": 231.93480004556477,
+        "vit_only_decode": 403.0287000350654,
+        "combined_decode": 324.79480002075434,
+        "baseline_total": 4898.909220616333,
+        "combined_total": 4992.291291262023
+      }
+    },
+    {
+      "clip": "07_baseballpitch_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is a person pitching or throwing a baseball?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.5555555820465088,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.851608157157898,
+          "p_no": 0.14839176833629608
+        },
+        "combined": {
+          "choice": "Yes",
+          "p_yes": 0.8682832717895508,
+          "p_no": 0.1317167580127716
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.0012664800742641091,
+          "label_logprob_delta": 0.020034760236740112,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0033574290573596954,
+          "label_logprob_delta": 0.06890958547592163,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.004010636359453201,
+          "label_logprob_delta": 0.07500165700912476,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 2.872268669307232e-05,
+          "label_logprob_delta": 0.006092071533203125,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 37.71647834777832,
+        "reuse_vit": 30.857728004455566,
+        "baseline_prefill": 4636.805800022557,
+        "combined_prefill": 4722.937599988654,
+        "kv_encode": 4.744600038975477,
+        "baseline_decode": 308.362300042063,
+        "vit_only_decode": 301.11100000794977,
+        "combined_decode": 324.39600001089275,
+        "baseline_total": 4982.884578412399,
+        "combined_total": 5082.935928042978
+      }
+    },
+    {
+      "clip": "10_benchpress_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is the person applying makeup?",
+      "expected_label": "No",
+      "dynamic_ratio": 1.0,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.03290286287665367,
+          "p_no": 0.9670971035957336
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.03287053108215332,
+          "p_no": 0.9671294093132019
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 1.9587494080042234e-06,
+          "label_logprob_delta": 7.164850831031799e-05,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 6.394600495696068e-05,
+          "label_logprob_delta": -0.0092087984085083,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 1.6450416296720505e-05,
+          "label_logprob_delta": -0.004659712314605713,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 1.5656696632504463e-05,
+          "label_logprob_delta": 0.004549086093902588,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 37.00787353515625,
+        "reuse_vit": 29.80604839324951,
+        "baseline_prefill": 4541.395400068723,
+        "combined_prefill": 4492.379299947061,
+        "kv_encode": 4.722599987871945,
+        "baseline_decode": 225.79279995989054,
+        "vit_only_decode": 380.0997999496758,
+        "combined_decode": 306.49840005207807,
+        "baseline_total": 4804.1960735637695,
+        "combined_total": 4833.40634838026
+      }
+    },
+    {
+      "clip": "10_benchpress_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is the person applying makeup?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.9074074029922485,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.023072149604558945,
+          "p_no": 0.9769278764724731
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.020604822784662247,
+          "p_no": 0.9793952107429504
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.00014727175584994256,
+          "label_logprob_delta": 0.0025568045675754547,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0003267889842391014,
+          "label_logprob_delta": 0.021697700023651123,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0012071076780557632,
+          "label_logprob_delta": 0.041181862354278564,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.00027736928313970566,
+          "label_logprob_delta": 0.01948416233062744,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 37.03091049194336,
+        "reuse_vit": 33.34587097167969,
+        "baseline_prefill": 4485.21279997658,
+        "combined_prefill": 4478.014100110158,
+        "kv_encode": 5.903500015847385,
+        "baseline_decode": 292.9666000418365,
+        "vit_only_decode": 299.756099935621,
+        "combined_decode": 298.39800007175654,
+        "baseline_total": 4815.21031051036,
+        "combined_total": 4815.661471169442
+      }
+    },
+    {
+      "clip": "10_benchpress_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is the person applying makeup?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.7037037014961243,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.05226892605423927,
+          "p_no": 0.9477311372756958
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.03150298818945885,
+          "p_no": 0.9684970378875732
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.0059883673675358295,
+          "label_logprob_delta": 0.021993808448314667,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0017172489315271378,
+          "label_logprob_delta": 0.055528223514556885,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.0009934920817613602,
+          "label_logprob_delta": 0.04248690605163574,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 9.938189759850502e-05,
+          "label_logprob_delta": -0.013041317462921143,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.88140869140625,
+        "reuse_vit": 30.07532787322998,
+        "baseline_prefill": 4485.353900003247,
+        "combined_prefill": 4520.4868000000715,
+        "kv_encode": 5.375100066885352,
+        "baseline_decode": 224.75489997304976,
+        "vit_only_decode": 373.2162000378594,
+        "combined_decode": 323.851199937053,
+        "baseline_total": 4746.990208667703,
+        "combined_total": 4879.78842787724
+      }
+    },
+    {
+      "clip": "10_benchpress_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is the person applying makeup?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.6666666865348816,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.08024323731660843,
+          "p_no": 0.9197568297386169
+        },
+        "combined": {
+          "choice": "No",
+          "p_yes": 0.04172534868121147,
+          "p_no": 0.9582746624946594
+        },
+        "combined_choice_matches_full": true,
+        "vit_only_vs_full": {
+          "kl": 0.014790164306759834,
+          "label_logprob_delta": 0.041339755058288574,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.004482991993427277,
+          "label_logprob_delta": -0.08539348840713501,
+          "top1_match": true
+        },
+        "combined_vs_full": {
+          "kl": 0.000982176512479782,
+          "label_logprob_delta": -0.03892749547958374,
+          "top1_match": true
+        },
+        "memory_incremental": {
+          "kl": 0.0012760702520608902,
+          "label_logprob_delta": 0.04646599292755127,
+          "top1_match": true
+        }
+      },
+      "timing_ms": {
+        "full_vit": 36.26688003540039,
+        "reuse_vit": 27.407360076904297,
+        "baseline_prefill": 4456.62060007453,
+        "combined_prefill": 4486.661899951287,
+        "kv_encode": 6.72950001899153,
+        "baseline_decode": 337.118599913083,
+        "vit_only_decode": 369.25670003984123,
+        "combined_decode": 353.4621999133378,
+        "baseline_total": 4830.006080023013,
+        "combined_total": 4874.26095996052
+      }
+    }
+  ],
+  "gops": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "dense_visual_kv_bytes": 9953280,
+      "combined_visual_kv_bytes": 3503904,
+      "compression_ratio": 2.8406257705690567,
+      "vit_reuse_runtime_cache_bytes": 53637120
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "dense_visual_kv_bytes": 9953280,
+      "combined_visual_kv_bytes": 3503904,
+      "compression_ratio": 2.8406257705690567,
+      "vit_reuse_runtime_cache_bytes": 53637120
+    },
+    {
+      "clip": "07_baseballpitch_f10_ipppp",
+      "dense_visual_kv_bytes": 9953280,
+      "combined_visual_kv_bytes": 3503904,
+      "compression_ratio": 2.8406257705690567,
+      "vit_reuse_runtime_cache_bytes": 53637120
+    },
+    {
+      "clip": "10_benchpress_f10_ipppp",
+      "dense_visual_kv_bytes": 9953280,
+      "combined_visual_kv_bytes": 3503904,
+      "compression_ratio": 2.8406257705690567,
+      "vit_reuse_runtime_cache_bytes": 53637120
+    }
+  ],
+  "summary": {
+    "p_frames": 16,
+    "mean_dynamic_ratio": 0.46990741160698235,
+    "mean_full_vit_ms": 36.80424523353577,
+    "mean_reuse_vit_ms": 30.785028994083405,
+    "vit_speedup": 1.195524137417873,
+    "mean_baseline_prefill_ms": 4571.424850008043,
+    "mean_combined_prefill_ms": 4564.397137502965,
+    "mean_kv_encode_ms": 5.446287519589532,
+    "model_pipeline_speedup": 0.9918554612569302,
+    "baseline_model_pipeline_ms": 4876.120532748057,
+    "combined_model_pipeline_ms": 4916.160391523968,
+    "first_token_vit_only_mean_kl": 0.0024893283043496695,
+    "first_token_vit_only_max_kl": 0.014790164306759834,
+    "second_token_combined_mean_kl": 0.010156397096579894,
+    "second_token_combined_max_kl": 0.0792149007320404,
+    "second_token_vit_only_mean_kl": 0.013168003380997106,
+    "memory_incremental_mean_kl": 0.0006344464200083166,
+    "memory_incremental_max_kl": 0.0017015822231769562,
+    "baseline_choice_match_rate": 1.0,
+    "expected_answer_accuracy_full": 1.0,
+    "expected_answer_accuracy_combined": 1.0,
+    "dense_visual_kv_bytes": 39813120,
+    "combined_visual_kv_bytes": 14015616,
+    "visual_kv_compression_ratio": 2.8406257705690567,
+    "mean_vit_reuse_runtime_cache_bytes": 53637120.0,
+    "persistent_saving_bytes_per_stored_frame": 1289875.2,
+    "runtime_cache_break_even_stored_frames": 41.58318572215359
+  }
+}
