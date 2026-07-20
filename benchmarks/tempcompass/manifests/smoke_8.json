@@ -1,0 +1,149 @@
+{
+  "dataset": "TempCompass",
+  "source": "lccshunli/TempCompass",
+  "seed": 20260721,
+  "sampling": "dimension round-robin; at most one question per video",
+  "frames": 8,
+  "samples": [
+    {
+      "sample_id": "1037628617:7251",
+      "video_id": "1037628617",
+      "video_file": "videos/1037628617.mp4",
+      "problem_id": 7251,
+      "dimension": "action",
+      "question": "Is clicking button and rolling wheel on a mouse what the person is doing?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1099811331:2988",
+      "video_id": "1099811331",
+      "video_file": "videos/1099811331.mp4",
+      "problem_id": 2988,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': '3d heart', 'attribute_change': 'Reducing in size'}",
+        "B. {'subject': '3d heart', 'attribute_change': 'gradually disappearing'}",
+        "C. {'subject': '3d heart', 'attribute_change': 'gradually appearing'}",
+        "D. {'subject': '3d heart', 'attribute_change': 'growing in size'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1100319395:5743",
+      "video_id": "1100319395",
+      "video_file": "videos/1100319395.mp4",
+      "problem_id": 5743,
+      "dimension": "direction",
+      "question": "Is the circular pattern moving clockwise?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1076877854_1073914229_0:4859",
+      "video_id": "1076877854_1073914229_0",
+      "video_file": "videos/1076877854_1073914229_0.mp4",
+      "problem_id": 4859,
+      "dimension": "order",
+      "question": "What event happens last in the video?",
+      "options": [
+        "A. trains are driving",
+        "B. they happen at the same time",
+        "C. robotic arms are working"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1059462749:171",
+      "video_id": "1059462749",
+      "video_file": "videos/1059462749.mp4",
+      "problem_id": 171,
+      "dimension": "speed",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The video is playing quickly.",
+        "B. The video is playing at normal speed."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1092065543:7481",
+      "video_id": "1092065543",
+      "video_file": "videos/1092065543.mp4",
+      "problem_id": 7481,
+      "dimension": "action",
+      "question": "Is the man shopping?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1111601171:2943",
+      "video_id": "1111601171",
+      "video_file": "videos/1111601171.mp4",
+      "problem_id": 2943,
+      "dimension": "attribute_change",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the sphere building', 'attribute_change': 'It is changing from green to blue.'}",
+        "B. {'subject': 'the sphere building', 'attribute_change': 'It is changing from blue to green.'}",
+        "C. {'subject': 'the sphere building', 'attribute_change': 'It is changing from blue to red.'}",
+        "D. {'subject': 'the sphere building', 'attribute_change': 'It is staying in the same color.'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1075484900_reverse:2390",
+      "video_id": "1075484900_reverse",
+      "video_file": "videos/1075484900_reverse.mp4",
+      "problem_id": 2390,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'child', 'direction': 'Forward'}",
+        "B. {'subject': 'child', 'direction': 'Turning towards the man'}",
+        "C. {'subject': 'child', 'direction': 'Turning away from the man'}",
+        "D. {'subject': 'child', 'direction': 'Backward'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    }
+  ],
+  "summary": {
+    "questions": 8,
+    "videos": 8,
+    "by_dimension": {
+      "action": 2,
+      "attribute_change": 2,
+      "direction": 2,
+      "order": 1,
+      "speed": 1
+    },
+    "by_option_count": {
+      "2": 4,
+      "4": 3,
+      "3": 1
+    },
+    "by_answer": {
+      "A": 4,
+      "C": 1,
+      "B": 3
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "TempCompass main manifest, first completed shard only",
+  "samples": 30,
+  "samples_per_dimension": 6,
+  "baseline_accuracy": 0.6666666666666666,
+  "full_on_accuracy": 0.6666666666666666,
+  "net_drop_percentage_points": 0.0,
+  "answer_agreement": 0.8,
+  "baseline_correct_retention": 0.9,
+  "outcome_transitions": {
+    "both_correct": 18,
+    "baseline_correct_full_on_wrong": 2,
+    "baseline_wrong_full_on_correct": 2,
+    "both_wrong": 8
+  },
+  "mean_first_token_kl": 0.03599217071023304,
+  "max_first_token_kl": 0.27551835775375366,
+  "mean_dynamic_ratio_p_frames": 0.7452779948977487,
+  "mean_motion_fallback_rate_p_frames": 0.0047619047619047615,
+  "mean_visual_refresh_ratio": 0.2534242391586304,
+  "mean_visual_kv_compression_ratio": 3.444316339842776,
+  "mean_baseline_prefill_ms": 34943.042093336895,
+  "mean_full_on_partial_prefill_ms": 18434.382496661663,
+  "partial_prefill_speedup": 1.895549240196661,
+  "mean_baseline_vit_ms_per_p_frame": 37.24077143152023,
+  "mean_full_on_vit_ms_per_p_frame": 30.60674143156835,
+  "vit_speedup": 1.216755479914283,
+  "equivalence_gate": {
+    "kl": 0.00008556661487091333,
+    "label_logprob_delta": 0.003324344754219055,
+    "top1_match": true
+  },
+  "conclusion": "Net accuracy is unchanged, but the path is not lossless: 20% of answers change and 10% of baseline-correct answers are broken. Attribute-change is the clearest risk in this shard."
+}

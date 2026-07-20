@@ -1,0 +1,2520 @@
+{
+  "status": "complete",
+  "configuration": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "frames": 8,
+    "mv_threshold_px": 2.0,
+    "language_refresh_ratio": 0.25,
+    "memory_policy": "vit_int4_high75_reuse_low",
+    "pixel_budget": 50176,
+    "manifest": "benchmarks\\tempcompass\\manifests\\main_120.json",
+    "start_index": 0
+  },
+  "equivalence_gate": {
+    "kl": 8.556661487091333e-05,
+    "label_logprob_delta": 0.003324344754219055,
+    "top1_match": true
+  },
+  "records": [
+    {
+      "sample_id": "1066238617:1419",
+      "video_id": "1066238617",
+      "dimension": "action",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is swimming.",
+        "B. The woman is practising her punches."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0030863264109939337,
+        "label_logprob_delta": -0.013882748782634735,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9064934849739075,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 16220160,
+      "visual_kv_stored_bytes": 4740244,
+      "visual_kv_compression_ratio": 3.4217985403283038,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 33157.42229996249,
+        "full_on_partial_prefill": 16433.800800004974,
+        "mean_full_vit_p_frame": 39.30552859258439,
+        "mean_full_on_vit_p_frame": 40.873971451739116
+      }
+    },
+    {
+      "sample_id": "1062609286_reverse:859",
+      "video_id": "1062609286_reverse",
+      "dimension": "attribute_change",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The battery charge is decreasing.",
+        "B. The battery charge is increasing."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.00947989709675312,
+        "label_logprob_delta": -0.0571356862783432,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9914285625730243,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 30307.28479998652,
+        "full_on_partial_prefill": 15751.540299970657,
+        "mean_full_vit_p_frame": 39.877071427846595,
+        "mean_full_on_vit_p_frame": 30.8701142535678
+      }
+    },
+    {
+      "sample_id": "1034419625_reverse:3515",
+      "video_id": "1034419625_reverse",
+      "dimension": "direction",
+      "question": "What is the direction of the man?",
+      "options": [
+        "A. moving towards the camera",
+        "B. moving from right to left",
+        "C. moving away from the camera",
+        "D. moving from left to right"
+      ],
+      "answer": "B",
+      "baseline_text": "D",
+      "full_on_text": "D",
+      "baseline_choice": "D",
+      "full_on_choice": "D",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.004393395502120256,
+        "label_logprob_delta": -0.1664191484451294,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9558441298348563,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 16220160,
+      "visual_kv_stored_bytes": 4740244,
+      "visual_kv_compression_ratio": 3.4217985403283038,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 33396.71030000318,
+        "full_on_partial_prefill": 17437.685500015505,
+        "mean_full_vit_p_frame": 36.21119999193719,
+        "mean_full_on_vit_p_frame": 32.49438576001142
+      }
+    },
+    {
+      "sample_id": "1061351290:1416",
+      "video_id": "1061351290",
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is touching her pregnant belly and then taking off clothes.",
+        "B. The woman is touching her pregnant belly and then measuring her belly with a measuring tape."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.004958019591867924,
+        "label_logprob_delta": -0.04113394021987915,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8119048135621207,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35959.62060010061,
+        "full_on_partial_prefill": 18343.90350000467,
+        "mean_full_vit_p_frame": 37.80994288224195,
+        "mean_full_on_vit_p_frame": 28.825142836597347
+      }
+    },
+    {
+      "sample_id": "1034736653:129",
+      "video_id": "1034736653",
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman closest to the camera is moving at the fastest speed.",
+        "B. The woman closest to the camera is moving at the slowest speed."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.006099899765104055,
+        "label_logprob_delta": -0.024923324584960938,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8857143180710929,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 36137.107599992305,
+        "full_on_partial_prefill": 18235.43040000368,
+        "mean_full_vit_p_frame": 36.552414298057556,
+        "mean_full_on_vit_p_frame": 31.152828563270823
+      }
+    },
+    {
+      "sample_id": "21218935:1336",
+      "video_id": "21218935",
+      "dimension": "action",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman is exercising.",
+        "B. The woman is cooking."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0024060141295194626,
+        "label_logprob_delta": 0.009636428207159042,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5766233588968005,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 16220160,
+      "visual_kv_stored_bytes": 4740244,
+      "visual_kv_compression_ratio": 3.4217985403283038,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 32615.15430000145,
+        "full_on_partial_prefill": 16591.676599928178,
+        "mean_full_vit_p_frame": 36.54687143197017,
+        "mean_full_on_vit_p_frame": 30.09235715892698
+      }
+    },
+    {
+      "sample_id": "1100468035_reverse:4326",
+      "video_id": "1100468035_reverse",
+      "dimension": "attribute_change",
+      "question": "What is happening to the door?",
+      "options": [
+        "A. remaining closed",
+        "B. closing",
+        "C. gradually opening"
+      ],
+      "answer": "B",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.021993042901158333,
+        "label_logprob_delta": 0.3649340867996216,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.631168816770826,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 16220160,
+      "visual_kv_stored_bytes": 4740244,
+      "visual_kv_compression_ratio": 3.4217985403283038,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 32301.03880004026,
+        "full_on_partial_prefill": 16291.548199951649,
+        "mean_full_vit_p_frame": 36.50647142369832,
+        "mean_full_on_vit_p_frame": 30.255142848805658
+      }
+    },
+    {
+      "sample_id": "1076877854_reverse:6342",
+      "video_id": "1076877854_reverse",
+      "dimension": "direction",
+      "question": "Can the closest robotic arm be observed moving to the left side of the screen?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "B.",
+      "full_on_text": "A",
+      "baseline_choice": "B",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0012527815997600555,
+        "label_logprob_delta": 0.048319876194000244,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.9942857112203326,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 30045.752199948765,
+        "full_on_partial_prefill": 15434.717099997215,
+        "mean_full_vit_p_frame": 37.628185702487826,
+        "mean_full_on_vit_p_frame": 32.863685694922296
+      }
+    },
+    {
+      "sample_id": "1076877854_1073914229_0:4859",
+      "video_id": "1076877854_1073914229_0",
+      "dimension": "order",
+      "question": "What event happens last in the video?",
+      "options": [
+        "A. trains are driving",
+        "B. they happen at the same time",
+        "C. robotic arms are working"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "C",
+      "baseline_choice": "A",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.05699187517166138,
+        "label_logprob_delta": -0.07461762428283691,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.6352041193417141,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 16515072,
+      "visual_kv_stored_bytes": 4777108,
+      "visual_kv_compression_ratio": 3.457127617797211,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 33402.30440010782,
+        "full_on_partial_prefill": 16987.241999944672,
+        "mean_full_vit_p_frame": 36.06944283403988,
+        "mean_full_on_vit_p_frame": 33.469071412192925
+      }
+    },
+    {
+      "sample_id": "1094219575:1913",
+      "video_id": "1094219575",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "D. {'subject': 'entire video', 'speed': 'fast forwarding'}"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.06005842983722687,
+        "label_logprob_delta": -0.157398983836174,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5952381406511579,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 41159.00589991361,
+        "full_on_partial_prefill": 23315.76489994768,
+        "mean_full_vit_p_frame": 37.42794288388853,
+        "mean_full_on_vit_p_frame": 30.370257179518894
+      }
+    },
+    {
+      "sample_id": "1111657885:5132",
+      "video_id": "1111657885",
+      "dimension": "action",
+      "question": "Can ice skating be observed in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 3.9753700548317283e-05,
+        "label_logprob_delta": 0.0008201543241739273,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.99761905840465,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 34519.72129999194,
+        "full_on_partial_prefill": 16968.895000056364,
+        "mean_full_vit_p_frame": 38.1436999887228,
+        "mean_full_on_vit_p_frame": 29.93452856649778
+      }
+    },
+    {
+      "sample_id": "1077575504:1982",
+      "video_id": "1077575504",
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'pile of salt', 'attribute_change': 'shrinking'}",
+        "B. {'subject': 'pile of salt', 'attribute_change': 'growing'}",
+        "C. {'subject': 'pile of salt', 'attribute_change': 'melting'}",
+        "D. {'subject': 'pile of salt', 'attribute_change': 'disappearing'}"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.002476391615346074,
+        "label_logprob_delta": 0.006493896245956421,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8311687878199986,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 16220160,
+      "visual_kv_stored_bytes": 4740244,
+      "visual_kv_compression_ratio": 3.4217985403283038,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 38873.421799973585,
+        "full_on_partial_prefill": 22885.15260000713,
+        "mean_full_vit_p_frame": 36.76987141703388,
+        "mean_full_on_vit_p_frame": 31.330685729959182
+      }
+    },
+    {
+      "sample_id": "1086820415:2016",
+      "video_id": "1086820415",
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the large wave', 'direction': 'moving vertically towards the top of the screen'}",
+        "B. {'subject': 'the large wave', 'direction': 'moving horizontally towards the right side of the screen'}",
+        "C. {'subject': 'the large wave', 'direction': 'moving vertically towards the bottom of the screen'}",
+        "D. {'subject': 'the large wave', 'direction': 'moving horizontally towards the left side of the screen'}"
+      ],
+      "answer": "C",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.0060416837222874165,
+        "label_logprob_delta": -0.14606785774230957,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8380952903202602,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 42014.36479995027,
+        "full_on_partial_prefill": 24336.507000029087,
+        "mean_full_vit_p_frame": 37.36864289801036,
+        "mean_full_on_vit_p_frame": 30.277971411123872
+      }
+    },
+    {
+      "sample_id": "1093041749:1305",
+      "video_id": "1093041749",
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The dragon is landing from the sky and then breathing fire.",
+        "B. The dragon is breathing fire and then landing from the sky."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.007720519322901964,
+        "label_logprob_delta": -0.05769437551498413,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5642857405224017,
+      "motion_fallback_rate_p_frames": 0.14285714285714285,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35708.42789998278,
+        "full_on_partial_prefill": 18192.93000001926,
+        "mean_full_vit_p_frame": 40.303428574199124,
+        "mean_full_on_vit_p_frame": 30.708328571303614
+      }
+    },
+    {
+      "sample_id": "1099984801:1868",
+      "video_id": "1099984801",
+      "dimension": "speed",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "C. {'subject': 'entire video', 'speed': 'time-lapse'}"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.02784876525402069,
+        "label_logprob_delta": -0.13562968373298645,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5309524025235858,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 39364.50599995442,
+        "full_on_partial_prefill": 22035.151099902578,
+        "mean_full_vit_p_frame": 37.689857134994654,
+        "mean_full_on_vit_p_frame": 28.560614313131996
+      }
+    },
+    {
+      "sample_id": "1058907236:3933",
+      "video_id": "1058907236",
+      "dimension": "action",
+      "question": "What is the main activity of the squirrel?",
+      "options": [
+        "A. Building a nest",
+        "B. Foraging for nuts",
+        "C. Hibernating",
+        "D. Jumping"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.00015425043238792568,
+        "label_logprob_delta": 0.0006151774432510138,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.7500000425747463,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35227.624199935235,
+        "full_on_partial_prefill": 17836.545199970715,
+        "mean_full_vit_p_frame": 37.17522858642042,
+        "mean_full_on_vit_p_frame": 30.07042860346181
+      }
+    },
+    {
+      "sample_id": "1081734740_reverse:840",
+      "video_id": "1081734740_reverse",
+      "dimension": "attribute_change",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The texture of the leaf is turning from yellow to green.",
+        "B. The texture of the leaf is turning from green to yellow."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "B",
+      "baseline_choice": "A",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.08807650953531265,
+        "label_logprob_delta": -0.3885294795036316,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.27999999427369665,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 30955.8141999878,
+        "full_on_partial_prefill": 16391.19610004127,
+        "mean_full_vit_p_frame": 37.2571428639016,
+        "mean_full_on_vit_p_frame": 28.903971442819707
+      }
+    },
+    {
+      "sample_id": "23391142_reverse:4288",
+      "video_id": "23391142_reverse",
+      "dimension": "direction",
+      "question": "What is the movement of the video?",
+      "options": [
+        "A. Zoom in",
+        "B. Panning to the left",
+        "C. Zoom out",
+        "D. Panning to the right"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.02656986378133297,
+        "label_logprob_delta": -0.3114914894104004,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8571428486279079,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 30671.152500086464,
+        "full_on_partial_prefill": 16738.27730002813,
+        "mean_full_vit_p_frame": 35.63180000388196,
+        "mean_full_on_vit_p_frame": 28.08358571824751
+      }
+    },
+    {
+      "sample_id": "27537016:7540",
+      "video_id": "27537016",
+      "dimension": "order",
+      "question": "Is throwing away his car key and then pulling back inside the car the correct sequence of events involving the man?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "B",
+      "baseline_choice": "A",
+      "full_on_choice": "B",
+      "baseline_correct": false,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.011645423248410225,
+        "label_logprob_delta": 0.1473357081413269,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.7666667103767395,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 36783.34520000499,
+        "full_on_partial_prefill": 17913.808100041933,
+        "mean_full_vit_p_frame": 36.517142883634996,
+        "mean_full_on_vit_p_frame": 29.94738570747099
+      }
+    },
+    {
+      "sample_id": "1075338140_concat_0:2729",
+      "video_id": "1075338140_concat_0",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the ball above', 'speed': 'faster than the ball below'}",
+        "B. {'subject': 'the ball above', 'speed': 'slower than the ball below'}",
+        "C. {'subject': 'the ball above', 'speed': 'moving at the same speed as the ball below'}"
+      ],
+      "answer": "C",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.007257586345076561,
+        "label_logprob_delta": -0.009259343147277832,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9209183965410505,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 16515072,
+      "visual_kv_stored_bytes": 4777108,
+      "visual_kv_compression_ratio": 3.457127617797211,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 39416.90330009442,
+        "full_on_partial_prefill": 22499.866600031964,
+        "mean_full_vit_p_frame": 35.66282856211598,
+        "mean_full_on_vit_p_frame": 29.399871427033627
+      }
+    },
+    {
+      "sample_id": "1111469465:5080",
+      "video_id": "1111469465",
+      "dimension": "action",
+      "question": "What action is being performed by the man?",
+      "options": [
+        "A. raising his arm to look at the watch looking happy",
+        "B. raising his arm to look at the watch looking calm",
+        "C. raising his arm to look at the watch looking anxious",
+        "D. putting his hands in his pockets looking anxious"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.05399549752473831,
+        "label_logprob_delta": -0.12853306531906128,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8642857500485012,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 37113.58180001844,
+        "full_on_partial_prefill": 19165.54299998097,
+        "mean_full_vit_p_frame": 37.08657143371446,
+        "mean_full_on_vit_p_frame": 29.977185734813766
+      }
+    },
+    {
+      "sample_id": "1093948229_reverse:6476",
+      "video_id": "1093948229_reverse",
+      "dimension": "attribute_change",
+      "question": "Is shrinking the best word that represents the change in the attribute of the golden particles?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.02023432031273842,
+        "label_logprob_delta": -0.15196561813354492,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5257142654487065,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 30225.148499943316,
+        "full_on_partial_prefill": 15787.105900002643,
+        "mean_full_vit_p_frame": 35.59731424320489,
+        "mean_full_on_vit_p_frame": 29.039571444237872
+      }
+    },
+    {
+      "sample_id": "1075484900_reverse:2390",
+      "video_id": "1075484900_reverse",
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'child', 'direction': 'Forward'}",
+        "B. {'subject': 'child', 'direction': 'Turning towards the man'}",
+        "C. {'subject': 'child', 'direction': 'Turning away from the man'}",
+        "D. {'subject': 'child', 'direction': 'Backward'}"
+      ],
+      "answer": "B",
+      "baseline_text": "C",
+      "full_on_text": "A",
+      "baseline_choice": "C",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.03232982009649277,
+        "label_logprob_delta": -0.15605151653289795,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.9599999955722264,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35893.280099960975,
+        "full_on_partial_prefill": 21560.992699931376,
+        "mean_full_vit_p_frame": 36.622228583187926,
+        "mean_full_on_vit_p_frame": 29.580942887280667
+      }
+    },
+    {
+      "sample_id": "1022115337:1470",
+      "video_id": "1022115337",
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The girl is dancing first and then sending an air kiss.",
+        "B. The girl is sending an air kiss first and then dancing."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.22906389832496643,
+        "label_logprob_delta": -0.558144211769104,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.2380952537059784,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35868.39840002358,
+        "full_on_partial_prefill": 18079.911899985746,
+        "mean_full_vit_p_frame": 39.725642817627104,
+        "mean_full_on_vit_p_frame": 30.923042862143898
+      }
+    },
+    {
+      "sample_id": "1084518106_concat_1:1021",
+      "video_id": "1084518106_concat_1",
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The truck above is driving slower than the truck below.",
+        "B. The truck above is driving faster than the truck below."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.006725687067955732,
+        "label_logprob_delta": 0.09320712089538574,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8852041193417141,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 16515072,
+      "visual_kv_stored_bytes": 4777108,
+      "visual_kv_compression_ratio": 3.457127617797211,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 33663.676500087604,
+        "full_on_partial_prefill": 17324.109800043516,
+        "mean_full_vit_p_frame": 34.857742870891734,
+        "mean_full_on_vit_p_frame": 30.328628573832766
+      }
+    },
+    {
+      "sample_id": "1107116885:3585",
+      "video_id": "1107116885",
+      "dimension": "action",
+      "question": "What activity is the man engaged in?",
+      "options": [
+        "A. swimming",
+        "B. shooting an arrow",
+        "C. running"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 8.279293979285285e-05,
+        "label_logprob_delta": -0.0006274257320910692,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.978571457522256,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35095.24579998106,
+        "full_on_partial_prefill": 17146.959400037304,
+        "mean_full_vit_p_frame": 37.62290001447712,
+        "mean_full_on_vit_p_frame": 29.187999981721596
+      }
+    },
+    {
+      "sample_id": "1055981522_reverse:6507",
+      "video_id": "1055981522_reverse",
+      "dimension": "attribute_change",
+      "question": "Are the 3d shapes turning into cubes?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "B.",
+      "baseline_choice": "A",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.27551835775375366,
+        "label_logprob_delta": -0.8187015056610107,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.7142856887408665,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 29993.794800015166,
+        "full_on_partial_prefill": 15492.441899958067,
+        "mean_full_vit_p_frame": 37.447557136017295,
+        "mean_full_on_vit_p_frame": 30.026699981785246
+      }
+    },
+    {
+      "sample_id": "1073914229:4059",
+      "video_id": "1073914229",
+      "dimension": "direction",
+      "question": "What direction are the trains moving?",
+      "options": [
+        "A. in the same direction",
+        "B. towards each other",
+        "C. away from each other"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.009842573665082455,
+        "label_logprob_delta": -0.1067800521850586,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.14523810254676,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35420.593500020914,
+        "full_on_partial_prefill": 17545.4801999731,
+        "mean_full_vit_p_frame": 37.43628572140421,
+        "mean_full_on_vit_p_frame": 29.800914261224015
+      }
+    },
+    {
+      "sample_id": "8307961:1358",
+      "video_id": "8307961",
+      "dimension": "order",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The man is chatting with a woman while walking and then showing something on his tablet to her.",
+        "B. The man is showing something on his tablet to a woman and then chatting with her while walking."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.10225729644298553,
+        "label_logprob_delta": -0.2973519563674927,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.7428571198667798,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 32333.93620001152,
+        "full_on_partial_prefill": 17597.57169999648,
+        "mean_full_vit_p_frame": 36.10727144405246,
+        "mean_full_on_vit_p_frame": 30.27101429844541
+      }
+    },
+    {
+      "sample_id": "1088279109:1773",
+      "video_id": "1088279109",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'normal speed'}"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0011644482146948576,
+        "label_logprob_delta": 0.015701115131378174,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9833333662578038,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 40666.9248000253,
+        "full_on_partial_prefill": 22709.72010004334,
+        "mean_full_vit_p_frame": 38.26491429936141,
+        "mean_full_on_vit_p_frame": 30.581914270961924
+      }
+    }
+  ],
+  "summary": {
+    "samples": 30,
+    "baseline_accuracy": 0.6666666666666666,
+    "full_on_accuracy": 0.6666666666666666,
+    "drop_points": 0.0,
+    "answer_agreement": 0.8,
+    "baseline_correct_retention": 0.9,
+    "mean_first_token_kl": 0.03599217071023304,
+    "max_first_token_kl": 0.27551835775375366,
+    "mean_dynamic_ratio_p_frames": 0.7452779948977487,
+    "mean_motion_fallback_rate_p_frames": 0.0047619047619047615,
+    "mean_visual_refresh_ratio": 0.2534242391586304,
+    "mean_visual_kv_compression_ratio": 3.444316339842776,
+    "by_dimension": {
+      "action": {
+        "samples": 6,
+        "baseline_accuracy": 1.0,
+        "full_on_accuracy": 1.0,
+        "drop_points": 0.0
+      },
+      "attribute_change": {
+        "samples": 6,
+        "baseline_accuracy": 0.8333333333333334,
+        "full_on_accuracy": 0.5,
+        "drop_points": -33.333333333333336
+      },
+      "direction": {
+        "samples": 6,
+        "baseline_accuracy": 0.0,
+        "full_on_accuracy": 0.16666666666666666,
+        "drop_points": 16.666666666666664
+      },
+      "order": {
+        "samples": 6,
+        "baseline_accuracy": 0.6666666666666666,
+        "full_on_accuracy": 0.8333333333333334,
+        "drop_points": 16.666666666666675
+      },
+      "speed": {
+        "samples": 6,
+        "baseline_accuracy": 0.8333333333333334,
+        "full_on_accuracy": 0.8333333333333334,
+        "drop_points": 0.0
+      }
+    },
+    "prediction_parse_failures": {}
+  }
+}

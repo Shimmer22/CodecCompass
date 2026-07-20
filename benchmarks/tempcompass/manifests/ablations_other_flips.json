@@ -1,0 +1,37 @@
+{
+  "name": "other_first_shard_answer_flips",
+  "source_manifest": "main_120.json",
+  "samples": [
+    {
+      "sample_id": "1034419625_reverse:3515",
+      "video_id": "1034419625_reverse",
+      "video_file": "videos/1034419625_reverse.mp4",
+      "problem_id": 3515,
+      "dimension": "direction",
+      "question": "What is the direction of the man?",
+      "options": [
+        "A. moving towards the camera",
+        "B. moving from right to left",
+        "C. moving away from the camera",
+        "D. moving from left to right"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1076877854_1073914229_0:4859",
+      "video_id": "1076877854_1073914229_0",
+      "video_file": "videos/1076877854_1073914229_0.mp4",
+      "problem_id": 4859,
+      "dimension": "order",
+      "question": "What event happens last in the video?",
+      "options": [
+        "A. trains are driving",
+        "B. they happen at the same time",
+        "C. robotic arms are working"
+      ],
+      "answer": "B",
+      "option_count": 3
+    }
+  ]
+}

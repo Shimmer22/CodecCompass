@@ -1,0 +1,14 @@
+{
+  "sample_id": "1088279109:1773",
+  "dimension": "speed",
+  "label": "C",
+  "sampled_frames": 40,
+  "full_anchors": 2,
+  "controlled_change": "language visual-token refresh ratio only: post-ViT-delta Top-25% to 100%",
+  "held_fixed": ["original-GOP sampling", "motion accumulation", "context-preserving ViT reuse", "post-ViT delta scoring", "predictive KV policy"],
+  "baseline": {"choice": "C", "correct": true},
+  "top25_partial_prefill": {"choice": "B", "correct": false, "first_token_kl": 0.08489445596933365, "label_logprob_delta": -0.40099817514419556, "prefill_ms": 50890.19649999682},
+  "refresh100_no_prefill_reuse": {"choice": "C", "correct": true, "first_token_kl": 0.0013761477312073112, "label_logprob_delta": -0.03406250476837158, "prefill_ms": 131763.76380003057},
+  "refresh100_equivalence_gate": {"top1_match": true, "kl": 0.00008523084397893399, "label_logprob_delta": -0.0008054971694946289},
+  "diagnosis": "For this case, the wrong first answer is caused by Stage-2 language partial-prefill reuse. Removing only that reuse restores the baseline-correct answer. Predictive KV is applied after the first answer token and cannot cause this first-token flip."
+}

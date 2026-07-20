@@ -1,0 +1,15 @@
+{
+  "sample_id": "1088279109:1773",
+  "label": "C",
+  "controlled_variable": "post-ViT-delta language refresh fraction",
+  "variants": [
+    {"refresh_ratio": 0.25, "choice": "B", "correct": false, "first_token_kl": 0.08489445596933365, "label_logprob_delta": -0.40099817514419556, "prefill_ms": 50890.19649999682},
+    {"refresh_ratio": 0.50, "choice": "B", "correct": false, "first_token_kl": 0.11759123206138611, "label_logprob_delta": -0.4910361170768738, "prefill_ms": 77986.29139992408},
+    {"refresh_ratio": 0.75, "choice": "C", "correct": true, "first_token_kl": 0.0033208185341209173, "label_logprob_delta": -0.06731641292572021, "prefill_ms": 108881.15659996402},
+    {"refresh_ratio": 1.0, "choice": "C", "correct": true, "first_token_kl": 0.0013761477312073112, "label_logprob_delta": -0.03406250476837158, "prefill_ms": 131763.76380003057}
+  ],
+  "score_mass": {"top25_mean": 0.4723271157167297, "top25_min": 0.378587392282259, "top50_mean": 0.7325092925373748, "top75_mean": 0.9080535150344952},
+  "mean_codec_motion_dynamic_ratio": 0.8696581568473425,
+  "diagnosis": "Fixed Top-25% is too aggressive for this broadly changing video. Top-75% restores the answer, so partial-prefill reuse is not fundamentally invalid, but the fixed budget and possibly the selector concentration are insufficient for this speed question.",
+  "next_hypothesis": "Use an adaptive refresh budget based on per-frame post-ViT-delta score-mass coverage, then compare the ranking against equal-budget codec-motion and oracle selectors."
+}

@@ -1,0 +1,1796 @@
+{
+  "dataset": "TempCompass",
+  "source": "lccshunli/TempCompass",
+  "seed": 20260720,
+  "sampling": "dimension round-robin; at most one question per video",
+  "frames": 8,
+  "samples": [
+    {
+      "sample_id": "1066238617:1419",
+      "video_id": "1066238617",
+      "video_file": "videos/1066238617.mp4",
+      "problem_id": 1419,
+      "dimension": "action",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is swimming.",
+        "B. The woman is practising her punches."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1062609286_reverse:859",
+      "video_id": "1062609286_reverse",
+      "video_file": "videos/1062609286_reverse.mp4",
+      "problem_id": 859,
+      "dimension": "attribute_change",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The battery charge is decreasing.",
+        "B. The battery charge is increasing."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1034419625_reverse:3515",
+      "video_id": "1034419625_reverse",
+      "video_file": "videos/1034419625_reverse.mp4",
+      "problem_id": 3515,
+      "dimension": "direction",
+      "question": "What is the direction of the man?",
+      "options": [
+        "A. moving towards the camera",
+        "B. moving from right to left",
+        "C. moving away from the camera",
+        "D. moving from left to right"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1061351290:1416",
+      "video_id": "1061351290",
+      "video_file": "videos/1061351290.mp4",
+      "problem_id": 1416,
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is touching her pregnant belly and then taking off clothes.",
+        "B. The woman is touching her pregnant belly and then measuring her belly with a measuring tape."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1034736653:129",
+      "video_id": "1034736653",
+      "video_file": "videos/1034736653.mp4",
+      "problem_id": 129,
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman closest to the camera is moving at the fastest speed.",
+        "B. The woman closest to the camera is moving at the slowest speed."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "21218935:1336",
+      "video_id": "21218935",
+      "video_file": "videos/21218935.mp4",
+      "problem_id": 1336,
+      "dimension": "action",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman is exercising.",
+        "B. The woman is cooking."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1100468035_reverse:4326",
+      "video_id": "1100468035_reverse",
+      "video_file": "videos/1100468035_reverse.mp4",
+      "problem_id": 4326,
+      "dimension": "attribute_change",
+      "question": "What is happening to the door?",
+      "options": [
+        "A. remaining closed",
+        "B. closing",
+        "C. gradually opening"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1076877854_reverse:6342",
+      "video_id": "1076877854_reverse",
+      "video_file": "videos/1076877854_reverse.mp4",
+      "problem_id": 6342,
+      "dimension": "direction",
+      "question": "Can the closest robotic arm be observed moving to the left side of the screen?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1076877854_1073914229_0:4859",
+      "video_id": "1076877854_1073914229_0",
+      "video_file": "videos/1076877854_1073914229_0.mp4",
+      "problem_id": 4859,
+      "dimension": "order",
+      "question": "What event happens last in the video?",
+      "options": [
+        "A. trains are driving",
+        "B. they happen at the same time",
+        "C. robotic arms are working"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1094219575:1913",
+      "video_id": "1094219575",
+      "video_file": "videos/1094219575.mp4",
+      "problem_id": 1913,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "D. {'subject': 'entire video', 'speed': 'fast forwarding'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1111657885:5132",
+      "video_id": "1111657885",
+      "video_file": "videos/1111657885.mp4",
+      "problem_id": 5132,
+      "dimension": "action",
+      "question": "Can ice skating be observed in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1077575504:1982",
+      "video_id": "1077575504",
+      "video_file": "videos/1077575504.mp4",
+      "problem_id": 1982,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'pile of salt', 'attribute_change': 'shrinking'}",
+        "B. {'subject': 'pile of salt', 'attribute_change': 'growing'}",
+        "C. {'subject': 'pile of salt', 'attribute_change': 'melting'}",
+        "D. {'subject': 'pile of salt', 'attribute_change': 'disappearing'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1086820415:2016",
+      "video_id": "1086820415",
+      "video_file": "videos/1086820415.mp4",
+      "problem_id": 2016,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the large wave', 'direction': 'moving vertically towards the top of the screen'}",
+        "B. {'subject': 'the large wave', 'direction': 'moving horizontally towards the right side of the screen'}",
+        "C. {'subject': 'the large wave', 'direction': 'moving vertically towards the bottom of the screen'}",
+        "D. {'subject': 'the large wave', 'direction': 'moving horizontally towards the left side of the screen'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1093041749:1305",
+      "video_id": "1093041749",
+      "video_file": "videos/1093041749.mp4",
+      "problem_id": 1305,
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The dragon is landing from the sky and then breathing fire.",
+        "B. The dragon is breathing fire and then landing from the sky."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1099984801:1868",
+      "video_id": "1099984801",
+      "video_file": "videos/1099984801.mp4",
+      "problem_id": 1868,
+      "dimension": "speed",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "C. {'subject': 'entire video', 'speed': 'time-lapse'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1058907236:3933",
+      "video_id": "1058907236",
+      "video_file": "videos/1058907236.mp4",
+      "problem_id": 3933,
+      "dimension": "action",
+      "question": "What is the main activity of the squirrel?",
+      "options": [
+        "A. Building a nest",
+        "B. Foraging for nuts",
+        "C. Hibernating",
+        "D. Jumping"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1081734740_reverse:840",
+      "video_id": "1081734740_reverse",
+      "video_file": "videos/1081734740_reverse.mp4",
+      "problem_id": 840,
+      "dimension": "attribute_change",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The texture of the leaf is turning from yellow to green.",
+        "B. The texture of the leaf is turning from green to yellow."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "23391142_reverse:4288",
+      "video_id": "23391142_reverse",
+      "video_file": "videos/23391142_reverse.mp4",
+      "problem_id": 4288,
+      "dimension": "direction",
+      "question": "What is the movement of the video?",
+      "options": [
+        "A. Zoom in",
+        "B. Panning to the left",
+        "C. Zoom out",
+        "D. Panning to the right"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "27537016:7540",
+      "video_id": "27537016",
+      "video_file": "videos/27537016.mp4",
+      "problem_id": 7540,
+      "dimension": "order",
+      "question": "Is throwing away his car key and then pulling back inside the car the correct sequence of events involving the man?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1075338140_concat_0:2729",
+      "video_id": "1075338140_concat_0",
+      "video_file": "videos/1075338140_concat_0.mp4",
+      "problem_id": 2729,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the ball above', 'speed': 'faster than the ball below'}",
+        "B. {'subject': 'the ball above', 'speed': 'slower than the ball below'}",
+        "C. {'subject': 'the ball above', 'speed': 'moving at the same speed as the ball below'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1111469465:5080",
+      "video_id": "1111469465",
+      "video_file": "videos/1111469465.mp4",
+      "problem_id": 5080,
+      "dimension": "action",
+      "question": "What action is being performed by the man?",
+      "options": [
+        "A. raising his arm to look at the watch looking happy",
+        "B. raising his arm to look at the watch looking calm",
+        "C. raising his arm to look at the watch looking anxious",
+        "D. putting his hands in his pockets looking anxious"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1093948229_reverse:6476",
+      "video_id": "1093948229_reverse",
+      "video_file": "videos/1093948229_reverse.mp4",
+      "problem_id": 6476,
+      "dimension": "attribute_change",
+      "question": "Is shrinking the best word that represents the change in the attribute of the golden particles?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1075484900_reverse:2390",
+      "video_id": "1075484900_reverse",
+      "video_file": "videos/1075484900_reverse.mp4",
+      "problem_id": 2390,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'child', 'direction': 'Forward'}",
+        "B. {'subject': 'child', 'direction': 'Turning towards the man'}",
+        "C. {'subject': 'child', 'direction': 'Turning away from the man'}",
+        "D. {'subject': 'child', 'direction': 'Backward'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1022115337:1470",
+      "video_id": "1022115337",
+      "video_file": "videos/1022115337.mp4",
+      "problem_id": 1470,
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The girl is dancing first and then sending an air kiss.",
+        "B. The girl is sending an air kiss first and then dancing."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1084518106_concat_1:1021",
+      "video_id": "1084518106_concat_1",
+      "video_file": "videos/1084518106_concat_1.mp4",
+      "problem_id": 1021,
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The truck above is driving slower than the truck below.",
+        "B. The truck above is driving faster than the truck below."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1107116885:3585",
+      "video_id": "1107116885",
+      "video_file": "videos/1107116885.mp4",
+      "problem_id": 3585,
+      "dimension": "action",
+      "question": "What activity is the man engaged in?",
+      "options": [
+        "A. swimming",
+        "B. shooting an arrow",
+        "C. running"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1055981522_reverse:6507",
+      "video_id": "1055981522_reverse",
+      "video_file": "videos/1055981522_reverse.mp4",
+      "problem_id": 6507,
+      "dimension": "attribute_change",
+      "question": "Are the 3d shapes turning into cubes?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1073914229:4059",
+      "video_id": "1073914229",
+      "video_file": "videos/1073914229.mp4",
+      "problem_id": 4059,
+      "dimension": "direction",
+      "question": "What direction are the trains moving?",
+      "options": [
+        "A. in the same direction",
+        "B. towards each other",
+        "C. away from each other"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "8307961:1358",
+      "video_id": "8307961",
+      "video_file": "videos/8307961.mp4",
+      "problem_id": 1358,
+      "dimension": "order",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The man is chatting with a woman while walking and then showing something on his tablet to her.",
+        "B. The man is showing something on his tablet to a woman and then chatting with her while walking."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1088279109:1773",
+      "video_id": "1088279109",
+      "video_file": "videos/1088279109.mp4",
+      "problem_id": 1773,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'normal speed'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1091526823:3329",
+      "video_id": "1091526823",
+      "video_file": "videos/1091526823.mp4",
+      "problem_id": 3329,
+      "dimension": "action",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'a hand', 'action': 'opening a book'}",
+        "B. {'subject': 'a hand', 'action': 'writing on a book'}",
+        "C. {'subject': 'a hand', 'action': 'turning over pages of a book'}",
+        "D. {'subject': 'a hand', 'action': 'closing a book'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1055194940_reverse:2926",
+      "video_id": "1055194940_reverse",
+      "video_file": "videos/1055194940_reverse.mp4",
+      "problem_id": 2926,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the insect', 'attribute_change': 'transforming from butterfly into pupa'}",
+        "B. {'subject': 'the insect', 'attribute_change': 'remaining as a butterfly'}",
+        "C. {'subject': 'the insect', 'attribute_change': 'remaining as a pupa'}",
+        "D. {'subject': 'the insect', 'attribute_change': 'transforming from pupa into butterfly'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1086286649:1296",
+      "video_id": "1086286649",
+      "video_file": "videos/1086286649.mp4",
+      "problem_id": 1296,
+      "dimension": "direction",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The armored vehicles are approaching from left to right.",
+        "B. The armored vehicles are moving from right to left."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1076877854_1073914229_2:7153",
+      "video_id": "1076877854_1073914229_2",
+      "video_file": "videos/1076877854_1073914229_2.mp4",
+      "problem_id": 7153,
+      "dimension": "order",
+      "question": "In the video, do the events occur with the trains driving first, and then the robotic arms working?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059072773_concat_2:6630",
+      "video_id": "1059072773_concat_2",
+      "video_file": "videos/1059072773_concat_2.mp4",
+      "problem_id": 6630,
+      "dimension": "speed",
+      "question": "Does the ice cream above melt at a slower speed compared to the ice cream below?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1100329207:3642",
+      "video_id": "1100329207",
+      "video_file": "videos/1100329207.mp4",
+      "problem_id": 3642,
+      "dimension": "action",
+      "question": "From the given information, which action is being exhibited by the sheep?",
+      "options": [
+        "A. dancing",
+        "B. running",
+        "C. reading a book"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1093719871_reverse:4427",
+      "video_id": "1093719871_reverse",
+      "video_file": "videos/1093719871_reverse.mp4",
+      "problem_id": 4427,
+      "dimension": "attribute_change",
+      "question": "What is the final appearance of the pink flowers?",
+      "options": [
+        "A. small buds",
+        "B. died petals",
+        "C. fresh leaves",
+        "D. fully bloomed"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1080591311:2201",
+      "video_id": "1080591311",
+      "video_file": "videos/1080591311.mp4",
+      "problem_id": 2201,
+      "dimension": "direction",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'jellyfish', 'direction': 'moving towards the right'}",
+        "B. {'subject': 'jellyfish', 'direction': 'floating upwards'}",
+        "C. {'subject': 'jellyfish', 'direction': 'moving towards the left'}",
+        "D. {'subject': 'jellyfish', 'direction': 'sinking downwards'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1014976360:1408",
+      "video_id": "1014976360",
+      "video_file": "videos/1014976360.mp4",
+      "problem_id": 1408,
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The man first looks at his phone and then takes off his glasses.",
+        "B. The man puts on his glasses and then looks at his phone."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059718130_concat_0:874",
+      "video_id": "1059718130_concat_0",
+      "video_file": "videos/1059718130_concat_0.mp4",
+      "problem_id": 874,
+      "dimension": "speed",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The sun above is rising at the same speed as the sun below.",
+        "B. The sun above is rising slower than the sun below."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1017063703:5062",
+      "video_id": "1017063703",
+      "video_file": "videos/1017063703.mp4",
+      "problem_id": 5062,
+      "dimension": "action",
+      "question": "What action is demonstrated in the video?",
+      "options": [
+        "A. baking cakes",
+        "B. decorating cakes",
+        "C. cutting cakes",
+        "D. presenting cakes to guests"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1093719871:2154",
+      "video_id": "1093719871",
+      "video_file": "videos/1093719871.mp4",
+      "problem_id": 2154,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'pink flowers', 'attribute_change': 'growing taller'}",
+        "B. {'subject': 'pink flowers', 'attribute_change': 'falling off petals'}",
+        "C. {'subject': 'pink flowers', 'attribute_change': 'turning from withered to full blossom'}",
+        "D. {'subject': 'pink flowers', 'attribute_change': 'turning from full blossom to withered'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1100319395:5743",
+      "video_id": "1100319395",
+      "video_file": "videos/1100319395.mp4",
+      "problem_id": 5743,
+      "dimension": "direction",
+      "question": "Is the circular pattern moving clockwise?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1034736653_1043054206_2:1254",
+      "video_id": "1034736653_1043054206_2",
+      "video_file": "videos/1034736653_1043054206_2.mp4",
+      "problem_id": 1254,
+      "dimension": "order",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. Cars are racing after the women have started running.",
+        "B. The cars are racing first, followed by women running."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "315784:5864",
+      "video_id": "315784",
+      "video_file": "videos/315784.mp4",
+      "problem_id": 5864,
+      "dimension": "speed",
+      "question": "Is the speedometer in the center stationary?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1094259081:1484",
+      "video_id": "1094259081",
+      "video_file": "videos/1094259081.mp4",
+      "problem_id": 1484,
+      "dimension": "action",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. A woman is playing a VR shooting game in the video.",
+        "B. She is listening to music using VR."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1099109715:6181",
+      "video_id": "1099109715",
+      "video_file": "videos/1099109715.mp4",
+      "problem_id": 6181,
+      "dimension": "attribute_change",
+      "question": "Is the number of fruits and vegetables increasing?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1081092839:3706",
+      "video_id": "1081092839",
+      "video_file": "videos/1081092839.mp4",
+      "problem_id": 3706,
+      "dimension": "direction",
+      "question": "What is the direction of the sun?",
+      "options": [
+        "A. descending",
+        "B. ascending",
+        "C. moving sideways"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "26631100:1373",
+      "video_id": "26631100",
+      "video_file": "videos/26631100.mp4",
+      "problem_id": 1373,
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. In the video, three hands are holding the clay pot, then two hands are holding the clay pot.",
+        "B. First, two hand are holding the clay pot and then three hands are holding it."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059072773_concat_1:2710",
+      "video_id": "1059072773_concat_1",
+      "video_file": "videos/1059072773_concat_1.mp4",
+      "problem_id": 2710,
+      "dimension": "speed",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the ice cream above', 'speed': 'melting slower than the ice cream below'}",
+        "B. {'subject': 'the ice cream above', 'speed': 'melting faster than the ice cream below'}",
+        "C. {'subject': 'the ice cream above', 'speed': 'melting at the same speed as the ice cream below'}"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1040541401:181",
+      "video_id": "1040541401",
+      "video_file": "videos/1040541401.mp4",
+      "problem_id": 181,
+      "dimension": "action",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The children are painting pictures.",
+        "B. The children are doing chemical experiments."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1099811331:2988",
+      "video_id": "1099811331",
+      "video_file": "videos/1099811331.mp4",
+      "problem_id": 2988,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': '3d heart', 'attribute_change': 'Reducing in size'}",
+        "B. {'subject': '3d heart', 'attribute_change': 'gradually disappearing'}",
+        "C. {'subject': '3d heart', 'attribute_change': 'gradually appearing'}",
+        "D. {'subject': '3d heart', 'attribute_change': 'growing in size'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1059632327:265",
+      "video_id": "1059632327",
+      "video_file": "videos/1059632327.mp4",
+      "problem_id": 265,
+      "dimension": "direction",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The tennis ball is bouncing up and down.",
+        "B. The tennis ball is spinning clockwise and anticlockwise."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1086105089_1085910917_2:7122",
+      "video_id": "1086105089_1085910917_2",
+      "video_file": "videos/1086105089_1085910917_2.mp4",
+      "problem_id": 7122,
+      "dimension": "order",
+      "question": "Does a building being constructed come first before a woman drinking water?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1100319395_concat_0:4523",
+      "video_id": "1100319395_concat_0",
+      "video_file": "videos/1100319395_concat_0.mp4",
+      "problem_id": 4523,
+      "dimension": "speed",
+      "question": "Compared to the white circle below, how fast is the rotation of the white circle above?",
+      "options": [
+        "A. It rotates at the same speed",
+        "B. It's slower",
+        "C. It's faster"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1076180768:7189",
+      "video_id": "1076180768",
+      "video_file": "videos/1076180768.mp4",
+      "problem_id": 7189,
+      "dimension": "action",
+      "question": "Is drawing sword from sheath what the knight is demonstrating?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1111601171:2943",
+      "video_id": "1111601171",
+      "video_file": "videos/1111601171.mp4",
+      "problem_id": 2943,
+      "dimension": "attribute_change",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the sphere building', 'attribute_change': 'It is changing from green to blue.'}",
+        "B. {'subject': 'the sphere building', 'attribute_change': 'It is changing from blue to green.'}",
+        "C. {'subject': 'the sphere building', 'attribute_change': 'It is changing from blue to red.'}",
+        "D. {'subject': 'the sphere building', 'attribute_change': 'It is staying in the same color.'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1080591311_reverse:6377",
+      "video_id": "1080591311_reverse",
+      "video_file": "videos/1080591311_reverse.mp4",
+      "problem_id": 6377,
+      "dimension": "direction",
+      "question": "Is going down the way the jellyfish is moving?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1069611487:636",
+      "video_id": "1069611487",
+      "video_file": "videos/1069611487.mp4",
+      "problem_id": 636,
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. In the video, a paper box disappears before the pizza slices disappear.",
+        "B. First, a paper box appears and then pizza slices disappear."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1075338140_concat_1:2735",
+      "video_id": "1075338140_concat_1",
+      "video_file": "videos/1075338140_concat_1.mp4",
+      "problem_id": 2735,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the ball above', 'speed': 'faster than the ball below'}",
+        "B. {'subject': 'the ball above', 'speed': 'moving at the same speed as the ball below'}",
+        "C. {'subject': 'the ball above', 'speed': 'slower than the ball below'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1073831006:2025",
+      "video_id": "1073831006",
+      "video_file": "videos/1073831006.mp4",
+      "problem_id": 2025,
+      "dimension": "action",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'zebras', 'action': 'swimming'}",
+        "B. {'subject': 'zebras', 'action': 'sleeping'}",
+        "C. {'subject': 'zebras', 'action': 'running'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1098710341:4093",
+      "video_id": "1098710341",
+      "video_file": "videos/1098710341.mp4",
+      "problem_id": 4093,
+      "dimension": "attribute_change",
+      "question": "What is the final state of the glass?",
+      "options": [
+        "A. It is broken into pieces",
+        "B. It is about 70% full with water",
+        "C. It is half full with water",
+        "D. It is empty"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1093139559:2167",
+      "video_id": "1093139559",
+      "video_file": "videos/1093139559.mp4",
+      "problem_id": 2167,
+      "dimension": "direction",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'direction': 'Zooming into three football players'}",
+        "B. {'subject': 'entire video', 'direction': 'Panning left'}",
+        "C. {'subject': 'entire video', 'direction': 'Panning right'}",
+        "D. {'subject': 'entire video', 'direction': 'Zooming out from three football palyers'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1090578917:5577",
+      "video_id": "1090578917",
+      "video_file": "videos/1090578917.mp4",
+      "problem_id": 5577,
+      "dimension": "order",
+      "question": "Is the man leaping to his right before standing up in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1100058499_concat_2:2844",
+      "video_id": "1100058499_concat_2",
+      "video_file": "videos/1100058499_concat_2.mp4",
+      "problem_id": 2844,
+      "dimension": "speed",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the man above', 'speed': 'jumping rope faster'}",
+        "B. {'subject': 'the man above', 'speed': 'jumping rope slower'}",
+        "C. {'subject': 'the man above', 'speed': 'jumping rope at the same speed'}"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "3405088753:4912",
+      "video_id": "3405088753",
+      "video_file": "videos/3405088753.mp4",
+      "problem_id": 4912,
+      "dimension": "action",
+      "question": "What action is the woman performing in the video?",
+      "options": [
+        "A. reading a book",
+        "B. dancing",
+        "C. buying bread",
+        "D. working out"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1098710341_reverse:847",
+      "video_id": "1098710341_reverse",
+      "video_file": "videos/1098710341_reverse.mp4",
+      "problem_id": 847,
+      "dimension": "attribute_change",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The glass is going from empty to full of water.",
+        "B. The glass is going from full of water to empty."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1096612823_reverse:6244",
+      "video_id": "1096612823_reverse",
+      "video_file": "videos/1096612823_reverse.mp4",
+      "problem_id": 6244,
+      "dimension": "direction",
+      "question": "Is direction of movement zooming out?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1034736653_1043054206_1:1250",
+      "video_id": "1034736653_1043054206_1",
+      "video_file": "videos/1034736653_1043054206_1.mp4",
+      "problem_id": 1250,
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The cars are racing first, followed by women running.",
+        "B. The video shows women running first, followed by cars racing."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1060403198_concat_2:998",
+      "video_id": "1060403198_concat_2",
+      "video_file": "videos/1060403198_concat_2.mp4",
+      "problem_id": 998,
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The tree above is growing slower than the tree below.",
+        "B. The tree above is growing faster than the tree below."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "3401191309:4919",
+      "video_id": "3401191309",
+      "video_file": "videos/3401191309.mp4",
+      "problem_id": 4919,
+      "dimension": "action",
+      "question": "What action is the athletic man performing?",
+      "options": [
+        "A. taking off prosthetic running blade",
+        "B. repairing a prosthetic running blade",
+        "C. putting on prosthetic running blade"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1099109715_reverse:6555",
+      "video_id": "1099109715_reverse",
+      "video_file": "videos/1099109715_reverse.mp4",
+      "problem_id": 6555,
+      "dimension": "attribute_change",
+      "question": "Is the change to the fruits and vegetables about increasing number?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1058985719_reverse:2428",
+      "video_id": "1058985719_reverse",
+      "video_file": "videos/1058985719_reverse.mp4",
+      "problem_id": 2428,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'airplane', 'direction': 'bottom to top'}",
+        "B. {'subject': 'airplane', 'direction': 'right to left'}",
+        "C. {'subject': 'airplane', 'direction': 'top to bottom'}",
+        "D. {'subject': 'airplane', 'direction': 'left to right'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1072453637:5765",
+      "video_id": "1072453637",
+      "video_file": "videos/1072453637.mp4",
+      "problem_id": 5765,
+      "dimension": "order",
+      "question": "Did the fighter jet shoot one missile first and then shoot two missiles?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059072773_concat_0:4486",
+      "video_id": "1059072773_concat_0",
+      "video_file": "videos/1059072773_concat_0.mp4",
+      "problem_id": 4486,
+      "dimension": "speed",
+      "question": "How does the melting speed of the ice cream above compare to the ice cream below?",
+      "options": [
+        "A. melting slower",
+        "B. melting faster",
+        "C. at the same speed"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1092065543:7481",
+      "video_id": "1092065543",
+      "video_file": "videos/1092065543.mp4",
+      "problem_id": 7481,
+      "dimension": "action",
+      "question": "Is the man shopping?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059718130:3601",
+      "video_id": "1059718130",
+      "video_file": "videos/1059718130.mp4",
+      "problem_id": 3601,
+      "dimension": "attribute_change",
+      "question": "What is happening to the video's brightness?",
+      "options": [
+        "A. getting darker",
+        "B. staying the same",
+        "C. turning brighter"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1089201973:1667",
+      "video_id": "1089201973",
+      "video_file": "videos/1089201973.mp4",
+      "problem_id": 1667,
+      "dimension": "direction",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'football', 'direction': 'moving from right to left'}",
+        "B. {'subject': 'football', 'direction': 'moving from left to right'}",
+        "C. {'subject': 'football', 'direction': 'stationary'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1069717165_1041584314_2:7024",
+      "video_id": "1069717165_1041584314_2",
+      "video_file": "videos/1069717165_1041584314_2.mp4",
+      "problem_id": 7024,
+      "dimension": "order",
+      "question": "In the video, does the woman present her expressions first, followed by the man?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1100319395_concat_2:943",
+      "video_id": "1100319395_concat_2",
+      "video_file": "videos/1100319395_concat_2.mp4",
+      "problem_id": 943,
+      "dimension": "speed",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The white circle above is rotating at a slower speed than the white circle below.",
+        "B. The white circle above is rotating at the same speed as the white circle below."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1077146132:221",
+      "video_id": "1077146132",
+      "video_file": "videos/1077146132.mp4",
+      "problem_id": 221,
+      "dimension": "action",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The woman is falling asleep.",
+        "B. The woman is waking up in the video."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1049965795_reverse:2598",
+      "video_id": "1049965795_reverse",
+      "video_file": "videos/1049965795_reverse.mp4",
+      "problem_id": 2598,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'light bulb', 'attribute_change': 'turning off'}",
+        "B. {'subject': 'light bulb', 'attribute_change': 'breaking'}",
+        "C. {'subject': 'light bulb', 'attribute_change': 'light up'}",
+        "D. {'subject': 'light bulb', 'attribute_change': 'rapidly changing color'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "23391142:5643",
+      "video_id": "23391142",
+      "video_file": "videos/23391142.mp4",
+      "problem_id": 5643,
+      "dimension": "direction",
+      "question": "Is the movement of the video about zooming in?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1086423566_1094782389_2:1263",
+      "video_id": "1086423566_1094782389_2",
+      "video_file": "videos/1086423566_1094782389_2.mp4",
+      "problem_id": 1263,
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. In the video, a dog is giving a high five to a woman, and then foods are added into a bowl.",
+        "B. Foods are added into a bowl, and then a dog is giving a high five to a woman."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1061017846:2123",
+      "video_id": "1061017846",
+      "video_file": "videos/1061017846.mp4",
+      "problem_id": 2123,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the boat on the top of the screen', 'speed': 'slower than the boat on the bottom of the screen'}",
+        "B. {'subject': 'the boat on the top of the screen', 'speed': 'faster than the boat on the bottom of the screen'}",
+        "C. {'subject': 'the boat on the top of the screen', 'speed': 'travels at the same speed as the boat on the bottom of the screen'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1103088481:4039",
+      "video_id": "1103088481",
+      "video_file": "videos/1103088481.mp4",
+      "problem_id": 4039,
+      "dimension": "action",
+      "question": "What activity is the person engaged in at the grocery store?",
+      "options": [
+        "A. packaging vegetables",
+        "B. cooking vegetables",
+        "C. selling vegetables",
+        "D. buying vegetables"
+      ],
+      "answer": "D",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1082268005:2955",
+      "video_id": "1082268005",
+      "video_file": "videos/1082268005.mp4",
+      "problem_id": 2955,
+      "dimension": "attribute_change",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'planet earth', 'attribute_change': 'assembling from toy bricks'}",
+        "B. {'subject': 'planet earth', 'attribute_change': 'disassembling and disappearing'}",
+        "C. {'subject': 'planet earth', 'attribute_change': 'splitting into two halves'}"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1108534143_reverse:780",
+      "video_id": "1108534143_reverse",
+      "video_file": "videos/1108534143_reverse.mp4",
+      "problem_id": 780,
+      "dimension": "direction",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The puppy is walking into a wigwam.",
+        "B. The puppy is walking around a wigwam."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1053758117_1055413730_1:7141",
+      "video_id": "1053758117_1055413730_1",
+      "video_file": "videos/1053758117_1055413730_1.mp4",
+      "problem_id": 7141,
+      "dimension": "order",
+      "question": "Does the earth spin before the digital brain in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1083113449:1631",
+      "video_id": "1083113449",
+      "video_file": "videos/1083113449.mp4",
+      "problem_id": 1631,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'normal speed'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1037531786:3428",
+      "video_id": "1037531786",
+      "video_file": "videos/1037531786.mp4",
+      "problem_id": 3428,
+      "dimension": "action",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'two men', 'action': 'dancing'}",
+        "B. {'subject': 'two men', 'action': 'cooking'}",
+        "C. {'subject': 'two men', 'action': 'boxing'}",
+        "D. {'subject': 'two men', 'action': 'painting'}"
+      ],
+      "answer": "C",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1111601171_reverse:6862",
+      "video_id": "1111601171_reverse",
+      "video_file": "videos/1111601171_reverse.mp4",
+      "problem_id": 6862,
+      "dimension": "attribute_change",
+      "question": "Is the sphere building changing from green to blue?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1092278063:3988",
+      "video_id": "1092278063",
+      "video_file": "videos/1092278063.mp4",
+      "problem_id": 3988,
+      "dimension": "direction",
+      "question": "What is the direction of the two rows of duck toy?",
+      "options": [
+        "A. moving in opposite directions on a conveyor belt",
+        "B. moving in the same direction on a conveyor belt",
+        "C. not moving on a conveyor belt"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1055413730_1055973887_2:3053",
+      "video_id": "1055413730_1055973887_2",
+      "video_file": "videos/1055413730_1055973887_2.mp4",
+      "problem_id": 3053,
+      "dimension": "order",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'order': 'Simultaneously, the earth is spinning and the fire ball is expanding'}",
+        "B. {'subject': 'entire video', 'order': 'The fire ball is expanding, then the earth is spinning'}",
+        "C. {'subject': 'entire video', 'order': 'The earth is spinning, then the fire ball is expanding'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1075338140_concat_2:6660",
+      "video_id": "1075338140_concat_2",
+      "video_file": "videos/1075338140_concat_2.mp4",
+      "problem_id": 6660,
+      "dimension": "speed",
+      "question": "Compared to the ball below, is the speed of the ball above slower?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1071214909:1472",
+      "video_id": "1071214909",
+      "video_file": "videos/1071214909.mp4",
+      "problem_id": 1472,
+      "dimension": "action",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. A video showing a person measuring the length on a wood surface.",
+        "B. A person is drawing a cutting line on a wood surface."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1059815936_reverse:2664",
+      "video_id": "1059815936_reverse",
+      "video_file": "videos/1059815936_reverse.mp4",
+      "problem_id": 2664,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the paper', 'attribute_change': 'changing from a wrinkled paper ball into a flattened sheet'}",
+        "B. {'subject': 'the paper', 'attribute_change': 'changing from a flattened sheet into scraps of paper'}",
+        "C. {'subject': 'the paper', 'attribute_change': 'changing from a flattened sheet into a wrinkled paper ball'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1101200293:374",
+      "video_id": "1101200293",
+      "video_file": "videos/1101200293.mp4",
+      "problem_id": 374,
+      "dimension": "direction",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The camera is moving clockwise around the aircraft carrier.",
+        "B. The camera is tilting upwardsaround the aircraft carrier."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1055413730_1055973887_1:7028",
+      "video_id": "1055413730_1055973887_1",
+      "video_file": "videos/1055413730_1055973887_1.mp4",
+      "problem_id": 7028,
+      "dimension": "order",
+      "question": "Is the correct order of events in the video about the fire ball expanding first and then the earth spinning?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1067268406:3949",
+      "video_id": "1067268406",
+      "video_file": "videos/1067268406.mp4",
+      "problem_id": 3949,
+      "dimension": "speed",
+      "question": "Does the car move at a different speed compared to the camera?",
+      "options": [
+        "A. Yes, it moves faster.",
+        "B. Yes, it moves slower.",
+        "C. No, they move at the same speed."
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1085910917:1965",
+      "video_id": "1085910917",
+      "video_file": "videos/1085910917.mp4",
+      "problem_id": 1965,
+      "dimension": "action",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'woman', 'action': 'drinking'}",
+        "B. {'subject': 'woman', 'action': 'sleeping'}",
+        "C. {'subject': 'woman', 'action': 'dancing'}"
+      ],
+      "answer": "A",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1055981522:460",
+      "video_id": "1055981522",
+      "video_file": "videos/1055981522.mp4",
+      "problem_id": 460,
+      "dimension": "attribute_change",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The 3d shapes are transforming from cubes into spheres.",
+        "B. The 3d shapes are transforming from spheres into cubes."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "3411228673_reverse:6382",
+      "video_id": "3411228673_reverse",
+      "video_file": "videos/3411228673_reverse.mp4",
+      "problem_id": 6382,
+      "dimension": "direction",
+      "question": "Is the path of movement in the video flying downwards?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1054717541_1047368344_0:4758",
+      "video_id": "1054717541_1047368344_0",
+      "video_file": "videos/1054717541_1047368344_0.mp4",
+      "problem_id": 4758,
+      "dimension": "order",
+      "question": "What is the sequence of events in the video?",
+      "options": [
+        "A. a girl jumping into water followed by a person kneading dough",
+        "B. a person is kneading dough followed by a girl jumping into water",
+        "C. a girl jumping into water while a person kneading dough"
+      ],
+      "answer": "C",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1072594556:3829",
+      "video_id": "1072594556",
+      "video_file": "videos/1072594556.mp4",
+      "problem_id": 3829,
+      "dimension": "speed",
+      "question": "What do we know about the car's motion relative to other objects on the screen?",
+      "options": [
+        "A. It is the fastest",
+        "B. It is the slowest",
+        "C. There is no motion",
+        "D. Same speed as the others"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1100397435:2288",
+      "video_id": "1100397435",
+      "video_file": "videos/1100397435.mp4",
+      "problem_id": 2288,
+      "dimension": "action",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'person', 'action': 'turning off the robot vacuum cleaner'}",
+        "B. {'subject': 'person', 'action': 'starts the robot vacuum cleaner'}",
+        "C. {'subject': 'person', 'action': 'fixing the robot vacuum cleaner'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1054494542:1105",
+      "video_id": "1054494542",
+      "video_file": "videos/1054494542.mp4",
+      "problem_id": 1105,
+      "dimension": "attribute_change",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The background is changing from pink to green.",
+        "B. The background is changing from pink to blue."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1017768724_reverse:2526",
+      "video_id": "1017768724_reverse",
+      "video_file": "videos/1017768724_reverse.mp4",
+      "problem_id": 2526,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'person', 'direction': 'moving upwards'}",
+        "B. {'subject': 'person', 'direction': 'moving leftwards'}",
+        "C. {'subject': 'person', 'direction': 'moving downwards'}",
+        "D. {'subject': 'person', 'direction': 'moving rightwards'}"
+      ],
+      "answer": "B",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1058907236_1021488277_1:7038",
+      "video_id": "1058907236_1021488277_1",
+      "video_file": "videos/1058907236_1021488277_1.mp4",
+      "problem_id": 7038,
+      "dimension": "order",
+      "question": "Is a person picking up a pineapple and then a squirrel foraging in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1047368344_concat_2:6769",
+      "video_id": "1047368344_concat_2",
+      "video_file": "videos/1047368344_concat_2.mp4",
+      "problem_id": 6769,
+      "dimension": "speed",
+      "question": "Does the speed of the girl above compare to the girl below as slower?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1037628617:7251",
+      "video_id": "1037628617",
+      "video_file": "videos/1037628617.mp4",
+      "problem_id": 7251,
+      "dimension": "action",
+      "question": "Is clicking button and rolling wheel on a mouse what the person is doing?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1086105089:1081",
+      "video_id": "1086105089",
+      "video_file": "videos/1086105089.mp4",
+      "problem_id": 1081,
+      "dimension": "attribute_change",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The building is being constructed.",
+        "B. The building is demolishing."
+      ],
+      "answer": "A",
+      "option_count": 2
+    },
+    {
+      "sample_id": "3411806181:5876",
+      "video_id": "3411806181",
+      "video_file": "videos/3411806181.mp4",
+      "problem_id": 5876,
+      "dimension": "direction",
+      "question": "Is the person moving the charging gun away from the car?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1086423566_1094782389_0:3176",
+      "video_id": "1086423566_1094782389_0",
+      "video_file": "videos/1086423566_1094782389_0.mp4",
+      "problem_id": 3176,
+      "dimension": "order",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'order': 'A dog is giving a high five to a woman, and then foods are added into a bowl'}",
+        "B. {'subject': 'entire video', 'order': 'Foods are added into a bowl, while at the same time a dog is giving a high five to a woman'}",
+        "C. {'subject': 'entire video', 'order': 'Foods are added into a bowl, and then a dog is giving a high five to a woman'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1059462749:171",
+      "video_id": "1059462749",
+      "video_file": "videos/1059462749.mp4",
+      "problem_id": 171,
+      "dimension": "speed",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The video is playing quickly.",
+        "B. The video is playing at normal speed."
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1072000366:3396",
+      "video_id": "1072000366",
+      "video_file": "videos/1072000366.mp4",
+      "problem_id": 3396,
+      "dimension": "action",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'girls', 'action': 'elbowing each other'}",
+        "B. {'subject': 'girls', 'action': 'giving high five to each other'}",
+        "C. {'subject': 'girls', 'action': 'waving at each other'}",
+        "D. {'subject': 'girls', 'action': 'shaking hands'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1080990179:1958",
+      "video_id": "1080990179",
+      "video_file": "videos/1080990179.mp4",
+      "problem_id": 1958,
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'apple', 'attribute_change': 'ripening'}",
+        "B. {'subject': 'apple', 'attribute_change': 'shrinking and drying out'}",
+        "C. {'subject': 'apple', 'attribute_change': 'growing bigger'}"
+      ],
+      "answer": "B",
+      "option_count": 3
+    },
+    {
+      "sample_id": "1089810425_reverse:1568",
+      "video_id": "1089810425_reverse",
+      "video_file": "videos/1089810425_reverse.mp4",
+      "problem_id": 1568,
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'direction': 'panning from left to right'}",
+        "B. {'subject': 'entire video', 'direction': 'panning from right to left'}",
+        "C. {'subject': 'entire video', 'direction': 'panning up and down'}",
+        "D. {'subject': 'entire video', 'direction': 'panning in circular motion'}"
+      ],
+      "answer": "A",
+      "option_count": 4
+    },
+    {
+      "sample_id": "1058907236_1021488277_2:7044",
+      "video_id": "1058907236_1021488277_2",
+      "video_file": "videos/1058907236_1021488277_2.mp4",
+      "problem_id": 7044,
+      "dimension": "order",
+      "question": "Is a squirrel foraging before a person picks up a pineapple?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "option_count": 2
+    },
+    {
+      "sample_id": "1064645467:1763",
+      "video_id": "1064645467",
+      "video_file": "videos/1064645467.mp4",
+      "problem_id": 1763,
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'normal speed'}"
+      ],
+      "answer": "C",
+      "option_count": 3
+    }
+  ],
+  "summary": {
+    "questions": 120,
+    "videos": 120,
+    "by_dimension": {
+      "action": 24,
+      "attribute_change": 24,
+      "direction": 24,
+      "order": 24,
+      "speed": 24
+    },
+    "by_option_count": {
+      "2": 62,
+      "4": 27,
+      "3": 31
+    },
+    "by_answer": {
+      "B": 50,
+      "A": 50,
+      "C": 19,
+      "D": 1
+    }
+  }
+}

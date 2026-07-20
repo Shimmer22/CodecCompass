@@ -1,0 +1,7 @@
+# Downloaded videos, annotations, and reproducible derived frames.
+data/
+
+# Interface smoke checks are local diagnostics, not formal benchmark results.
+outputs/pilot_*.json
+outputs/smoke_*.json
+outputs/original_gop_smoke_*.json

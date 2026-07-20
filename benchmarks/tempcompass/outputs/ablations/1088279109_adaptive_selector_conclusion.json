@@ -1,0 +1,19 @@
+{
+  "sample_id": "1088279109:1773",
+  "choice": "C",
+  "correct": true,
+  "mean_refresh_ratio_including_anchors": 0.7085469365119934,
+  "adaptive_reusable_frames": 38,
+  "base_refresh_ratio": {"min": 0.5333333333333333, "mean": 0.6964912280701754, "max": 0.75},
+  "realized_refresh_ratio_reusable": {"min": 0.550000011920929, "mean": 0.7008771927733171, "max": 0.800000011920929},
+  "realized_score_mass": {"min": 0.838690216100359, "mean": 0.8821819938276905, "max": 0.9125452563382422},
+  "effective_support_ratio": {"min": 0.6040322507775051, "mean": 0.8062595290557424, "max": 0.9261803243458849},
+  "score_mean": {"min": 0.35294482111930847, "mean": 0.6760210167420538, "max": 1.0046093463897705},
+  "stale_forced_tokens_total": 10,
+  "frames_with_stale_force": 8,
+  "max_reuse_age_seen": 8,
+  "first_token_kl": 0.022340603172779083,
+  "label_logprob_delta": -0.18498367071151733,
+  "prefill_ms": 99929.12970006,
+  "conclusion": "The adaptive selector restores the correct answer with 70.9% mean refresh including anchors, validating score-mass, magnitude, and staleness control on the known failure case. Constants still require shard-level validation."
+}

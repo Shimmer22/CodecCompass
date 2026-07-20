@@ -1,0 +1,7403 @@
+{
+  "status": "complete",
+  "configuration": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "sampling": "original_gop_i_plus_eligible_p",
+    "minimum_sample_interval_s": 0.5,
+    "mv_threshold_px": 2.0,
+    "language_refresh_ratio": 0.25,
+    "memory_policy": "vit_int4_high75_reuse_low",
+    "pixel_budget": 50176,
+    "manifest": "benchmarks\\tempcompass\\manifests\\main_120.json",
+    "start_index": 0
+  },
+  "equivalence_gate": {
+    "kl": 0.0001656938693486154,
+    "label_logprob_delta": 0.0010149478912353516,
+    "top1_match": true
+  },
+  "records": [
+    {
+      "sample_id": "1066238617:1419",
+      "video_id": "1066238617",
+      "dimension": "action",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is swimming.",
+        "B. The woman is practising her punches."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.037689194083213806,
+        "label_logprob_delta": -0.11722011119127274,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.5721211949984233,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 32440320,
+      "visual_kv_stored_bytes": 7840500,
+      "visual_kv_compression_ratio": 4.137532045150182,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 16,
+      "sampled_timestamps_s": [
+        0.0,
+        0.52,
+        1.08,
+        1.64,
+        2.2,
+        2.72,
+        3.24,
+        3.8,
+        4.36,
+        4.88,
+        5.4,
+        5.96,
+        6.52,
+        7.08,
+        7.64,
+        8.2
+      ],
+      "sampled_source_indices": [
+        0,
+        13,
+        27,
+        41,
+        55,
+        68,
+        81,
+        95,
+        109,
+        122,
+        135,
+        149,
+        163,
+        177,
+        191,
+        205
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.0625,
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 48677.47390002478,
+        "full_on_partial_prefill": 20433.665000018664,
+        "mean_full_vit_p_frame": 39.6461533382535,
+        "mean_full_on_vit_p_frame": 41.492793328749634
+      }
+    },
+    {
+      "sample_id": "1062609286_reverse:859",
+      "video_id": "1062609286_reverse",
+      "dimension": "attribute_change",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The battery charge is decreasing.",
+        "B. The battery charge is increasing."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.012246019206941128,
+        "label_logprob_delta": -0.08827634155750275,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8377777591899589,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.28740742802619934,
+      "visual_kv_dense_bytes": 51609600,
+      "visual_kv_stored_bytes": 12803352,
+      "visual_kv_compression_ratio": 4.030944396436183,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 28,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.533333333333333,
+        3.1,
+        3.6333333333333333,
+        4.166666666666667,
+        4.7,
+        5.233333333333333,
+        5.766666666666667,
+        6.3,
+        6.833333333333333,
+        7.366666666666666,
+        7.9,
+        8.466666666666667,
+        9.0,
+        9.533333333333333,
+        10.066666666666666,
+        10.6,
+        11.133333333333333,
+        11.666666666666666,
+        12.2,
+        12.733333333333333,
+        13.233333333333333,
+        13.733333333333333,
+        14.3
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        76,
+        93,
+        109,
+        125,
+        141,
+        157,
+        173,
+        189,
+        205,
+        221,
+        237,
+        254,
+        270,
+        286,
+        302,
+        318,
+        334,
+        350,
+        366,
+        382,
+        397,
+        412,
+        429
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07142857142857142,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 75522.27019995917,
+        "full_on_partial_prefill": 30677.315499982797,
+        "mean_full_vit_p_frame": 40.725681478054156,
+        "mean_full_on_vit_p_frame": 31.925148145226693
+      }
+    },
+    {
+      "sample_id": "1034419625_reverse:3515",
+      "video_id": "1034419625_reverse",
+      "dimension": "direction",
+      "question": "What is the direction of the man?",
+      "options": [
+        "A. moving towards the camera",
+        "B. moving from right to left",
+        "C. moving away from the camera",
+        "D. moving from left to right"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "C",
+      "baseline_choice": "A",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.0019539049826562405,
+        "label_logprob_delta": -0.018117904663085938,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.8923076666318454,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2545454502105713,
+      "visual_kv_dense_bytes": 28385280,
+      "visual_kv_stored_bytes": 7065436,
+      "visual_kv_compression_ratio": 4.017484554385604,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 14,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "sampled_source_indices": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108,
+        120,
+        132,
+        144,
+        156
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07142857142857142,
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 42207.11550000124,
+        "full_on_partial_prefill": 18660.774699994363,
+        "mean_full_vit_p_frame": 40.598976945217984,
+        "mean_full_on_vit_p_frame": 32.89070000979476
+      }
+    },
+    {
+      "sample_id": "1061351290:1416",
+      "video_id": "1061351290",
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The woman is touching her pregnant belly and then taking off clothes.",
+        "B. The woman is touching her pregnant belly and then measuring her belly with a measuring tape."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0005771294818259776,
+        "label_logprob_delta": -0.013019844889640808,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9796296578866465,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2777777910232544,
+      "visual_kv_dense_bytes": 61931520,
+      "visual_kv_stored_bytes": 15218672,
+      "visual_kv_compression_ratio": 4.069443115667386,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 28,
+      "sampled_timestamps_s": [
+        0.0,
+        0.6,
+        1.2,
+        1.8,
+        2.4,
+        2.92,
+        3.44,
+        4.04,
+        4.56,
+        5.08,
+        5.68,
+        6.2,
+        6.76,
+        7.28,
+        7.84,
+        8.44,
+        9.04,
+        9.64,
+        10.24,
+        10.8,
+        11.4,
+        12.0,
+        12.6,
+        13.2,
+        13.76,
+        14.32,
+        14.92,
+        15.52
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        73,
+        86,
+        101,
+        114,
+        127,
+        142,
+        155,
+        169,
+        182,
+        196,
+        211,
+        226,
+        241,
+        256,
+        270,
+        285,
+        300,
+        315,
+        330,
+        344,
+        358,
+        373,
+        388
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07142857142857142,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 92497.49909993261,
+        "full_on_partial_prefill": 35678.47980000079,
+        "mean_full_vit_p_frame": 38.46664815985908,
+        "mean_full_on_vit_p_frame": 30.921022205061657
+      }
+    },
+    {
+      "sample_id": "1034736653:129",
+      "video_id": "1034736653",
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman closest to the camera is moving at the fastest speed.",
+        "B. The woman closest to the camera is moving at the slowest speed."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.06591887027025223,
+        "label_logprob_delta": 0.2538769245147705,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 42024960,
+      "visual_kv_stored_bytes": 9685296,
+      "visual_kv_compression_ratio": 4.3390475624080045,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 19,
+      "sampled_timestamps_s": [
+        0.0,
+        0.52,
+        1.08,
+        1.64,
+        2.2,
+        2.76,
+        3.32,
+        3.88,
+        4.4,
+        4.96,
+        5.52,
+        6.08,
+        6.64,
+        7.2,
+        7.76,
+        8.36,
+        8.88,
+        9.4,
+        9.96
+      ],
+      "sampled_source_indices": [
+        0,
+        13,
+        27,
+        41,
+        55,
+        69,
+        83,
+        97,
+        110,
+        124,
+        138,
+        152,
+        166,
+        180,
+        194,
+        209,
+        222,
+        235,
+        249
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.05263157894736842,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 61768.135600024834,
+        "full_on_partial_prefill": 24746.105499914847,
+        "mean_full_vit_p_frame": 40.40718332139982,
+        "mean_full_on_vit_p_frame": 31.9758666640458
+      }
+    },
+    {
+      "sample_id": "21218935:1336",
+      "video_id": "21218935",
+      "dimension": "action",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The woman is exercising.",
+        "B. The woman is cooking."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 4.131069545110222e-06,
+        "label_logprob_delta": -0.0004398636519908905,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9999999403953552,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 1.0,
+      "visual_kv_dense_bytes": 52715520,
+      "visual_kv_stored_bytes": 52715520,
+      "visual_kv_compression_ratio": 1.0,
+      "picture_types": [
+        "I",
+        "P",
+        "I",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "I",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 26,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5005,
+        1.001,
+        1.5015,
+        2.002,
+        2.5358666666666667,
+        3.069733333333333,
+        3.6036,
+        4.2042,
+        4.771433333333333,
+        5.3053,
+        5.8058,
+        6.3063,
+        6.8068,
+        7.3073,
+        7.8078,
+        8.3083,
+        8.9089,
+        9.476133333333333,
+        9.976633333333334,
+        10.5105,
+        11.011,
+        11.5115,
+        12.012,
+        12.6126,
+        13.146466666666667
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        76,
+        92,
+        108,
+        126,
+        143,
+        159,
+        174,
+        189,
+        204,
+        219,
+        234,
+        249,
+        267,
+        284,
+        299,
+        315,
+        330,
+        345,
+        360,
+        378,
+        394
+      ],
+      "sampled_gop_indices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        29,
+        31,
+        33,
+        34,
+        36,
+        37,
+        39
+      ],
+      "sampled_full_anchors": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "full_anchor_ratio": 1.0,
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 76822.29809998535,
+        "full_on_partial_prefill": 74733.77640009858,
+        "mean_full_vit_p_frame": 36.11467620136128,
+        "mean_full_on_vit_p_frame": 36.11467620136128
+      }
+    },
+    {
+      "sample_id": "1100468035_reverse:4326",
+      "video_id": "1100468035_reverse",
+      "dimension": "attribute_change",
+      "question": "What is happening to the door?",
+      "options": [
+        "A. remaining closed",
+        "B. closing",
+        "C. gradually opening"
+      ],
+      "answer": "B",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.06066877767443657,
+        "label_logprob_delta": -0.0669020414352417,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9885166977581225,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2937798798084259,
+      "visual_kv_dense_bytes": 40550400,
+      "visual_kv_stored_bytes": 11030616,
+      "visual_kv_compression_ratio": 3.6761682212489313,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 20,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0666666666666667,
+        1.5666666666666667,
+        2.1666666666666665,
+        2.7,
+        3.2333333333333334,
+        3.7666666666666666,
+        4.3,
+        4.9,
+        5.5,
+        6.1,
+        6.666666666666667,
+        7.2,
+        7.7,
+        8.3,
+        8.9,
+        9.433333333333334,
+        9.966666666666667,
+        10.5
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        32,
+        47,
+        65,
+        81,
+        97,
+        113,
+        129,
+        147,
+        165,
+        183,
+        200,
+        216,
+        231,
+        249,
+        267,
+        283,
+        299,
+        315
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.1,
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 58822.33900006395,
+        "full_on_partial_prefill": 25094.282799982466,
+        "mean_full_vit_p_frame": 38.96209999526802,
+        "mean_full_on_vit_p_frame": 31.666389464302675
+      }
+    },
+    {
+      "sample_id": "1076877854_reverse:6342",
+      "video_id": "1076877854_reverse",
+      "dimension": "direction",
+      "question": "Can the closest robotic arm be observed moving to the left side of the screen?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.01030783262103796,
+        "label_logprob_delta": 0.13166803121566772,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.902857107775552,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 14745600,
+      "visual_kv_stored_bytes": 4297764,
+      "visual_kv_compression_ratio": 3.430993418903411,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 8,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5338672005338672,
+        1.0677344010677343,
+        1.6016016016016017,
+        2.1354688021354686,
+        2.669336002669336,
+        3.2032032032032034,
+        3.7370704037370706
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.125,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 23227.803600020707,
+        "full_on_partial_prefill": 11870.357299922034,
+        "mean_full_vit_p_frame": 38.54785713234118,
+        "mean_full_on_vit_p_frame": 31.61882858590356
+      }
+    },
+    {
+      "sample_id": "1076877854_1073914229_0:4859",
+      "video_id": "1076877854_1073914229_0",
+      "dimension": "order",
+      "question": "What event happens last in the video?",
+      "options": [
+        "A. trains are driving",
+        "B. they happen at the same time",
+        "C. robotic arms are working"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "C",
+      "baseline_choice": "A",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.08170764148235321,
+        "label_logprob_delta": 0.03134012222290039,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.625000034059797,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 16515072,
+      "visual_kv_stored_bytes": 4777108,
+      "visual_kv_compression_ratio": 3.457127617797211,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 8,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5338672005338672,
+        1.0677344010677343,
+        1.6016016016016017,
+        2.1354688021354686,
+        2.669336002669336,
+        3.2032032032032034,
+        3.7370704037370706
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.125,
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 25702.88689993322,
+        "full_on_partial_prefill": 12988.021000055596,
+        "mean_full_vit_p_frame": 33.0948428683249,
+        "mean_full_on_vit_p_frame": 25.704885716550052
+      }
+    },
+    {
+      "sample_id": "1094219575:1913",
+      "video_id": "1094219575",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "D. {'subject': 'entire video', 'speed': 'fast forwarding'}"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.06573015451431274,
+        "label_logprob_delta": -0.1648167371749878,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.47017546390232284,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.28947368264198303,
+      "visual_kv_dense_bytes": 44236800,
+      "visual_kv_stored_bytes": 11897136,
+      "visual_kv_compression_ratio": 3.718273036468609,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 20,
+      "sampled_timestamps_s": [
+        0.0,
+        0.6,
+        1.2,
+        1.72,
+        2.32,
+        2.92,
+        3.52,
+        4.12,
+        4.72,
+        5.32,
+        5.92,
+        6.52,
+        7.12,
+        7.72,
+        8.32,
+        8.84,
+        9.44,
+        9.96,
+        10.48,
+        11.08
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        30,
+        43,
+        58,
+        73,
+        88,
+        103,
+        118,
+        133,
+        148,
+        163,
+        178,
+        193,
+        208,
+        221,
+        236,
+        249,
+        262,
+        277
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "full_anchor_ratio": 0.1,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 69977.37939993385,
+        "full_on_partial_prefill": 31675.739599973895,
+        "mean_full_vit_p_frame": 37.52151579522577,
+        "mean_full_on_vit_p_frame": 31.100999998958095
+      }
+    },
+    {
+      "sample_id": "1111657885:5132",
+      "video_id": "1111657885",
+      "dimension": "action",
+      "question": "Can ice skating be observed in the video?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.002841658890247345,
+        "label_logprob_delta": -0.015617631375789642,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 15482880,
+      "visual_kv_stored_bytes": 4702992,
+      "visual_kv_compression_ratio": 3.29213402872044,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 7,
+      "sampled_timestamps_s": [
+        0.0,
+        0.56,
+        1.12,
+        1.68,
+        2.24,
+        2.8,
+        3.4
+      ],
+      "sampled_source_indices": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        85
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.14285714285714285,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 23738.572699949145,
+        "full_on_partial_prefill": 11921.678500017151,
+        "mean_full_vit_p_frame": 34.953383302005626,
+        "mean_full_on_vit_p_frame": 28.785516682546586
+      }
+    },
+    {
+      "sample_id": "1077575504:1982",
+      "video_id": "1077575504",
+      "dimension": "attribute_change",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the video caption is a brief sentence.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'pile of salt', 'attribute_change': 'shrinking'}",
+        "B. {'subject': 'pile of salt', 'attribute_change': 'growing'}",
+        "C. {'subject': 'pile of salt', 'attribute_change': 'melting'}",
+        "D. {'subject': 'pile of salt', 'attribute_change': 'disappearing'}"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0004390422545839101,
+        "label_logprob_delta": -0.005249045789241791,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9942349776989077,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.34545454382896423,
+      "visual_kv_dense_bytes": 85155840,
+      "visual_kv_stored_bytes": 26116272,
+      "visual_kv_compression_ratio": 3.2606430198000695,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 42,
+      "sampled_timestamps_s": [
+        0.0,
+        0.52,
+        1.04,
+        1.56,
+        2.08,
+        2.6,
+        3.12,
+        3.64,
+        4.16,
+        4.68,
+        5.2,
+        5.72,
+        6.24,
+        6.76,
+        7.28,
+        7.8,
+        8.32,
+        8.84,
+        9.36,
+        9.88,
+        10.4,
+        10.92,
+        11.44,
+        11.96,
+        12.48,
+        13.0,
+        13.52,
+        14.04,
+        14.56,
+        15.08,
+        15.6,
+        16.12,
+        16.64,
+        17.16,
+        17.68,
+        18.2,
+        18.72,
+        19.24,
+        19.76,
+        20.28,
+        20.8,
+        21.32
+      ],
+      "sampled_source_indices": [
+        0,
+        13,
+        26,
+        39,
+        52,
+        65,
+        78,
+        91,
+        104,
+        117,
+        130,
+        143,
+        156,
+        169,
+        182,
+        195,
+        208,
+        221,
+        234,
+        247,
+        260,
+        273,
+        286,
+        299,
+        312,
+        325,
+        338,
+        351,
+        364,
+        377,
+        390,
+        403,
+        416,
+        429,
+        442,
+        455,
+        468,
+        481,
+        494,
+        507,
+        520,
+        533
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.14285714285714285,
+      "grid_thw": [
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "anchor": true,
+          "high_tokens": 55,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 13
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 134410.88530002162,
+        "full_on_partial_prefill": 58707.15320005547,
+        "mean_full_vit_p_frame": 34.46906583849341,
+        "mean_full_on_vit_p_frame": 29.4043414731987
+      }
+    },
+    {
+      "sample_id": "1086820415:2016",
+      "video_id": "1086820415",
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the large wave', 'direction': 'moving vertically towards the top of the screen'}",
+        "B. {'subject': 'the large wave', 'direction': 'moving horizontally towards the right side of the screen'}",
+        "C. {'subject': 'the large wave', 'direction': 'moving vertically towards the bottom of the screen'}",
+        "D. {'subject': 'the large wave', 'direction': 'moving horizontally towards the left side of the screen'}"
+      ],
+      "answer": "C",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.0014218015130609274,
+        "label_logprob_delta": 0.008655548095703125,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.7500000387430191,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 24330240,
+      "visual_kv_stored_bytes": 6363760,
+      "visual_kv_compression_ratio": 3.8232491483022617,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 11,
+      "sampled_timestamps_s": [
+        0.0,
+        0.64,
+        1.28,
+        1.92,
+        2.48,
+        3.04,
+        3.6,
+        4.16,
+        4.8,
+        5.36,
+        5.92
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        62,
+        76,
+        90,
+        104,
+        120,
+        134,
+        148
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.09090909090909091,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 41324.68700001482,
+        "full_on_partial_prefill": 21571.57000002917,
+        "mean_full_vit_p_frame": 36.93483001552522,
+        "mean_full_on_vit_p_frame": 29.198109998833388
+      }
+    },
+    {
+      "sample_id": "1093041749:1305",
+      "video_id": "1093041749",
+      "dimension": "order",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The dragon is landing from the sky and then breathing fire.",
+        "B. The dragon is breathing fire and then landing from the sky."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.05992470681667328,
+        "label_logprob_delta": -0.314359188079834,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.8703703988964359,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2916666567325592,
+      "visual_kv_dense_bytes": 42024960,
+      "visual_kv_stored_bytes": 11481944,
+      "visual_kv_compression_ratio": 3.6600910089789673,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 19,
+      "sampled_timestamps_s": [
+        0.0,
+        0.56,
+        1.12,
+        1.68,
+        2.24,
+        2.8,
+        3.36,
+        3.92,
+        4.48,
+        5.04,
+        5.6,
+        6.16,
+        6.72,
+        7.24,
+        7.76,
+        8.28,
+        8.84,
+        9.4,
+        10.0
+      ],
+      "sampled_source_indices": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84,
+        98,
+        112,
+        126,
+        140,
+        154,
+        168,
+        181,
+        194,
+        207,
+        221,
+        235,
+        250
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.10526315789473684,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 61847.11860003881,
+        "full_on_partial_prefill": 26552.54339997191,
+        "mean_full_vit_p_frame": 34.096550015318726,
+        "mean_full_on_vit_p_frame": 31.602088892314995
+      }
+    },
+    {
+      "sample_id": "1099984801:1868",
+      "video_id": "1099984801",
+      "dimension": "speed",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'normal speed'}",
+        "B. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "C. {'subject': 'entire video', 'speed': 'time-lapse'}"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.007628240622580051,
+        "label_logprob_delta": 0.0006195306777954102,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.967857186283384,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.3035714328289032,
+      "visual_kv_dense_bytes": 33177600,
+      "visual_kv_stored_bytes": 9821176,
+      "visual_kv_compression_ratio": 3.3781697833334827,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 15,
+      "sampled_timestamps_s": [
+        0.0,
+        0.56,
+        1.12,
+        1.68,
+        2.24,
+        2.8,
+        3.36,
+        3.92,
+        4.48,
+        4.98,
+        5.48,
+        6.02,
+        6.58,
+        7.1,
+        7.66
+      ],
+      "sampled_source_indices": [
+        0,
+        28,
+        56,
+        84,
+        112,
+        140,
+        168,
+        196,
+        224,
+        249,
+        274,
+        301,
+        329,
+        355,
+        383
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.13333333333333333,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 52074.24460002221,
+        "full_on_partial_prefill": 25467.356099979952,
+        "mean_full_vit_p_frame": 34.605135708781226,
+        "mean_full_on_vit_p_frame": 28.013357152563653
+      }
+    },
+    {
+      "sample_id": "1058907236:3933",
+      "video_id": "1058907236",
+      "dimension": "action",
+      "question": "What is the main activity of the squirrel?",
+      "options": [
+        "A. Building a nest",
+        "B. Foraging for nuts",
+        "C. Hibernating",
+        "D. Jumping"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 4.2126681364607066e-05,
+        "label_logprob_delta": 0.000288983341306448,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.7115385028032156,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.3076923191547394,
+      "visual_kv_dense_bytes": 30965760,
+      "visual_kv_stored_bytes": 9405984,
+      "visual_kv_compression_ratio": 3.29213402872044,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 14,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5005,
+        1.001,
+        1.5015,
+        2.002,
+        2.5025,
+        3.003,
+        3.5035,
+        4.004,
+        4.521183333333333,
+        5.021683333333334,
+        5.522183333333333,
+        6.022683333333333,
+        6.523183333333333
+      ],
+      "sampled_source_indices": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        271,
+        301,
+        331,
+        361,
+        391
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.14285714285714285,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 45444.758599973284,
+        "full_on_partial_prefill": 21377.92709993664,
+        "mean_full_vit_p_frame": 39.090538469071575,
+        "mean_full_on_vit_p_frame": 28.934107708314862
+      }
+    },
+    {
+      "sample_id": "1081734740_reverse:840",
+      "video_id": "1081734740_reverse",
+      "dimension": "attribute_change",
+      "question": "Which sentence better captures the essence of the video?",
+      "options": [
+        "A. The texture of the leaf is turning from yellow to green.",
+        "B. The texture of the leaf is turning from green to yellow."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.06301960349082947,
+        "label_logprob_delta": -0.2932344079017639,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.05919999957084656,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.2895999848842621,
+      "visual_kv_dense_bytes": 47923200,
+      "visual_kv_stored_bytes": 12102048,
+      "visual_kv_compression_ratio": 3.9599247995050093,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 26,
+      "sampled_timestamps_s": [
+        0.0,
+        0.56,
+        1.16,
+        1.68,
+        2.2,
+        2.76,
+        3.32,
+        3.84,
+        4.36,
+        4.88,
+        5.4,
+        5.92,
+        6.44,
+        6.96,
+        7.48,
+        8.0,
+        8.52,
+        9.04,
+        9.56,
+        10.08,
+        10.64,
+        11.16,
+        11.68,
+        12.2,
+        12.76,
+        13.28
+      ],
+      "sampled_source_indices": [
+        0,
+        14,
+        29,
+        42,
+        55,
+        69,
+        83,
+        96,
+        109,
+        122,
+        135,
+        148,
+        161,
+        174,
+        187,
+        200,
+        213,
+        226,
+        239,
+        252,
+        266,
+        279,
+        292,
+        305,
+        319,
+        332
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07692307692307693,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 70917.25669999141,
+        "full_on_partial_prefill": 29512.859600014053,
+        "mean_full_vit_p_frame": 38.22334801312536,
+        "mean_full_on_vit_p_frame": 27.776759997941554
+      }
+    },
+    {
+      "sample_id": "23391142_reverse:4288",
+      "video_id": "23391142_reverse",
+      "dimension": "direction",
+      "question": "What is the movement of the video?",
+      "options": [
+        "A. Zoom in",
+        "B. Panning to the left",
+        "C. Zoom out",
+        "D. Panning to the right"
+      ],
+      "answer": "B",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.012733448296785355,
+        "label_logprob_delta": 0.19402968883514404,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9286956407021785,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.29217392206192017,
+      "visual_kv_dense_bytes": 129024000,
+      "visual_kv_stored_bytes": 30515832,
+      "visual_kv_compression_ratio": 4.228100351319275,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 70,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.083333333333333,
+        4.583333333333333,
+        5.083333333333333,
+        5.583333333333333,
+        6.083333333333333,
+        6.583333333333333,
+        7.083333333333333,
+        7.583333333333333,
+        8.083333333333334,
+        8.583333333333334,
+        9.083333333333334,
+        9.583333333333334,
+        10.083333333333334,
+        10.583333333333334,
+        11.083333333333334,
+        11.583333333333334,
+        12.083333333333334,
+        12.583333333333334,
+        13.083333333333334,
+        13.583333333333334,
+        14.083333333333334,
+        14.583333333333334,
+        15.083333333333334,
+        15.583333333333334,
+        16.083333333333332,
+        16.583333333333332,
+        17.083333333333332,
+        17.583333333333332,
+        18.083333333333332,
+        18.583333333333332,
+        19.083333333333332,
+        19.583333333333332,
+        20.083333333333332,
+        20.583333333333332,
+        21.166666666666668,
+        21.666666666666668,
+        22.166666666666668,
+        22.75,
+        23.25,
+        23.75,
+        24.25,
+        24.75,
+        25.25,
+        25.75,
+        26.25,
+        26.75,
+        27.25,
+        27.833333333333332,
+        28.333333333333332,
+        28.833333333333332,
+        29.333333333333332,
+        29.833333333333332,
+        30.333333333333332,
+        30.833333333333332,
+        31.416666666666668,
+        31.916666666666668,
+        32.416666666666664,
+        32.916666666666664,
+        33.416666666666664,
+        33.916666666666664,
+        34.416666666666664,
+        34.916666666666664
+      ],
+      "sampled_source_indices": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        98,
+        110,
+        122,
+        134,
+        146,
+        158,
+        170,
+        182,
+        194,
+        206,
+        218,
+        230,
+        242,
+        254,
+        266,
+        278,
+        290,
+        302,
+        314,
+        326,
+        338,
+        350,
+        362,
+        374,
+        386,
+        398,
+        410,
+        422,
+        434,
+        446,
+        458,
+        470,
+        482,
+        494,
+        508,
+        520,
+        532,
+        546,
+        558,
+        570,
+        582,
+        594,
+        606,
+        618,
+        630,
+        642,
+        654,
+        668,
+        680,
+        692,
+        704,
+        716,
+        728,
+        740,
+        754,
+        766,
+        778,
+        790,
+        802,
+        814,
+        826,
+        838
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.05714285714285714,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 203374.74020000082,
+        "full_on_partial_prefill": 72270.94220009167,
+        "mean_full_vit_p_frame": 34.85197101996375,
+        "mean_full_on_vit_p_frame": 28.25688985446333
+      }
+    },
+    {
+      "sample_id": "27537016:7540",
+      "video_id": "27537016",
+      "dimension": "order",
+      "question": "Is throwing away his car key and then pulling back inside the car the correct sequence of events involving the man?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 4.1165039874613285e-06,
+        "label_logprob_delta": 0.0037721991539001465,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 1.0,
+      "visual_kv_dense_bytes": 66355200,
+      "visual_kv_stored_bytes": 66355200,
+      "visual_kv_compression_ratio": 1.0,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 30,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5833333333333334,
+        1.1666666666666667,
+        1.6666666666666667,
+        2.25,
+        2.75,
+        3.25,
+        3.75,
+        4.25,
+        4.75,
+        5.333333333333333,
+        5.833333333333333,
+        6.333333333333333,
+        6.833333333333333,
+        7.458333333333333,
+        8.083333333333334,
+        8.583333333333334,
+        9.083333333333334,
+        9.583333333333334,
+        10.166666666666666,
+        10.75,
+        11.25,
+        11.833333333333334,
+        12.333333333333334,
+        12.875,
+        13.458333333333334,
+        14.083333333333334,
+        14.583333333333334,
+        15.083333333333334,
+        15.583333333333334
+      ],
+      "sampled_source_indices": [
+        0,
+        14,
+        28,
+        40,
+        54,
+        66,
+        78,
+        90,
+        102,
+        114,
+        128,
+        140,
+        152,
+        164,
+        179,
+        194,
+        206,
+        218,
+        230,
+        244,
+        258,
+        270,
+        284,
+        296,
+        309,
+        323,
+        338,
+        350,
+        362,
+        374
+      ],
+      "sampled_gop_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        35,
+        36,
+        37
+      ],
+      "sampled_full_anchors": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "full_anchor_ratio": 1.0,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 98346.51430009399,
+        "full_on_partial_prefill": 93700.40299999528,
+        "mean_full_vit_p_frame": 34.96644783096955,
+        "mean_full_on_vit_p_frame": 34.96644783096955
+      }
+    },
+    {
+      "sample_id": "1075338140_concat_0:2729",
+      "video_id": "1075338140_concat_0",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'the ball above', 'speed': 'faster than the ball below'}",
+        "B. {'subject': 'the ball above', 'speed': 'slower than the ball below'}",
+        "C. {'subject': 'the ball above', 'speed': 'moving at the same speed as the ball below'}"
+      ],
+      "answer": "C",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.010441280901432037,
+        "label_logprob_delta": -0.2457270622253418,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.4166666567325592,
+      "visual_kv_dense_bytes": 20643840,
+      "visual_kv_stored_bytes": 8905876,
+      "visual_kv_compression_ratio": 2.3180021819302223,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 10,
+      "sampled_timestamps_s": [
+        0.0,
+        0.64,
+        1.28,
+        1.8,
+        2.44,
+        3.0,
+        3.64,
+        4.24,
+        4.8,
+        5.36
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        45,
+        61,
+        75,
+        91,
+        106,
+        120,
+        134
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "full_anchor_ratio": 0.3,
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "anchor": true,
+          "high_tokens": 56,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "anchor": true,
+          "high_tokens": 56,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 35877.95900006313,
+        "full_on_partial_prefill": 22843.490400002338,
+        "mean_full_vit_p_frame": 32.02219999447051,
+        "mean_full_on_vit_p_frame": 28.871833346784115
+      }
+    },
+    {
+      "sample_id": "1111469465:5080",
+      "video_id": "1111469465",
+      "dimension": "action",
+      "question": "What action is being performed by the man?",
+      "options": [
+        "A. raising his arm to look at the watch looking happy",
+        "B. raising his arm to look at the watch looking calm",
+        "C. raising his arm to look at the watch looking anxious",
+        "D. putting his hands in his pockets looking anxious"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.09954783320426941,
+        "label_logprob_delta": -0.1677975207567215,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.28409090638160706,
+      "visual_kv_dense_bytes": 50872320,
+      "visual_kv_stored_bytes": 13142712,
+      "visual_kv_compression_ratio": 3.870762746684246,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 23,
+      "sampled_timestamps_s": [
+        0.0,
+        0.64,
+        1.28,
+        1.92,
+        2.56,
+        3.2,
+        3.84,
+        4.48,
+        5.12,
+        5.76,
+        6.4,
+        7.04,
+        7.68,
+        8.32,
+        8.96,
+        9.6,
+        10.16,
+        10.8,
+        11.44,
+        12.08,
+        12.72,
+        13.36,
+        14.0
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        254,
+        270,
+        286,
+        302,
+        318,
+        334,
+        350
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.08695652173913043,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 75898.42869993299,
+        "full_on_partial_prefill": 31620.114699937403,
+        "mean_full_vit_p_frame": 34.541018174918875,
+        "mean_full_on_vit_p_frame": 27.93770455437797
+      }
+    },
+    {
+      "sample_id": "1093948229_reverse:6476",
+      "video_id": "1093948229_reverse",
+      "dimension": "attribute_change",
+      "question": "Is shrinking the best word that represents the change in the attribute of the golden particles?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0013898147735744715,
+        "label_logprob_delta": 0.03194612264633179,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9418181722814386,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25999999046325684,
+      "visual_kv_dense_bytes": 22118400,
+      "visual_kv_stored_bytes": 5700372,
+      "visual_kv_compression_ratio": 3.8801678206264434,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 12,
+      "sampled_timestamps_s": [
+        0.0,
+        0.64,
+        1.28,
+        1.92,
+        2.56,
+        3.2,
+        3.76,
+        4.28,
+        4.84,
+        5.4,
+        6.04,
+        6.68
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        94,
+        107,
+        121,
+        135,
+        151,
+        167
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.08333333333333333,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 33156.58289997373,
+        "full_on_partial_prefill": 15243.81159991026,
+        "mean_full_vit_p_frame": 35.75429090679708,
+        "mean_full_on_vit_p_frame": 30.808218172751367
+      }
+    },
+    {
+      "sample_id": "1075484900_reverse:2390",
+      "video_id": "1075484900_reverse",
+      "dimension": "direction",
+      "question": "You will be presented with a video and several pieces of information. One piece of information is consistent with the video while the others are not. Please identify the information that consistent with the video and generate a video caption accordingly. Ensure that the generated video caption is brief.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'child', 'direction': 'Forward'}",
+        "B. {'subject': 'child', 'direction': 'Turning towards the man'}",
+        "C. {'subject': 'child', 'direction': 'Turning away from the man'}",
+        "D. {'subject': 'child', 'direction': 'Backward'}"
+      ],
+      "answer": "B",
+      "baseline_text": "C",
+      "full_on_text": "C",
+      "baseline_choice": "C",
+      "full_on_choice": "C",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.0414082407951355,
+        "label_logprob_delta": -0.3912327289581299,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9962499924004078,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.3062499761581421,
+      "visual_kv_dense_bytes": 31334400,
+      "visual_kv_stored_bytes": 8946180,
+      "visual_kv_compression_ratio": 3.5025452204181002,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 17,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5333333333333333,
+        1.0666666666666667,
+        1.6,
+        2.1333333333333333,
+        2.6666666666666665,
+        3.2,
+        3.7333333333333334,
+        4.266666666666667,
+        4.8,
+        5.333333333333333,
+        5.866666666666666,
+        6.4,
+        6.933333333333334,
+        7.466666666666667,
+        8.0,
+        8.6
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        258
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "full_anchor_ratio": 0.11764705882352941,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 50729.57339999266,
+        "full_on_partial_prefill": 25767.343200044706,
+        "mean_full_vit_p_frame": 34.657812502700835,
+        "mean_full_on_vit_p_frame": 28.48451250611106
+      }
+    },
+    {
+      "sample_id": "1022115337:1470",
+      "video_id": "1022115337",
+      "dimension": "order",
+      "question": "Which caption matches the video better?",
+      "options": [
+        "A. The girl is dancing first and then sending an air kiss.",
+        "B. The girl is sending an air kiss first and then dancing."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 6.627747643506154e-05,
+        "label_logprob_delta": -0.002974987030029297,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 1.0,
+      "visual_kv_dense_bytes": 37601280,
+      "visual_kv_stored_bytes": 37601280,
+      "visual_kv_compression_ratio": 1.0,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "I",
+        "P",
+        "I",
+        "P",
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 17,
+      "sampled_timestamps_s": [
+        0.0,
+        0.6006,
+        1.1344666666666667,
+        1.6349666666666667,
+        2.135466666666667,
+        2.6359666666666666,
+        3.1698333333333335,
+        3.6703333333333332,
+        4.170833333333333,
+        4.671333333333333,
+        5.171833333333334,
+        5.6723333333333334,
+        6.239566666666667,
+        6.8068,
+        7.3073,
+        7.8078,
+        8.3083
+      ],
+      "sampled_source_indices": [
+        0,
+        18,
+        34,
+        49,
+        64,
+        79,
+        95,
+        110,
+        125,
+        140,
+        155,
+        170,
+        187,
+        204,
+        219,
+        234,
+        249
+      ],
+      "sampled_gop_indices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24
+      ],
+      "sampled_full_anchors": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "full_anchor_ratio": 1.0,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 54902.41520002019,
+        "full_on_partial_prefill": 53804.013000102714,
+        "mean_full_vit_p_frame": 34.36120002208134,
+        "mean_full_on_vit_p_frame": 34.36120002208134
+      }
+    },
+    {
+      "sample_id": "1084518106_concat_1:1021",
+      "video_id": "1084518106_concat_1",
+      "dimension": "speed",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The truck above is driving slower than the truck below.",
+        "B. The truck above is driving faster than the truck below."
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.0005065702716819942,
+        "label_logprob_delta": -0.0043013691902160645,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.4574176004299751,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 28901376,
+      "visual_kv_stored_bytes": 7102300,
+      "visual_kv_compression_ratio": 4.06929811469524,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 14,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5338672005338672,
+        1.0677344010677343,
+        1.6016016016016017,
+        2.1354688021354686,
+        2.669336002669336,
+        3.2032032032032034,
+        3.7370704037370706,
+        4.270937604270937,
+        4.804804804804805,
+        5.338672005338672,
+        5.872539205872539,
+        6.406406406406407,
+        6.9402736069402735
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07142857142857142,
+      "grid_thw": [
+        [
+          1,
+          16,
+          14
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        },
+        {
+          "high_tokens": 42,
+          "low_tokens": 14
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 42804.27010008134,
+        "full_on_partial_prefill": 18604.736700071953,
+        "mean_full_vit_p_frame": 33.23331536152042,
+        "mean_full_on_vit_p_frame": 26.21138461220723
+      }
+    },
+    {
+      "sample_id": "1107116885:3585",
+      "video_id": "1107116885",
+      "dimension": "action",
+      "question": "What activity is the man engaged in?",
+      "options": [
+        "A. swimming",
+        "B. shooting an arrow",
+        "C. running"
+      ],
+      "answer": "B",
+      "baseline_text": "B",
+      "full_on_text": "B",
+      "baseline_choice": "B",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 4.654793519875966e-05,
+        "label_logprob_delta": -0.0004539086949080229,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.9961538498218243,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 30965760,
+      "visual_kv_stored_bytes": 7609336,
+      "visual_kv_compression_ratio": 4.069443115667386,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 14,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5338666666666667,
+        1.0677333333333334,
+        1.6016,
+        2.135466666666667,
+        2.6693333333333333,
+        3.2032,
+        3.7370666666666668,
+        4.270933333333334,
+        4.8048,
+        5.338666666666667,
+        5.939266666666667,
+        6.439766666666666,
+        6.940266666666667
+      ],
+      "sampled_source_indices": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        178,
+        193,
+        208
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.07142857142857142,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 45123.5968999099,
+        "full_on_partial_prefill": 18874.09179995302,
+        "mean_full_vit_p_frame": 37.10933843663392,
+        "mean_full_on_vit_p_frame": 31.519223103084816
+      }
+    },
+    {
+      "sample_id": "1055981522_reverse:6507",
+      "video_id": "1055981522_reverse",
+      "dimension": "attribute_change",
+      "question": "Are the 3d shapes turning into cubes?",
+      "options": [
+        "A. yes",
+        "B. no"
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.1713993102312088,
+        "label_logprob_delta": -0.3776797354221344,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.7422222064601051,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.301111102104187,
+      "visual_kv_dense_bytes": 35020800,
+      "visual_kv_stored_bytes": 9647484,
+      "visual_kv_compression_ratio": 3.6300448904605593,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 19,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0333333333333334,
+        1.6333333333333333,
+        2.1333333333333333,
+        2.6666666666666665,
+        3.2,
+        3.7333333333333334,
+        4.333333333333333,
+        4.933333333333334,
+        5.466666666666667,
+        6.0,
+        6.5,
+        7.033333333333333,
+        7.566666666666666,
+        8.1,
+        8.633333333333333,
+        9.133333333333333,
+        9.7
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        31,
+        49,
+        64,
+        80,
+        96,
+        112,
+        130,
+        148,
+        164,
+        180,
+        195,
+        211,
+        227,
+        243,
+        259,
+        274,
+        291
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.10526315789473684,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 50726.08270007186,
+        "full_on_partial_prefill": 22742.370799998753,
+        "mean_full_vit_p_frame": 34.49191111010603,
+        "mean_full_on_vit_p_frame": 26.94560555068569
+      }
+    },
+    {
+      "sample_id": "1073914229:4059",
+      "video_id": "1073914229",
+      "dimension": "direction",
+      "question": "What direction are the trains moving?",
+      "options": [
+        "A. in the same direction",
+        "B. towards each other",
+        "C. away from each other"
+      ],
+      "answer": "B",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": false,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.0022839487064629793,
+        "label_logprob_delta": -0.0935215950012207,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 0.19761905712740763,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.25,
+      "visual_kv_dense_bytes": 17694720,
+      "visual_kv_stored_bytes": 5118184,
+      "visual_kv_compression_ratio": 3.457226234930202,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 8,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5005005005005005,
+        1.0343677010343677,
+        1.5682349015682349,
+        2.1021021021021022,
+        2.6359693026359694,
+        3.1698365031698366,
+        3.7037037037037037
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        111
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.125,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 27071.096000028774,
+        "full_on_partial_prefill": 13305.021400097758,
+        "mean_full_vit_p_frame": 33.738371417192475,
+        "mean_full_on_vit_p_frame": 27.03967144978898
+      }
+    },
+    {
+      "sample_id": "8307961:1358",
+      "video_id": "8307961",
+      "dimension": "order",
+      "question": "Which description is a more suitable match for the video?",
+      "options": [
+        "A. The man is chatting with a woman while walking and then showing something on his tablet to her.",
+        "B. The man is showing something on his tablet to a woman and then chatting with her while walking."
+      ],
+      "answer": "A",
+      "baseline_text": "A",
+      "full_on_text": "A",
+      "baseline_choice": "A",
+      "full_on_choice": "A",
+      "baseline_correct": true,
+      "full_on_correct": true,
+      "first_token_metrics": {
+        "kl": 0.001775671262294054,
+        "label_logprob_delta": 0.021691858768463135,
+        "top1_match": true
+      },
+      "mean_dynamic_ratio_p_frames": 1.0,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.301111102104187,
+      "visual_kv_dense_bytes": 68198400,
+      "visual_kv_stored_bytes": 17451768,
+      "visual_kv_compression_ratio": 3.9078218321490406,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 37,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5,
+        1.0666666666666667,
+        1.6666666666666667,
+        2.2666666666666666,
+        2.8333333333333335,
+        3.3666666666666667,
+        3.9,
+        4.433333333333334,
+        4.966666666666667,
+        5.5,
+        6.1,
+        6.666666666666667,
+        7.2,
+        7.8,
+        8.3,
+        8.866666666666667,
+        9.433333333333334,
+        9.966666666666667,
+        10.533333333333333,
+        11.066666666666666,
+        11.566666666666666,
+        12.1,
+        12.633333333333333,
+        13.166666666666666,
+        13.7,
+        14.233333333333333,
+        14.833333333333334,
+        15.366666666666667,
+        15.9,
+        16.433333333333334,
+        16.933333333333334,
+        17.466666666666665,
+        18.0,
+        18.533333333333335,
+        19.066666666666666,
+        19.6
+      ],
+      "sampled_source_indices": [
+        0,
+        15,
+        32,
+        50,
+        68,
+        85,
+        101,
+        117,
+        133,
+        149,
+        165,
+        183,
+        200,
+        216,
+        234,
+        249,
+        266,
+        283,
+        299,
+        316,
+        332,
+        347,
+        363,
+        379,
+        395,
+        411,
+        427,
+        445,
+        461,
+        477,
+        493,
+        508,
+        524,
+        540,
+        556,
+        572,
+        588
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.08108108108108109,
+      "grid_thw": [
+        [
+          1,
+          10,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "anchor": true,
+          "high_tokens": 50,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        },
+        {
+          "high_tokens": 38,
+          "low_tokens": 12
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 102580.90219995938,
+        "full_on_partial_prefill": 41473.0353000341,
+        "mean_full_vit_p_frame": 34.02688610367477,
+        "mean_full_on_vit_p_frame": 28.199361116599498
+      }
+    },
+    {
+      "sample_id": "1088279109:1773",
+      "video_id": "1088279109",
+      "dimension": "speed",
+      "question": "A video and multiple pieces of information will be provided to you. One of these pieces of information matches the content of the video, while the remaining ones do not. Your objective is to pinpoint the information that is in harmony with the video and craft a suitable video caption.\nGenerated Caption:",
+      "options": [
+        "A. {'subject': 'entire video', 'speed': 'slow motion'}",
+        "B. {'subject': 'entire video', 'speed': 'time-lapse'}",
+        "C. {'subject': 'entire video', 'speed': 'normal speed'}"
+      ],
+      "answer": "C",
+      "baseline_text": "C",
+      "full_on_text": "B",
+      "baseline_choice": "C",
+      "full_on_choice": "B",
+      "baseline_correct": true,
+      "full_on_correct": false,
+      "first_token_metrics": {
+        "kl": 0.08489445596933365,
+        "label_logprob_delta": -0.40099817514419556,
+        "top1_match": false
+      },
+      "mean_dynamic_ratio_p_frames": 0.8696581568473425,
+      "motion_fallback_rate_p_frames": 0.0,
+      "mean_visual_refresh_ratio": 0.26923078298568726,
+      "visual_kv_dense_bytes": 88473600,
+      "visual_kv_stored_bytes": 20200976,
+      "visual_kv_compression_ratio": 4.379669576361063,
+      "picture_types": [
+        "I",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "sampled_frame_count": 40,
+      "sampled_timestamps_s": [
+        0.0,
+        0.5005,
+        1.0427083333333333,
+        1.5432083333333333,
+        2.0437083333333335,
+        2.544208333333333,
+        3.0447083333333333,
+        3.5452083333333335,
+        4.045708333333334,
+        4.546208333333333,
+        5.046708333333333,
+        5.547208333333334,
+        6.089416666666667,
+        6.631625,
+        7.132125,
+        7.632625,
+        8.133125,
+        8.633625,
+        9.134125,
+        9.634625,
+        10.135125,
+        10.677333333333333,
+        11.177833333333334,
+        11.678333333333333,
+        12.178833333333333,
+        12.679333333333334,
+        13.179833333333333,
+        13.680333333333333,
+        14.180833333333334,
+        14.681333333333333,
+        15.181833333333334,
+        15.682333333333334,
+        16.182833333333335,
+        16.683333333333334,
+        17.183833333333332,
+        17.684333333333335,
+        18.184833333333334,
+        18.685333333333332,
+        19.185833333333335,
+        19.686333333333334
+      ],
+      "sampled_source_indices": [
+        0,
+        12,
+        25,
+        37,
+        49,
+        61,
+        73,
+        85,
+        97,
+        109,
+        121,
+        133,
+        146,
+        159,
+        171,
+        183,
+        195,
+        207,
+        219,
+        231,
+        243,
+        256,
+        268,
+        280,
+        292,
+        304,
+        316,
+        328,
+        340,
+        352,
+        364,
+        376,
+        388,
+        400,
+        412,
+        424,
+        436,
+        448,
+        460,
+        472
+      ],
+      "sampled_gop_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sampled_full_anchors": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "full_anchor_ratio": 0.05,
+      "grid_thw": [
+        [
+          1,
+          12,
+          20
+        ]
+      ],
+      "memory_groups": [
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "anchor": true,
+          "high_tokens": 60,
+          "low_tokens": 0
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        },
+        {
+          "high_tokens": 45,
+          "low_tokens": 15
+        }
+      ],
+      "timing_ms": {
+        "baseline_prefill": 137487.22390003968,
+        "full_on_partial_prefill": 50890.19649999682,
+        "mean_full_vit_p_frame": 35.35101794375059,
+        "mean_full_on_vit_p_frame": 28.556566670513114
+      }
+    }
+  ],
+  "summary": {
+    "samples": 30,
+    "baseline_accuracy": 0.7,
+    "full_on_accuracy": 0.6666666666666666,
+    "drop_points": -3.3333333333333326,
+    "answer_agreement": 0.9,
+    "baseline_correct_retention": 0.9523809523809523,
+    "mean_first_token_kl": 0.029953945066123804,
+    "max_first_token_kl": 0.1713993102312088,
+    "mean_dynamic_ratio_p_frames": 0.8250473767554837,
+    "mean_motion_fallback_rate_p_frames": 0.0,
+    "mean_visual_refresh_ratio": 0.35453830162684125,
+    "mean_visual_kv_compression_ratio": 3.461881395702265,
+    "by_dimension": {
+      "action": {
+        "samples": 6,
+        "baseline_accuracy": 1.0,
+        "full_on_accuracy": 1.0,
+        "drop_points": 0.0
+      },
+      "attribute_change": {
+        "samples": 6,
+        "baseline_accuracy": 0.8333333333333334,
+        "full_on_accuracy": 0.8333333333333334,
+        "drop_points": 0.0
+      },
+      "direction": {
+        "samples": 6,
+        "baseline_accuracy": 0.16666666666666666,
+        "full_on_accuracy": 0.16666666666666666,
+        "drop_points": 0.0
+      },
+      "order": {
+        "samples": 6,
+        "baseline_accuracy": 0.6666666666666666,
+        "full_on_accuracy": 0.6666666666666666,
+        "drop_points": 0.0
+      },
+      "speed": {
+        "samples": 6,
+        "baseline_accuracy": 0.8333333333333334,
+        "full_on_accuracy": 0.6666666666666666,
+        "drop_points": -16.666666666666675
+      }
+    },
+    "prediction_parse_failures": {}
+  }
+}

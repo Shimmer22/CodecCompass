@@ -1,0 +1,15 @@
+{
+  "scope": "the two first-shard answer flips that were wrong under both baseline and fixed Top-25%",
+  "samples": 2,
+  "ground_truth_choices": ["B", "B"],
+  "baseline_choices": ["A", "A"],
+  "fixed_top25_choices": ["C", "C"],
+  "adaptive_choices": ["A", "A"],
+  "adaptive_correct": 0,
+  "adaptive_baseline_agreement": 1.0,
+  "per_sample": [
+    {"sample_id": "1034419625_reverse:3515", "frames": 14, "adaptive_refresh_ratio": 0.6825174689292908, "fixed_top25_kl": 0.0019539049826562405, "adaptive_kl": 0.00017420573567505926, "stale_forced_tokens": 4},
+    {"sample_id": "1076877854_1073914229_0:4859", "frames": 8, "adaptive_refresh_ratio": 0.6275510191917419, "fixed_top25_kl": 0.08170764148235321, "adaptive_kl": 0.0391845703125, "stale_forced_tokens": 0}
+  ],
+  "conclusion": "Adaptive selection restores the baseline answer A in both cases but cannot turn either baseline-wrong answer into the correct B. Across all three historical Top-25% flips, adaptive selection restores baseline agreement."
+}
