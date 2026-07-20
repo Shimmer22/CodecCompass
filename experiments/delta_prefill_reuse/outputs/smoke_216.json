@@ -1,0 +1,160 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "clip": "E:\\experiments\\codecsight\\outputs\\ipppp_clips\\01_applyeyemakeup_f10_ipppp.mp4",
+  "question": "Is the person playing basketball?",
+  "expected_label": "No",
+  "grid_thw": [
+    1,
+    12,
+    18
+  ],
+  "vit_patches": 216,
+  "visual_tokens": 54,
+  "sequence_length": 91,
+  "policies": [
+    "reuse",
+    "delta25",
+    "delta100"
+  ],
+  "active_cache_bytes": 11317248,
+  "timing_scope": "CPU language tower; full capture includes native mask/RoPE setup and output_hidden_states. Partial timing includes 36 decoder layers and cache mixing, but excludes prompt embedding, selector scoring, and one-time RoPE/causal-mask construction.",
+  "records": [
+    {
+      "policy": "reuse",
+      "frame_index": 1,
+      "picture_type": "2",
+      "codec_dynamic_ratio": 0.09259259700775146,
+      "refresh_ratio": 0.0,
+      "refreshed_tokens": 0,
+      "full_prefill_ms": 4906.190500012599,
+      "partial_prefill_ms": 1898.8354000030085,
+      "first_token": {
+        "kl": 5.334838988346746e-06,
+        "label_logprob_delta": 0.0001465145032852888,
+        "top1_match": true
+      },
+      "second_token": {
+        "kl": 0.00119856558740139,
+        "label_logprob_delta": 0.028933078050613403,
+        "top1_match": true
+      },
+      "full_choice": {
+        "choice": "No",
+        "p_yes": 0.0021619123872369528,
+        "p_no": 0.9978380799293518
+      },
+      "partial_choice": {
+        "choice": "No",
+        "p_yes": 0.002029660390689969,
+        "p_no": 0.9979702830314636
+      },
+      "forced_choice_match": true
+    },
+    {
+      "policy": "delta25",
+      "frame_index": 1,
+      "picture_type": "2",
+      "codec_dynamic_ratio": 0.09259259700775146,
+      "refresh_ratio": 0.25925925374031067,
+      "refreshed_tokens": 14,
+      "full_prefill_ms": 4906.190500012599,
+      "partial_prefill_ms": 2617.515900055878,
+      "first_token": {
+        "kl": 1.3613540659207501e-06,
+        "label_logprob_delta": 6.267032586038113e-05,
+        "top1_match": true
+      },
+      "second_token": {
+        "kl": 0.0004889210686087608,
+        "label_logprob_delta": 0.018689900636672974,
+        "top1_match": true
+      },
+      "full_choice": {
+        "choice": "No",
+        "p_yes": 0.0021619123872369528,
+        "p_no": 0.9978380799293518
+      },
+      "partial_choice": {
+        "choice": "No",
+        "p_yes": 0.002105415565893054,
+        "p_no": 0.9978945851325989
+      },
+      "forced_choice_match": true
+    },
+    {
+      "policy": "delta100",
+      "frame_index": 1,
+      "picture_type": "2",
+      "codec_dynamic_ratio": 0.09259259700775146,
+      "refresh_ratio": 1.0,
+      "refreshed_tokens": 54,
+      "full_prefill_ms": 4906.190500012599,
+      "partial_prefill_ms": 4453.02170002833,
+      "first_token": {
+        "kl": 1.1567353794816881e-06,
+        "label_logprob_delta": 4.8875343054533005e-05,
+        "top1_match": true
+      },
+      "second_token": {
+        "kl": 0.00014587445184588432,
+        "label_logprob_delta": 0.010287970304489136,
+        "top1_match": true
+      },
+      "full_choice": {
+        "choice": "No",
+        "p_yes": 0.0021619123872369528,
+        "p_no": 0.9978380799293518
+      },
+      "partial_choice": {
+        "choice": "No",
+        "p_yes": 0.0021216152235865593,
+        "p_no": 0.9978784322738647
+      },
+      "forced_choice_match": true
+    }
+  ],
+  "summary": {
+    "delta100": {
+      "frames": 1,
+      "mean_refresh_ratio": 1.0,
+      "mean_partial_prefill_ms": 4453.02170002833,
+      "mean_full_prefill_ms": 4906.190500012599,
+      "measured_prefill_speedup": 1.1017665824492582,
+      "mean_first_token_kl": 1.1567353794816881e-06,
+      "max_first_token_kl": 1.1567353794816881e-06,
+      "mean_second_token_kl": 0.00014587445184588432,
+      "max_second_token_kl": 0.00014587445184588432,
+      "first_top1_match_rate": 1.0,
+      "second_top1_match_rate": 1.0,
+      "forced_choice_match_rate": 1.0
+    },
+    "delta25": {
+      "frames": 1,
+      "mean_refresh_ratio": 0.25925925374031067,
+      "mean_partial_prefill_ms": 2617.515900055878,
+      "mean_full_prefill_ms": 4906.190500012599,
+      "measured_prefill_speedup": 1.8743689388507108,
+      "mean_first_token_kl": 1.3613540659207501e-06,
+      "max_first_token_kl": 1.3613540659207501e-06,
+      "mean_second_token_kl": 0.0004889210686087608,
+      "max_second_token_kl": 0.0004889210686087608,
+      "first_top1_match_rate": 1.0,
+      "second_top1_match_rate": 1.0,
+      "forced_choice_match_rate": 1.0
+    },
+    "reuse": {
+      "frames": 1,
+      "mean_refresh_ratio": 0.0,
+      "mean_partial_prefill_ms": 1898.8354000030085,
+      "mean_full_prefill_ms": 4906.190500012599,
+      "measured_prefill_speedup": 2.583789253141597,
+      "mean_first_token_kl": 5.334838988346746e-06,
+      "max_first_token_kl": 5.334838988346746e-06,
+      "mean_second_token_kl": 0.00119856558740139,
+      "max_second_token_kl": 0.00119856558740139,
+      "first_top1_match_rate": 1.0,
+      "second_top1_match_rate": 1.0,
+      "forced_choice_match_rate": 1.0
+    }
+  }
+}

@@ -1,11 +1,14 @@
 # CodecCompass
 
-CodecCompass explores two codec-guided components for efficient video multimodal
+CodecCompass explores three codec/delta-guided components for efficient video multimodal
 inference with `Qwen/Qwen2.5-VL-3B-Instruct`:
 
 1. **ViT acceleration** uses H.264 motion information to skip redundant
    current-frame vision computation while keeping a complete token grid.
-2. **Memory Reduce** predictively encodes the language tower's visual KV cache.
+2. **Partial Prefill** reuses the preceding frame's layer-wise visual hidden/K/V
+   and recomputes ViT-delta-selected visual tokens plus all text tokens. This
+   stage is currently an isolated correctness and performance prototype.
+3. **Memory Reduce** predictively encodes the language tower's visual KV cache.
    Codec structure supplies GOP/reference/refresh boundaries, while cross-frame
    ViT token change ranks which KV residuals receive storage precision.
 
@@ -43,11 +46,23 @@ Experiments use an RTX 3060 Laptop GPU and a `12×18 = 216` patch grid.
   25%. It compresses persistent visual KV by `2.84×` (`64.8%` fewer bytes).
 - With the upstream visual output held fixed, Memory Reduce adds `0.000634` mean
   second-token KL and preserves Top-1 on all 16 measured P frames.
+- On two real 1728-patch `I+4P` chains, refreshing the top 25% of visual tokens
+  by ViT delta reduces CPU language prefill from 22.87 s to 7.20 s (`3.18×`).
+  Mean second-token KL is `0.000164`, with first/second-token Top-1 and forced
+  choice preserved on all eight measured P frames. This remains a small probe,
+  not a standard VideoQA quality result.
+- In the integrated Full/two-stage/three-stage A/B, the three-stage model
+  pipeline runs in 7.75 s versus 22.94 s for Full (`2.96×`) and 22.86 s for the
+  current two-stage path (`2.95×`). Partial-prefill incremental second-token KL
+  is `0.000164`; total three-stage KL is `0.002690`, including upstream ViT and
+  Memory Reduce error.
 
 See [the optimized reuse report](docs/optimized_reuse_findings.md) and
 [the consolidated ViT report](docs/codec_guided_vit_reuse_report.md) for the
 first component. See [the Memory Reduce report](docs/codec_guided_memory_reduce_report.md)
-for the second component and its experimental limitations.
+for the persistent-memory component. See
+[the partial-prefill report](docs/codec_guided_partial_prefill_report.md) for
+the third-stage design, integrated measurements, and experimental limitations.
 
 ## Repository layout
 
@@ -137,6 +152,15 @@ Real-Qwen visual-KV compression baseline:
 
 ```powershell
 python scripts/probe_llm_kv_compression.py --max-clips 1
+```
+
+Delta-guided language partial-prefill probe:
+
+```powershell
+python experiments/token_kv_correlation/run_combined_end_to_end.py --max-clips 1
+python experiments/delta_prefill_reuse/test_partial_prefill_core.py
+python experiments/delta_prefill_reuse/run_probe.py
+python experiments/delta_prefill_reuse/run_three_stage_end_to_end.py
 ```
 
 The exploratory `experiments/token_kv_correlation/` folder contains the

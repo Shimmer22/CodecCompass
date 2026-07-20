@@ -1,0 +1,166 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "baseline": "full ViT + full language prefill + BF16 visual KV",
+  "two_stage": "recursive Block31 ViT + full language prefill + ranked Memory Reduce",
+  "three_stage": "recursive Block31 ViT + top-25% ViT-delta partial prefill + ranked Memory Reduce",
+  "image_pixel_budget": {
+    "min_pixels": 50176,
+    "max_pixels": 50176
+  },
+  "timing_scope": "ViT trunk after patch embedding + CPU language prefill + KV encode + one cache-read decode; three-stage prefill includes selector, RoPE/mask setup, 36 layers, and cache mixing. Video decode, image preprocessing, and prompt embedding are excluded.",
+  "vision_peak_cuda_gib": 1.4370112419128418,
+  "records": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.09259259700775146,
+      "refresh_ratio": 0.25925925374031067,
+      "refreshed_tokens": 14,
+      "memory_groups": {
+        "high_tokens": 41,
+        "low_tokens": 13
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 1.552461071696598e-05,
+          "label_logprob_delta": -0.0002590310759842396,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 1.3613540659207501e-06,
+          "label_logprob_delta": 6.267032586038113e-05,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 9.66875632002484e-06,
+          "label_logprob_delta": -0.00019636075012385845,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0009683221578598022,
+          "label_logprob_delta": -0.026296526193618774,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.0003952421247959137,
+          "label_logprob_delta": -0.016616106033325195,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 0.0004889210686087608,
+          "label_logprob_delta": 0.018689900636672974,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 8.951686322689056e-05,
+          "label_logprob_delta": -0.007929742336273193,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0003464138135313988,
+          "label_logprob_delta": -0.015536367893218994,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0019111725268885493,
+          "p_no": 0.9980887770652771
+        },
+        "two_stage": {
+          "choice": "No",
+          "p_yes": 0.0021619123872369528,
+          "p_no": 0.9978380799293518
+        },
+        "three_stage": {
+          "choice": "No",
+          "p_yes": 0.002105415565893054,
+          "p_no": 0.9978945851325989
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 38.37081718444824,
+        "reuse_vit": 35.20716857910156,
+        "full_prefill": 4554.2451000073925,
+        "two_stage_prefill": 4455.019699991681,
+        "three_stage_prefill": 2681.7634999752045,
+        "three_stage_core_prefill": 2530.3273000754416,
+        "two_stage_kv_encode": 60.30699994880706,
+        "three_stage_kv_encode": 2.864200039766729,
+        "full_decode": 332.726199994795,
+        "vit_only_decode": 279.5257999096066,
+        "two_stage_decode": 317.09150003734976,
+        "partial_decode": 295.5396999605,
+        "three_stage_decode": 324.90889995824546,
+        "baseline_total": 4925.342117186636,
+        "two_stage_total": 4867.625368556939,
+        "three_stage_total": 3044.743768552318
+      }
+    }
+  ],
+  "gops": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "grid_thw": [
+        1,
+        12,
+        18
+      ],
+      "vit_patches": 216,
+      "visual_tokens_per_frame": 54,
+      "dense_visual_kv_bytes": 3981312,
+      "two_stage_visual_kv_bytes": 2368968,
+      "three_stage_visual_kv_bytes": 2368968,
+      "two_stage_compression_ratio": 1.6806102910634504,
+      "three_stage_compression_ratio": 1.6806102910634504,
+      "vision_runtime_cache_bytes": 53637120,
+      "partial_runtime_cache_bytes": 11317248
+    }
+  ],
+  "summary": {
+    "p_frames": 1,
+    "mean_dynamic_ratio": 0.09259259700775146,
+    "mean_refresh_ratio": 0.25925925374031067,
+    "mean_full_vit_ms": 38.37081718444824,
+    "mean_reuse_vit_ms": 35.20716857910156,
+    "vit_speedup": 1.0898580809825353,
+    "mean_full_prefill_ms": 4554.2451000073925,
+    "mean_two_stage_prefill_ms": 4455.019699991681,
+    "mean_three_stage_prefill_ms": 2681.7634999752045,
+    "partial_prefill_speedup_vs_full": 1.6982277147293192,
+    "baseline_model_pipeline_ms": 4925.342117186636,
+    "two_stage_model_pipeline_ms": 4867.625368556939,
+    "three_stage_model_pipeline_ms": 3044.743768552318,
+    "two_stage_speedup": 1.011857270077218,
+    "three_stage_speedup": 1.617654059450948,
+    "three_vs_two_speedup": 1.5986978670692362,
+    "three_stage_first_token_mean_kl": 9.66875632002484e-06,
+    "three_stage_second_token_mean_kl": 0.0003464138135313988,
+    "three_stage_second_token_max_kl": 0.0003464138135313988,
+    "partial_incremental_second_token_mean_kl": 0.0004889210686087608,
+    "memory_incremental_on_partial_mean_kl": 8.951686322689056e-05,
+    "two_stage_second_token_mean_kl": 0.0003952421247959137,
+    "three_stage_first_top1_match_rate": 1.0,
+    "three_stage_second_top1_match_rate": 1.0,
+    "three_stage_forced_choice_match_rate": 1.0,
+    "expected_answer_accuracy_full": 1.0,
+    "expected_answer_accuracy_two_stage": 1.0,
+    "expected_answer_accuracy_three_stage": 1.0,
+    "dense_visual_kv_bytes": 3981312,
+    "two_stage_visual_kv_bytes": 2368968,
+    "three_stage_visual_kv_bytes": 2368968,
+    "mean_vit_runtime_cache_bytes": 53637120.0,
+    "mean_partial_runtime_cache_bytes": 11317248.0
+  }
+}

@@ -1,0 +1,869 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "baseline": "full ViT + full language prefill + BF16 visual KV",
+  "two_stage": "recursive Block31 ViT + full language prefill + ranked Memory Reduce",
+  "three_stage": "recursive Block31 ViT + top-25% ViT-delta partial prefill + ranked Memory Reduce",
+  "image_pixel_budget": {
+    "min_pixels": 320000,
+    "max_pixels": 320000
+  },
+  "timing_scope": "ViT trunk after patch embedding + CPU language prefill + KV encode + one cache-read decode; three-stage prefill includes selector, RoPE/mask setup, 36 layers, and cache mixing. Video decode, image preprocessing, and prompt embedding are excluded.",
+  "vision_peak_cuda_gib": 2.925467014312744,
+  "records": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.030092593282461166,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 4.73208783660084e-05,
+          "label_logprob_delta": -0.0003536040894687176,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 1.5608652574883308e-06,
+          "label_logprob_delta": 5.975854583084583e-05,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 3.373673098394647e-05,
+          "label_logprob_delta": -0.00029384554363787174,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.00010033859871327877,
+          "label_logprob_delta": -0.004359036684036255,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.00035099033266305923,
+          "label_logprob_delta": -0.008287511765956879,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 7.879803888499737e-05,
+          "label_logprob_delta": 0.0038435012102127075,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 8.623744361102581e-05,
+          "label_logprob_delta": 0.003936842083930969,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 6.580003537237644e-05,
+          "label_logprob_delta": 0.003421306610107422,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0009328777086921036,
+          "p_no": 0.9990671277046204
+        },
+        "two_stage": {
+          "choice": "No",
+          "p_yes": 0.0012417430989444256,
+          "p_no": 0.9987583160400391
+        },
+        "three_stage": {
+          "choice": "No",
+          "p_yes": 0.0011907829903066158,
+          "p_no": 0.9988092184066772
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 188.5470733642578,
+        "reuse_vit": 38.81782531738281,
+        "full_prefill": 22627.708400017582,
+        "two_stage_prefill": 22141.382099944167,
+        "three_stage_prefill": 7293.941999902017,
+        "three_stage_core_prefill": 7070.226700045168,
+        "two_stage_kv_encode": 43.41589997056872,
+        "three_stage_kv_encode": 17.74489996023476,
+        "full_decode": 426.7601000610739,
+        "vit_only_decode": 416.8772000120953,
+        "two_stage_decode": 427.1862000459805,
+        "partial_decode": 418.5371999628842,
+        "three_stage_decode": 410.172599949874,
+        "baseline_total": 23243.015573442914,
+        "two_stage_total": 22650.8020252781,
+        "three_stage_total": 7760.677325129509
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.02777777798473835,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 1.075750060408609e-05,
+          "label_logprob_delta": -0.0001702428562566638,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": -2.9305647686328484e-08,
+          "label_logprob_delta": 3.6903657019138336e-06,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 1.0096239748236258e-05,
+          "label_logprob_delta": -0.00016655249055474997,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.002133866772055626,
+          "label_logprob_delta": -0.020192548632621765,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.0004529627040028572,
+          "label_logprob_delta": -0.008922815322875977,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 0.0004460057243704796,
+          "label_logprob_delta": 0.009313419461250305,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 4.99282032251358e-06,
+          "label_logprob_delta": 0.0009645894169807434,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0005547348409891129,
+          "label_logprob_delta": -0.009914539754390717,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0010612355545163155,
+          "p_no": 0.9989387392997742
+        },
+        "two_stage": {
+          "choice": "No",
+          "p_yes": 0.0012152103008702397,
+          "p_no": 0.9987848401069641
+        },
+        "three_stage": {
+          "choice": "No",
+          "p_yes": 0.0012122553307563066,
+          "p_no": 0.9987878203392029
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 190.38809204101562,
+        "reuse_vit": 37.59718322753906,
+        "full_prefill": 22149.45149992127,
+        "two_stage_prefill": 22699.59159998689,
+        "three_stage_prefill": 7185.242800042033,
+        "three_stage_core_prefill": 7033.6461999686435,
+        "two_stage_kv_encode": 17.571200034581125,
+        "three_stage_kv_encode": 16.98529999703169,
+        "full_decode": 423.8859999459237,
+        "vit_only_decode": 405.9784000273794,
+        "two_stage_decode": 421.94439994636923,
+        "partial_decode": 406.7174999509007,
+        "three_stage_decode": 437.19680001959205,
+        "baseline_total": 22763.72559190821,
+        "two_stage_total": 23176.704383195378,
+        "three_stage_total": 7677.022083286196
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.12268518656492233,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 6.635730642301496e-06,
+          "label_logprob_delta": -0.00012822996359318495,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 4.800537226401502e-06,
+          "label_logprob_delta": -0.0001151190372183919,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 2.2172358512762003e-05,
+          "label_logprob_delta": -0.00024334900081157684,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0016569346189498901,
+          "label_logprob_delta": -0.01787342131137848,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.001527169719338417,
+          "label_logprob_delta": -0.017113327980041504,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 7.433118298649788e-06,
+          "label_logprob_delta": 0.0012361034750938416,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 0.0004611806944012642,
+          "label_logprob_delta": 0.009393416345119476,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0002943519502878189,
+          "label_logprob_delta": -0.007243901491165161,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0010070186108350754,
+          "p_no": 0.9989929795265198
+        },
+        "two_stage": {
+          "choice": "No",
+          "p_yes": 0.001114618149586022,
+          "p_no": 0.9988853335380554
+        },
+        "three_stage": {
+          "choice": "No",
+          "p_yes": 0.0012176944874227047,
+          "p_no": 0.9987823367118835
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 192.8652801513672,
+        "reuse_vit": 46.80384063720703,
+        "full_prefill": 22022.500699968077,
+        "two_stage_prefill": 22265.276999911293,
+        "three_stage_prefill": 7186.488200095482,
+        "three_stage_core_prefill": 7038.402399979532,
+        "two_stage_kv_encode": 21.200000075623393,
+        "three_stage_kv_encode": 23.831000085920095,
+        "full_decode": 444.06950008124113,
+        "vit_only_decode": 420.63629999756813,
+        "two_stage_decode": 421.5537999989465,
+        "partial_decode": 444.8223999934271,
+        "three_stage_decode": 444.0774000249803,
+        "baseline_total": 22659.435480200686,
+        "two_stage_total": 22754.83464062307,
+        "three_stage_total": 7701.20044084359
+      }
+    },
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is the person playing basketball?",
+      "expected_label": "No",
+      "dynamic_ratio": 0.1944444477558136,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 5.2084742492297664e-05,
+          "label_logprob_delta": -0.00036778347566723824,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 2.25649750973389e-06,
+          "label_logprob_delta": 6.726011633872986e-05,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 3.612047294154763e-05,
+          "label_logprob_delta": -0.0003005233593285084,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0009757969528436661,
+          "label_logprob_delta": -0.013593681156635284,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.0026915408670902252,
+          "label_logprob_delta": -0.02335580438375473,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 4.859059117734432e-05,
+          "label_logprob_delta": -0.003144696354866028,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 7.03069381415844e-05,
+          "label_logprob_delta": 0.003770768642425537,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.000891256146132946,
+          "label_logprob_delta": -0.012967608869075775,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "No",
+          "p_yes": 0.0009000933496281505,
+          "p_no": 0.9990999698638916
+        },
+        "two_stage": {
+          "choice": "No",
+          "p_yes": 0.0012174672447144985,
+          "p_no": 0.9987825751304626
+        },
+        "three_stage": {
+          "choice": "No",
+          "p_yes": 0.0011557069374248385,
+          "p_no": 0.9988442659378052
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 187.68690490722656,
+        "reuse_vit": 61.92127990722656,
+        "full_prefill": 22050.000800052658,
+        "two_stage_prefill": 22250.09499990847,
+        "three_stage_prefill": 7112.315900041722,
+        "three_stage_core_prefill": 6962.838900042698,
+        "two_stage_kv_encode": 18.5249000787735,
+        "three_stage_kv_encode": 14.680699910968542,
+        "full_decode": 392.4357999349013,
+        "vit_only_decode": 423.21180005092174,
+        "two_stage_decode": 412.73989994078875,
+        "partial_decode": 421.84159997850657,
+        "three_stage_decode": 424.76550000719726,
+        "baseline_total": 22630.123504894786,
+        "two_stage_total": 22743.28107983526,
+        "three_stage_total": 7613.683379867114
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 1,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.0625,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 0.001968588912859559,
+          "label_logprob_delta": 0.013074249029159546,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 4.8583919124212116e-05,
+          "label_logprob_delta": 0.00223754346370697,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.002519359579309821,
+          "label_logprob_delta": 0.015311792492866516,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0007479581981897354,
+          "label_logprob_delta": 0.030063092708587646,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.0007663201540708542,
+          "label_logprob_delta": 0.030418604612350464,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 0.0001302594318985939,
+          "label_logprob_delta": -0.012310206890106201,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 0.00040829461067914963,
+          "label_logprob_delta": 0.021836787462234497,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.001315835863351822,
+          "label_logprob_delta": 0.03958967328071594,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9375970959663391,
+          "p_no": 0.062402866780757904
+        },
+        "two_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9509307742118835,
+          "p_no": 0.04906925559043884
+        },
+        "three_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9528628587722778,
+          "p_no": 0.04713718965649605
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 191.5914306640625,
+        "reuse_vit": 37.71903991699219,
+        "full_prefill": 22906.069900025614,
+        "two_stage_prefill": 22356.13630001899,
+        "three_stage_prefill": 7256.082599982619,
+        "three_stage_core_prefill": 7109.732799930498,
+        "two_stage_kv_encode": 21.83129999320954,
+        "three_stage_kv_encode": 15.290400013327599,
+        "full_decode": 419.32359989732504,
+        "vit_only_decode": 387.6630000304431,
+        "two_stage_decode": 431.5263000316918,
+        "partial_decode": 415.9479000372812,
+        "three_stage_decode": 396.9374999869615,
+        "baseline_total": 23516.984930587,
+        "two_stage_total": 22847.212939960882,
+        "three_stage_total": 7706.029539899901
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 2,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.0694444477558136,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0007034093141555786,
+          "label_logprob_delta": 0.0073704831302165985,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 1.0262081559631042e-05,
+          "label_logprob_delta": 0.0005193985998630524,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0007097399793565273,
+          "label_logprob_delta": 0.007889881730079651,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.00017626862972974777,
+          "label_logprob_delta": -0.013973534107208252,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.0013559311628341675,
+          "label_logprob_delta": 0.03740575909614563,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 8.048373274505138e-06,
+          "label_logprob_delta": -0.002998948097229004,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 0.0023909397423267365,
+          "label_logprob_delta": -0.05452495813369751,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.004201781004667282,
+          "label_logprob_delta": -0.07149744033813477,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9445720911026001,
+          "p_no": 0.05542786791920662
+        },
+        "two_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9522075653076172,
+          "p_no": 0.04779238998889923
+        },
+        "three_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9524774551391602,
+          "p_no": 0.04752255976200104
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 195.18873596191406,
+        "reuse_vit": 36.20732879638672,
+        "full_prefill": 22352.914900053293,
+        "two_stage_prefill": 22451.948200003244,
+        "three_stage_prefill": 7259.8330999026075,
+        "three_stage_core_prefill": 7113.470499985851,
+        "two_stage_kv_encode": 16.173899988643825,
+        "three_stage_kv_encode": 15.31529997009784,
+        "full_decode": 397.32180000282824,
+        "vit_only_decode": 406.37490001972765,
+        "two_stage_decode": 400.04739991854876,
+        "partial_decode": 419.06400001607835,
+        "three_stage_decode": 435.8457999769598,
+        "baseline_total": 22945.425436018035,
+        "two_stage_total": 22904.376828706823,
+        "three_stage_total": 7747.201528646052
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 3,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.10648148506879807,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0004677338292822242,
+          "label_logprob_delta": 0.0015979371964931488,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 2.1880841813981533e-06,
+          "label_logprob_delta": -0.00013493746519088745,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.00040761136915534735,
+          "label_logprob_delta": 0.0014629997313022614,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 4.207529127597809e-05,
+          "label_logprob_delta": 0.0033430159091949463,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 4.653260111808777e-05,
+          "label_logprob_delta": -0.003862828016281128,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 0.0005633998662233353,
+          "label_logprob_delta": 0.0254230797290802,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 1.5525612980127335e-05,
+          "label_logprob_delta": 0.0041506290435791016,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0009811799973249435,
+          "label_logprob_delta": 0.03291672468185425,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.9502952694892883,
+          "p_no": 0.04970475286245346
+        },
+        "two_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9530313611030579,
+          "p_no": 0.046968620270490646
+        },
+        "three_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9528223276138306,
+          "p_no": 0.04717763885855675
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 189.7093048095703,
+        "reuse_vit": 42.27174377441406,
+        "full_prefill": 22183.841099962592,
+        "two_stage_prefill": 22487.981000100262,
+        "three_stage_prefill": 7527.346299961209,
+        "three_stage_core_prefill": 7374.885199940763,
+        "two_stage_kv_encode": 20.60309995431453,
+        "three_stage_kv_encode": 15.697999973781407,
+        "full_decode": 425.63569999765605,
+        "vit_only_decode": 395.42690000962466,
+        "two_stage_decode": 412.99260000232607,
+        "partial_decode": 432.62820004019886,
+        "three_stage_decode": 464.5643999101594,
+        "baseline_total": 22799.18610476982,
+        "two_stage_total": 22963.848443831317,
+        "three_stage_total": 8049.880443619564
+      }
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "frame_index": 4,
+      "picture_type": "2",
+      "question": "Is a person performing on a balance beam?",
+      "expected_label": "Yes",
+      "dynamic_ratio": 0.05787036940455437,
+      "refresh_ratio": 0.25,
+      "refreshed_tokens": 108,
+      "memory_groups": {
+        "high_tokens": 324,
+        "low_tokens": 108
+      },
+      "first_token": {
+        "vit_only_vs_full": {
+          "kl": 0.0006513551343232393,
+          "label_logprob_delta": 0.0031770654022693634,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 1.2981715372006875e-05,
+          "label_logprob_delta": -0.0012264624238014221,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.0006423925515264273,
+          "label_logprob_delta": 0.0019506029784679413,
+          "top1_match": true
+        }
+      },
+      "second_token": {
+        "vit_only_vs_full": {
+          "kl": 0.007616303861141205,
+          "label_logprob_delta": 0.09786111116409302,
+          "top1_match": true
+        },
+        "two_stage_vs_full": {
+          "kl": 0.007876716554164886,
+          "label_logprob_delta": 0.09939941763877869,
+          "top1_match": true
+        },
+        "partial_incremental": {
+          "kl": 2.9864255338907242e-05,
+          "label_logprob_delta": -0.005788654088973999,
+          "top1_match": true
+        },
+        "memory_incremental_on_partial": {
+          "kl": 0.001079777255654335,
+          "label_logprob_delta": 0.034127652645111084,
+          "top1_match": true
+        },
+        "three_stage_vs_full": {
+          "kl": 0.013212084770202637,
+          "label_logprob_delta": 0.1262001097202301,
+          "top1_match": true
+        }
+      },
+      "forced_choice": {
+        "full": {
+          "choice": "Yes",
+          "p_yes": 0.943370521068573,
+          "p_no": 0.056629493832588196
+        },
+        "two_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9477428793907166,
+          "p_no": 0.05225711315870285
+        },
+        "three_stage": {
+          "choice": "Yes",
+          "p_yes": 0.9467337131500244,
+          "p_no": 0.053266290575265884
+        },
+        "two_matches_full": true,
+        "three_matches_full": true,
+        "full_is_expected": true,
+        "two_is_expected": true,
+        "three_is_expected": true
+      },
+      "timing_ms": {
+        "full_vit": 190.78329467773438,
+        "reuse_vit": 35.912574768066406,
+        "full_prefill": 22386.00229995791,
+        "two_stage_prefill": 22391.846899990924,
+        "three_stage_prefill": 7245.821100077592,
+        "three_stage_core_prefill": 7099.184099934064,
+        "two_stage_kv_encode": 17.42100005503744,
+        "three_stage_kv_encode": 15.426700003445148,
+        "full_decode": 418.4168999781832,
+        "vit_only_decode": 387.78350001666695,
+        "two_stage_decode": 407.37929998431355,
+        "partial_decode": 395.86920000147074,
+        "three_stage_decode": 433.06950002443045,
+        "baseline_total": 22995.202494613826,
+        "two_stage_total": 22852.55977479834,
+        "three_stage_total": 7730.229874873534
+      }
+    }
+  ],
+  "gops": [
+    {
+      "clip": "01_applyeyemakeup_f10_ipppp",
+      "grid_thw": [
+        1,
+        36,
+        48
+      ],
+      "vit_patches": 1728,
+      "visual_tokens_per_frame": 432,
+      "dense_visual_kv_bytes": 79626240,
+      "two_stage_visual_kv_bytes": 27875536,
+      "three_stage_visual_kv_bytes": 27875536,
+      "two_stage_compression_ratio": 2.8564917998348087,
+      "three_stage_compression_ratio": 2.8564917998348087,
+      "vision_runtime_cache_bytes": 429096960,
+      "partial_runtime_cache_bytes": 80990208
+    },
+    {
+      "clip": "05_balancebeam_f10_ipppp",
+      "grid_thw": [
+        1,
+        36,
+        48
+      ],
+      "vit_patches": 1728,
+      "visual_tokens_per_frame": 432,
+      "dense_visual_kv_bytes": 79626240,
+      "two_stage_visual_kv_bytes": 27875536,
+      "three_stage_visual_kv_bytes": 27875536,
+      "two_stage_compression_ratio": 2.8564917998348087,
+      "three_stage_compression_ratio": 2.8564917998348087,
+      "vision_runtime_cache_bytes": 429096960,
+      "partial_runtime_cache_bytes": 81100800
+    }
+  ],
+  "summary": {
+    "p_frames": 8,
+    "mean_dynamic_ratio": 0.08391203847713768,
+    "mean_refresh_ratio": 0.25,
+    "mean_full_vit_ms": 190.84501457214355,
+    "mean_reuse_vit_ms": 42.156352043151855,
+    "vit_speedup": 4.527076118369821,
+    "mean_full_prefill_ms": 22334.811199994874,
+    "mean_two_stage_prefill_ms": 22380.53226248303,
+    "mean_three_stage_prefill_ms": 7258.38400000066,
+    "partial_prefill_speedup_vs_full": 3.0771052068880405,
+    "baseline_model_pipeline_ms": 22944.13738955441,
+    "two_stage_model_pipeline_ms": 22861.702514528646,
+    "three_stage_model_pipeline_ms": 7748.240577020682,
+    "two_stage_speedup": 1.0036058064780335,
+    "three_stage_speedup": 2.9612061165990258,
+    "three_vs_two_speedup": 2.9505669432013586,
+    "three_stage_first_token_mean_kl": 0.0005476536601918269,
+    "three_stage_second_token_mean_kl": 0.0026896280760411173,
+    "three_stage_second_token_max_kl": 0.013212084770202637,
+    "partial_incremental_second_token_mean_kl": 0.00016404992493335158,
+    "memory_incremental_on_partial_mean_kl": 0.000564656889764592,
+    "two_stage_second_token_mean_kl": 0.0018835205119103193,
+    "three_stage_first_top1_match_rate": 1.0,
+    "three_stage_second_top1_match_rate": 1.0,
+    "three_stage_forced_choice_match_rate": 1.0,
+    "expected_answer_accuracy_full": 1.0,
+    "expected_answer_accuracy_two_stage": 1.0,
+    "expected_answer_accuracy_three_stage": 1.0,
+    "dense_visual_kv_bytes": 159252480,
+    "two_stage_visual_kv_bytes": 55751072,
+    "three_stage_visual_kv_bytes": 55751072,
+    "mean_vit_runtime_cache_bytes": 429096960.0,
+    "mean_partial_runtime_cache_bytes": 81045504.0
+  }
+}
